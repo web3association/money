@@ -155,7 +155,7 @@ Similarly, money lent through financial markets becomes available for another pa
 
 However, financial intermediation does not guarantee that retained income will be converted into present spending or productive investment. Banks may decline to lend, potential borrowers may be unwilling to borrow or the recipients of money may continue to accumulate liquid balances.
 
-The distinction between saving and hoarding is consequently based on what happens to purchasing power after it is retained. Saving can make purchasing power available to others, while hoarding leaves it idle and under the control of its existing holder.
+The distinction between saving and hoarding is consequently based on what happens to purchasing power after it is retained. Saving could make purchasing power available to others, while hoarding can mean leaving it idle and under the control of its existing holder.
 
 
 
