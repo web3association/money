@@ -1,6 +1,6 @@
 # Overview
 
-<figure><img src=".gitbook/assets/demurrage-money-header.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/money-header.png" alt=""><figcaption></figcaption></figure>
 
 Resources exploring money, the functions of money, the problems with existing forms of money and how demurrage represents a promising solution that could be adopted across Web3 ecosystems.
 
