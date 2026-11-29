@@ -26,4 +26,4 @@ The analysis builds on the [video course](https://silviogesell.com/video-course/
 * Financial or investment advice, or views on specific coins or tokens.
 * Code or technical specifications for implementing demurrage on a particular network.
 * The legal and regulatory treatment of network coins and tokens.
-* A holding charge on a national currency as part of the tax system, which the Tax resource covers.
+* A holding charge on a national currency as part of the tax system, which the [Tax resource](https://tax.economy2.org) covers.
