@@ -56,6 +56,14 @@ Demurrage may encourage circulation, but an excessive rate can accelerate moveme
 
 
 
+**Example: a national token used for wages and contracts**
+
+A worker receives 2,000 units each month, while a business holds a three-month payroll reserve. Both need predictable balances. A country introducing a holding charge must define the unit used for wages and debts, how existing contracts settle, who can change the rate and how holders can convert or withdraw. Reliance on wages and essential services can make exit much harder than leaving a local trading scheme, so these rules need to be settled and published before the charge begins.
+
+If the government also requires a public-services deposit, it needs to check that the balance remains available when a claim falls due. [Collateral, liquidity and public-services deposits](collateral-liquidity-and-public-services-deposits.md) follows such a claim and links to the fiscal and access decisions covered in Tax.
+
+
+
 ## **Local communities**
 
 Towns, cities and smaller geographic regions may create token money for local exchange.
@@ -97,6 +105,14 @@ Local governance remains vulnerable to concentration and low participation. A sm
 Identity can make one-person, one-vote arrangements more practical, but it requires agreement about who qualifies as a member of the community.
 
 The token design should reflect whether membership is based on residence, economic participation or another relationship.
+
+
+
+**Example: a voluntary local trading currency**
+
+A group of shops issues a redeemable token. A shop accepts 500 units and expects to pay a local supplier in a month. At 1% a year the holding charge for that month is about 0.42 units, while a 1% fee to redeem all 500 immediately would cost five units. Having a supplier willing to accept the tokens gives the shop a reason to keep them in circulation.
+
+The association can let members vote on the rate, publish redemption reserves and offer an exit window before a change. If merchants routinely redeem receipts before paying suppliers, the association should look first at acceptance and redemption terms, since weak circulation usually reflects too few places to spend the token.
 
 
 

@@ -3,6 +3,13 @@
 * [Overview](README.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
+## Introduction
+
+* [Demurrage money at a glance](introduction/demurrage-money-at-a-glance.md)
+* [The holding charge and the choices that follow](introduction/the-holding-charge-and-the-choices-that-follow.md)
+* [A simple worked example](introduction/a-simple-worked-example.md)
+* [Common questions](introduction/common-questions.md)
+
 ## Money
 
 * [Nature of exchange](money/nature-of-exchange.md)
@@ -14,6 +21,7 @@
 
 ## Web3 Networks
 
+* [Introduction to Web3](web3-networks/introduction-to-web3.md)
 * [From physical exchange to Web3 exchange](web3-networks/from-physical-exchange-to-web3-exchange.md)
 * [How Web3 networks operate](web3-networks/how-web3-networks-operate.md)
 * [Network coins & tokens](web3-networks/network-coins-and-tokens.md)
@@ -29,10 +37,11 @@
   * [Financial liquidity incentive options](web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md)
 * [Supply and price stability](web3-network-coins/supply-and-price-stability.md)
 * [Network development phases](web3-network-coins/network-development-phases.md)
-* [Recommended demurrage implementation](web3-network-coins/recommended-demurrage-implementation.md)
-* [Network coin tax data modelling](web3-network-coins/network-coin-tax-data-modelling.md)
+* [Who pays under holding charges and transaction fees?](web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md)
 * [Risks and challenges](web3-network-coins/risks-and-challenges.md)
+* [Recommended demurrage implementation](web3-network-coins/recommended-demurrage-implementation.md)
 * [The case for demurrage](web3-network-coins/the-case-for-demurrage.md)
+* [How to pilot, review and stop a holding charge](web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md)
 
 ## Web3 Tokens
 
@@ -41,7 +50,14 @@
 * [Token money adoption contexts](web3-tokens/token-money-adoption-contexts.md)
 * [Token money adoption possibilities](web3-tokens/token-money-adoption-possibilities.md)
 * [Implementation and usage possibilities](web3-tokens/implementation-and-usage-possibilities.md)
+* [Collateral, liquidity and public-services deposits](web3-tokens/collateral-liquidity-and-public-services-deposits.md)
+
+## Background
+
+* [A short history of demurrage](background/a-short-history-of-demurrage.md)
 
 ## Resources
 
-* [Web3 Economy](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/7sWb1PnaeuxJgiv6Qz4a/)
+* [Connections to related resources](resources/connections-to-related-resources.md)
+* [Glossary](resources/glossary.md)
+* [Sources and further reading](resources/sources-and-further-reading.md)

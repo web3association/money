@@ -50,6 +50,12 @@ A token representing a physical asset inherits some of that asset’s properties
 
 
 
+## **What does the issuer promise?**
+
+Before choosing a supply rule or a holding charge, an issuer should decide what promise the token makes to its users. A redeemable trading token needs a published redemption price, assets to meet claims and a rule for suspending redemption if those assets run short. A token with no redemption promise instead depends on people continuing to accept it. A stable target price alone tells a merchant little about whether a promised payment can be collected.
+
+
+
 ## **Tokens as money**
 
 A fungible token can be designed and adopted as money.
@@ -108,6 +114,14 @@ The token can prioritise stable purchasing power and local acceptance without ca
 
 
 
+**Example: one merchant, two balances**
+
+A merchant receives a community token on a network whose own coin carries a holding charge. Operators verify transfers and maintain the ledger. A transaction fee pays for submitting a transfer, and the holding charge accrues over time on network coin balances and funds the network treasury. A merchant holding ten network coins for fees pays the network’s charge on those ten coins.
+
+Suppose the merchant also holds 1,000 local trading tokens. The token issuer decides how units enter circulation, whether they can be redeemed and whether balances incur a charge. At a token rate of zero the merchant keeps all 1,000 tokens, although sending them may cost a network fee. At 1% a year, holding that balance for a year costs about ten tokens, in addition to any network fees. The network coin’s charge pays for the shared ledger, while any charge on the token follows the community’s own rules.
+
+
+
 ## **Tokens and financial liquidity**
 
 Tokens can provide liquidity within local and global financial markets.
@@ -154,6 +168,12 @@ This separation does not make token failure unimportant. A widely adopted token 
 
 
 
+## **Who bears the loss?**
+
+If a token issuer cannot honour redemptions, holders and merchants may lose money even while the underlying network continues validating transfers. A failure can also reach lenders or other tokens that accepted the first token as collateral. Record those exposures before assuming each currency can fail in isolation.
+
+
+
 ## **Competition between token systems**
 
 Because tokens can be created relatively easily, token money operates in a competitive environment.
@@ -165,3 +185,9 @@ This competition creates opportunities for experimentation but makes long-term d
 The ability to change systems rapidly can increase resilience. It also creates instability if communities repeatedly move between tokens or if new assets are introduced without sufficient reliability.
 
 Token money must therefore balance flexibility with predictability.
+
+
+
+## **Choose the design for its users**
+
+For how network coins and tokens compare as money, see [network coins & tokens](../web3-networks/network-coins-and-tokens.md). Continue to [token money design and governance](token-money-design-and-governance.md) for supply, redemption and rate choices, or [token money adoption contexts](token-money-adoption-contexts.md) for how those choices work out for countries, local and online communities and games.

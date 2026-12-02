@@ -1,5 +1,7 @@
 # Financial liquidity incentive options
 
+This is optional technical reading on reduced rates for liquidity providers. For the funding decision, compare [who pays under fees and holding charges](../who-pays-under-holding-charges-and-transaction-fees.md). Start here when a network needs to decide which lending, collateral or exchange positions qualify for a reduction.
+
 A financial liquidity incentive can create longer-term demand for a network coin that carries a periodic charge.
 
 Rather than rewarding passive storage, the network can reduce the charge when holders make their coins available for functions that benefit other participants. This can increase demand while improving the operation of the network’s financial markets.

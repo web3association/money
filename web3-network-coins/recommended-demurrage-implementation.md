@@ -1,5 +1,7 @@
 # Recommended demurrage implementation
 
+Compare [the costs of fee funding, a holding charge and mixed funding](who-pays-under-holding-charges-and-transaction-fees.md) and weigh [the risks](risks-and-challenges.md) before choosing parameters. The design below is the recommended starting point, introduced through [a time-limited pilot](how-to-pilot-review-and-stop-a-holding-charge.md) so that its rates are tested before the network relies on them.
+
 The recommended initial design is a fixed-supply network coin with a periodic percentage charge on balances. Collected coins are transferred to the network treasury and returned to circulation through node compensation and approved expenditure. Selected uses that directly support the network receive reduced rates.
 
 This should be treated as an initial monetary design rather than a permanent configuration. Rates and incentives should begin conservatively and change only in response to sustained evidence.
@@ -43,7 +45,7 @@ Funding should normally be released against milestones or observable contributio
 
 The protocol should establish:
 
-* A **base rate** for ordinary wallet and contract balances
+* **Base rate** for ordinary wallet and contract balances
 * **Reduced rates** for positions that provide defined network benefits
 
 The initial qualifying uses should be limited to:
@@ -84,7 +86,7 @@ Multi-asset lending, stablecoin issuance, collateralised debt positions, derivat
 
 ## **Transaction fees**
 
-Demurrage income should provide the base funding for network operation, transaction fees can still be used for resource allocation and spam prevention.
+Demurrage income should provide the base funding for network operation. Transaction fees can still be used for resource allocation and spam prevention.
 
 Fees should be set near the minimum required to prevent excessive resource consumption. They should not be expected to fund the entire operating budget. If another reliable and inclusive anti-spam mechanism becomes available, fees may be reduced further.
 
@@ -102,7 +104,7 @@ A modest base rate should be introduced during the growth phase using:
 * A defined maximum adjustment within each governance period
 * Sufficient transition time for wallets, contracts and financial positions
 
-As the network matures, the rate may be adjusted in relation to low-risk staking and lending returns. If dispersion remains an objective, passive or low-risk positions should not consistently provide a net return that increases their share of the coin supply.
+As the network matures, the rate may be adjusted in relation to low-risk staking and lending returns. Because dispersion is an objective, passive or low-risk positions should not consistently provide a net return that increases their share of the coin supply.
 
 Transitions should depend on network conditions rather than fixed dates. Relevant conditions include application use, liquidity, staking participation, node decentralisation, ownership distribution and the treasury’s ability to use collected income effectively.
 
@@ -114,7 +116,7 @@ Rate changes should be infrequent, gradual and predictable.
 
 The governance framework should specify:
 
-* Who can propose and approve a change or which of changes are automated
+* Who can propose and approve a change, and which changes are automated
 * The indicators used to evaluate proposals
 * The permitted range for the base and reduced rates
 * The maximum size of an adjustment

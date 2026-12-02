@@ -134,34 +134,6 @@ The network replaces the central ledger operator with a protocol and a distribut
 
 
 
-## **Wallet based control**
-
-Web3 assets are commonly controlled through digital wallets. A wallet allows its user to create and authorise transactions using cryptographic credentials.
-
-The ledger records which addresses control particular assets. A valid transaction changes the recorded state by moving an asset from one address to another or by executing instructions within a smart contract.
-
-The wallet itself does not necessarily hold the asset in the same way that a physical wallet contains banknotes. The asset exists as part of the network’s ledger state, while the wallet manages the credentials needed to control it.
-
-This gives users a more direct relationship with the ledger. They do not necessarily require an institution to maintain an account in their name and approve every transfer.
-
-However, direct control also creates responsibility. If users lose access to their credentials, there may be no central institution capable of restoring access. Transactions may also be difficult or impossible to reverse after the network has confirmed them.
-
-
-
-## **Permissionless access**
-
-Many Web3 networks are designed to be open and permissionless. A user can create a wallet and interact with the network without first opening an account with a bank or receiving approval from the network’s operators.
-
-Permissionless access does not mean that every application or service built on the network is unrestricted. Individual interfaces, exchanges and businesses may impose identity requirements or limit access according to applicable laws.
-
-It means that the underlying protocol does not ordinarily require each user to enter a direct customer relationship with a central network administrator.
-
-Node operators must follow the network’s consensus rules when processing transactions. A single operator generally cannot unilaterally change a user’s balance or permanently prevent a valid transaction from being submitted. Censorship becomes more difficult when control is distributed across many independent operators, although it may still occur if sufficient participants coordinate or if access becomes concentrated.
-
-The degree of openness and decentralisation differs between networks. Some distribute control broadly, while others depend more heavily on a small number of operators or organisations.
-
-
-
 ## **The asset and the exchange infrastructure**
 
 Web3 networks create an important distinction between the infrastructure that facilitates exchange and the asset being exchanged.
@@ -176,44 +148,4 @@ For example, Alice might transfer a token representing a fiat currency while pay
 
 This separation is one of the principal differences between conventional digital banking and programmable Web3 networks.
 
-
-
-## **Network coins**
-
-A network coin is a digital asset native to a Web3 network. It commonly plays a role in paying for network usage and compensating the operators who verify, process and store transactions.
-
-Examples include ETH on Ethereum, SOL on Solana and ADA on Cardano.
-
-The coin helps create an internal economic relationship between users and network operators. Users create demand for network resources by submitting transactions. Node operators provide the hardware, software and operational effort required to maintain the ledger. The network coin can transfer value between these participants.
-
-The coin may also be involved in securing or governing the network, depending on its design.
-
-A network coin can be used as money, but that does not necessarily need to be its principal function. Its defining characteristic is that it is native to the network and connected to the operation of the underlying infrastructure.
-
-
-
-## **Tokens**
-
-Many Web3 networks also allow users and developers to create tokens. Tokens are digital assets implemented through the network’s programmable functionality rather than as the native coin of the protocol.
-
-A token can represent a wide range of things, including a form of money, a financial claim, ownership of an asset, membership, access or participation.
-
-Stablecoins such as USDC and USDT are examples of tokens designed to maintain a value connected to a fiat currency. Other tokens may represent commodities, property, application-specific rights or entirely digital assets.
-
-Because many tokens can exist on the same network, Alice and Bob have greater flexibility in deciding what they will exchange. They are not necessarily limited to a national currency or to the network’s native coin.
-
-A token only functions as money when people are willing to accept and use it in that role. Creating a token does not automatically give it value or make it a medium of exchange.
-
-
-
-## **Programmable exchange**
-
-Web3 networks can also support smart contracts. A smart contract is a program deployed on the network that executes according to predefined rules.
-
-Instead of transferring an asset directly from Alice to Bob, the participants may place assets into a smart contract. The contract can then transfer them when specified conditions are satisfied.
-
-This makes it possible for the network to facilitate more than a simple payment. It can support exchanges, loans, collateral arrangements and other agreements involving digital assets.
-
-The rules are executed by the network rather than by a single payment provider. This can reduce reliance on central intermediaries, but it also creates technical risks. Errors in the contract may produce unintended outcomes, and changing a deployed contract can be difficult.
-
-The operation of smart contracts and the distinction between native network coins and user-created tokens depend on the underlying structure of the Web3 network.
+The next page, [How Web3 networks operate](how-web3-networks-operate.md), explains wallets, nodes, consensus and smart contracts in more detail. The difference between the network coin and the tokens created on a network is then examined in [Network coins & tokens](network-coins-and-tokens.md).
