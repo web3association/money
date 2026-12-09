@@ -1,3 +1,9 @@
+---
+description: >-
+  Possible adoption paths for token money, from a few dominant currencies to
+  many coexisting community currencies competing on shared networks.
+---
+
 # Token money adoption possibilities
 
 The number of token-based monetary systems that will achieve adoption cannot be known in advance.
@@ -10,7 +16,7 @@ The structure of Web3 networks makes the final possibility the most consistent w
 
 
 
-## **No token money**
+## No token money
 
 One possible outcome is that no token becomes widely adopted as money. Users rely primarily on the native network coin for payments as well as network fees.
 
@@ -28,7 +34,7 @@ For these reasons, an outcome with no token money is possible but unlikely for a
 
 
 
-## **One global token**
+## One global token
 
 A token could become widely accepted across countries and applications.
 
@@ -46,7 +52,7 @@ Stablecoins already demonstrate how a token linked to a major currency can achie
 
 
 
-## **Several global tokens**
+## Several global tokens
 
 Another possibility is that a small number of tokens achieve broad international adoption.
 
@@ -62,7 +68,7 @@ Widely adopted tokens may therefore coexist while one or a small number become c
 
 
 
-## **Community-specific token money**
+## Community-specific token money
 
 Countries, local regions, online communities and games can each create their own money.
 
@@ -72,11 +78,11 @@ Community money only needs sufficient acceptance within its intended environment
 
 This lowers the threshold for useful adoption. A token can succeed within one economy even when it is largely unknown elsewhere.
 
-Users interacting across communities can exchange between token systems through the network’s financial markets.
+Users interacting across communities can exchange between token systems through the network's financial markets.
 
 
 
-## **Many coexisting forms of money**
+## Many coexisting forms of money
 
 The most likely broad outcome is that many token monetary systems coexist with the network coin.
 
@@ -92,7 +98,7 @@ Successful ideas may spread to other token systems, while poorly governed tokens
 
 
 
-## **Competition and experimentation**
+## Competition and experimentation
 
 The ease of creating tokens reduces the cost of monetary experimentation.
 
@@ -106,7 +112,7 @@ Competition therefore operates continuously rather than only when a national mon
 
 
 
-## **Rapid migration**
+## Rapid migration
 
 Digital wallets make movement between monetary systems much faster than movement between physical currencies.
 
@@ -122,7 +128,7 @@ Rapid exit provides discipline but can also intensify a monetary crisis.
 
 
 
-## **Systemic failure and replacement**
+## Systemic failure and replacement
 
 A token can fail because of technical defects, poor governance, loss of backing, excessive issuance or declining acceptance.
 
@@ -136,7 +142,7 @@ The possibility of replacement should not be used to justify careless design. It
 
 
 
-## **Acceptance and network effects**
+## Acceptance and network effects
 
 A monetary token becomes more useful as more people and businesses accept it.
 
@@ -150,7 +156,7 @@ However, acceptance can decline if holders expect depreciation, governance failu
 
 
 
-## **Monetary diversity and conversion**
+## Monetary diversity and conversion
 
 Using many forms of money introduces conversion costs. Participants may receive one token while preferring to hold another.
 
@@ -164,7 +170,7 @@ Community-specific money therefore benefits from connections to deeper global ma
 
 
 
-## **Governance diversity**
+## Governance diversity
 
 Many token systems allow different governance models to coexist.
 
@@ -174,11 +180,11 @@ This diversity allows users to choose systems aligned with their preferences.
 
 It also makes comparison difficult. Participants must understand who controls each token, how supply can change and what happens during a dispute or technical failure.
 
-Governance becomes part of the asset’s value proposition. A token with reliable and legitimate decision-making may retain demand even when another token offers lower costs.
+Governance becomes part of the asset's value proposition. A token with reliable and legitimate decision-making may retain demand even when another token offers lower costs.
 
 
 
-## **The likely relationship between coins and tokens**
+## The likely relationship between coins and tokens
 
 The network coin and token money are unlikely to compete for exactly the same role.
 

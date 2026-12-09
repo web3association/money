@@ -1,3 +1,9 @@
+---
+description: >-
+  How transferring money evolved from physical cash and centralised bank ledgers
+  to decentralised Web3 networks.
+---
+
 # From physical exchange to Web3 exchange
 
 The mechanisms used to transfer money have changed substantially over time. Physical money can be exchanged directly between two people, while digital exchange generally requires a system that records changes in ownership on a ledger.
@@ -8,7 +14,7 @@ This changes how transactions are recorded, who is responsible for facilitating 
 
 
 
-## **Physical exchange**
+## Physical exchange
 
 Historically, many monetary exchanges involved the physical transfer of an asset from one participant to another. Commodity money, coins and banknotes are examples of physical instruments that can be handed directly to another person.
 
@@ -24,11 +30,11 @@ However, once the participants are in the same place and agree to the exchange, 
 
 
 
-## **Physical money and final settlement**
+## Physical money and final settlement
 
 A physical cash transaction normally provides immediate settlement. Once Alice hands the coin to Bob and receives the bread, the monetary part of the exchange is complete.
 
-The payment does not remain dependent on Alice’s bank balance, a payment provider or a later reconciliation process. Alice cannot ordinarily reverse the transaction remotely after Bob has accepted the coin.
+The payment does not remain dependent on Alice's bank balance, a payment provider or a later reconciliation process. Alice cannot ordinarily reverse the transaction remotely after Bob has accepted the coin.
 
 This directness is one of the distinctive characteristics of physical cash. The instrument used as money and the mechanism used to transfer it are closely connected. Transferring possession of the physical money completes the payment.
 
@@ -36,27 +42,27 @@ This does not mean that every physical monetary system operates without institut
 
 
 
-## **Digital fiat exchange**
+## Digital fiat exchange
 
 Digital money cannot be transferred through the physical movement of an instrument. Instead, ownership is represented by records held within a ledger or account system.
 
 Suppose Alice has £2 in her bank account and Bob accepts card payments. When Alice uses her debit card, she does not physically transfer money to Bob. She sends an instruction asking the relevant financial institutions to update their records.
 
-Alice’s bank must determine whether she has access to sufficient funds and whether the transaction is permitted. Bob’s payment provider and bank must process the corresponding information so that Bob’s account is credited. The institutions involved reconcile their records through the wider payment and banking system.
+Alice's bank must determine whether she has access to sufficient funds and whether the transaction is permitted. Bob's payment provider and bank must process the corresponding information so that Bob's account is credited. The institutions involved reconcile their records through the wider payment and banking system.
 
-The exchange therefore depends on one or more intermediaries. These may include Alice’s bank, Bob’s bank, a card network, a payment processor and other financial infrastructure.
+The exchange therefore depends on one or more intermediaries. These may include Alice's bank, Bob's bank, a card network, a payment processor and other financial infrastructure.
 
 The exact number of institutions involved depends on the payment method. A transfer between accounts at the same bank may be handled internally, while a card payment between different banks may pass through several systems.
 
 
 
-## **Account-based ownership**
+## Account-based ownership
 
 In a digital fiat system, Alice and Bob do not directly possess identifiable digital pounds in the same way that they might possess particular physical coins.
 
-Their balances are claims recorded by their financial institutions. If Alice’s account shows £100, the bank’s ledger records an obligation to provide or transfer that value according to the terms of the account.
+Their balances are claims recorded by their financial institutions. If Alice's account shows £100, the bank's ledger records an obligation to provide or transfer that value according to the terms of the account.
 
-A payment changes these ledger entries. Alice’s available balance decreases, and Bob’s balance increases after the transaction is processed and settled.
+A payment changes these ledger entries. Alice's available balance decreases, and Bob's balance increases after the transaction is processed and settled.
 
 This account-based structure makes digital exchange possible across long distances and without the physical transport of money. It supports online commerce, recurring payments and rapid transfers between large numbers of participants.
 
@@ -64,7 +70,7 @@ However, it also means that users depend on institutions responsible for maintai
 
 
 
-## **Authorisation and access**
+## Authorisation and access
 
 Banks and payment providers determine who can use their services and under what conditions. Customers commonly need to complete identity and know-your-customer processes so that institutions can comply with legal and regulatory requirements.
 
@@ -78,7 +84,7 @@ The practical ability to use the money depends on continued access to the accoun
 
 
 
-## **Transaction fees**
+## Transaction fees
 
 Banks and payment providers incur costs when operating digital payment systems. These include the costs of technical infrastructure, administration, customer service, fraud prevention, compliance and dispute resolution.
 
@@ -94,13 +100,13 @@ This arrangement is simple for users, but it connects access to the payment syst
 
 
 
-## **Centralised ledgers**
+## Centralised ledgers
 
-A digital fiat payment system relies on ledgers controlled by particular institutions. Alice’s bank is responsible for her account, while Bob’s bank is responsible for his.
+A digital fiat payment system relies on ledgers controlled by particular institutions. Alice's bank is responsible for her account, while Bob's bank is responsible for his.
 
 The wider banking and payment system coordinates these separate records so that transfers between institutions can be settled correctly.
 
-This structure is centralised in the sense that authorised institutions control the relevant ledgers and determine which transactions they will accept. Customers can inspect their own account records, but they do not ordinarily participate directly in maintaining the banking system’s ledger.
+This structure is centralised in the sense that authorised institutions control the relevant ledgers and determine which transactions they will accept. Customers can inspect their own account records, but they do not ordinarily participate directly in maintaining the banking system's ledger.
 
 The institutions are responsible for correcting errors, managing disputes and protecting the integrity of their records. Users must trust that these institutions will maintain accurate balances and continue honouring their obligations.
 
@@ -108,7 +114,7 @@ Centralisation can provide clear responsibility and efficient administration, bu
 
 
 
-## **International digital payments**
+## International digital payments
 
 Digital fiat payments are highly effective within established domestic banking systems, but international transfers can involve additional complexity.
 
@@ -120,13 +126,13 @@ These limitations have created interest in digital systems that can transfer val
 
 
 
-## **Web3 exchange**
+## Web3 exchange
 
 Web3 networks provide an alternative way to record and process digital transactions. Instead of relying on a single bank or payment company to maintain the authoritative ledger, multiple network participants maintain and verify a shared record.
 
-These participants are commonly known as node operators. They run software that applies the network’s rules, verifies submitted transactions and stores information about the state of the ledger.
+These participants are commonly known as node operators. They run software that applies the network's rules, verifies submitted transactions and stores information about the state of the ledger.
 
-When Alice sends a digital asset to Bob through a Web3 network, she creates and authorises a transaction using her wallet. The transaction is submitted to the network, where it is verified and included in the shared ledger according to the network’s consensus process.
+When Alice sends a digital asset to Bob through a Web3 network, she creates and authorises a transaction using her wallet. The transaction is submitted to the network, where it is verified and included in the shared ledger according to the network's consensus process.
 
 Bob does not need to use the same bank as Alice. Both participants interact with the same network protocol.
 
@@ -134,7 +140,7 @@ The network replaces the central ledger operator with a protocol and a distribut
 
 
 
-## **The asset and the exchange infrastructure**
+## The asset and the exchange infrastructure
 
 Web3 networks create an important distinction between the infrastructure that facilitates exchange and the asset being exchanged.
 
@@ -144,7 +150,7 @@ A programmable Web3 network can support many different digital assets. Alice and
 
 The network may require its own native coin to pay for processing and recording the transaction. Alice could therefore transfer one asset to Bob while using a different asset to pay the network.
 
-For example, Alice might transfer a token representing a fiat currency while paying the transaction cost with the network’s native coin. The token is the asset exchanged between Alice and Bob, while the network coin compensates the infrastructure that processes the transfer.
+For example, Alice might transfer a token representing a fiat currency while paying the transaction cost with the network's native coin. The token is the asset exchanged between Alice and Bob, while the network coin compensates the infrastructure that processes the transfer.
 
 This separation is one of the principal differences between conventional digital banking and programmable Web3 networks.
 

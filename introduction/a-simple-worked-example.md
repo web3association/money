@@ -1,3 +1,9 @@
+---
+description: >-
+  A step-by-step comparison following one sum of money through ordinary money,
+  money with a holding charge and a Web3 network coin.
+---
+
 # A simple worked example
 
 This example follows one sum of money through three arrangements: ordinary money, money with a holding charge, and a holding charge applied on a Web3 network.
@@ -26,9 +32,9 @@ Lending still has costs of its own. Her money is tied up until Bob repays, and s
 
 ## On a Web3 network
 
-On a Web3 network, the ledger applies the charge automatically. Suppose a network’s coin carries a standard rate of 5 per cent a year, with productive positions such as lending paying 3 per cent.
+On a Web3 network, the ledger applies the charge automatically. Suppose a network's coin carries a standard rate of 5 per cent a year, with productive positions such as lending paying 3 per cent.
 
-* **Held idle,** Alice’s 1,000 coins pay about 50 coins a year to the network’s treasury.
+* **Held idle,** Alice's 1,000 coins pay about 50 coins a year to the network's treasury.
 * **Lent through a lending protocol** earning 2 per cent, they pay about 30 coins and earn about 20, so the year costs her about 10 coins.
 
 The treasury receives about 50 coins if Alice keeps the reserve idle, or about 30 if she lends. It spends what it collects on node operation, maintenance and development, so the coins return to circulation and transaction fees can stay low. And because a small net cost remains even on productive positions, nobody can keep increasing their share of the coin simply by holding it.
@@ -39,8 +45,8 @@ The treasury receives about 50 coins if Alice keeps the reserve idle, or about 3
 
 * Ordinary money rewards waiting, which strengthens the position of whoever holds it.
 * A holding charge removes that reward without preventing saving or lending.
-* Lending still involves risk. A lower interest bill can make Bob’s oven affordable, but demand for bread and the risk of default still shape the loan.
+* Lending still involves risk. A lower interest bill can make Bob's oven affordable, but demand for bread and the risk of default still shape the loan.
 * On a Web3 network the charge can be collected automatically and used to fund the network itself.
 * Productive uses pay less, but a small net cost remains so that holding alone does not compound.
 
-The figures are illustrative. [Who pays under holding charges and transaction fees?](../web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) follows Bob’s repayment, a possible default and a full network budget, and [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md) discusses the rates a network might choose.
+The figures are illustrative. [Who pays under holding charges and transaction fees?](../web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) follows Bob's repayment, a possible default and a full network budget, and [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md) discusses the rates a network might choose.

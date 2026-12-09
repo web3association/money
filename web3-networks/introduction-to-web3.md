@@ -1,3 +1,9 @@
+---
+description: >-
+  An overview of how the web evolved towards Web3, what a Web3 network is and
+  why shared ledgers matter for money.
+---
+
 # Introduction to Web3
 
 The previous section explained why money that can be held at almost no cost gives its holders an advantage, and how demurrage could reduce it. The rest of this resource applies those ideas to Web3 networks.
@@ -24,11 +30,11 @@ Web 2.0 made it easy for anyone to publish and take part online. However, the pl
 
 ## Web3: read, write and own
 
-Web3 is the latest and ongoing stage of the web’s development. It is characterised by an effort to decentralise the services people use online, so that control over money, data and identity is not concentrated in a few organisations.
+Web3 is the latest and ongoing stage of the web's development. It is characterised by an effort to decentralise the services people use online, so that control over money, data and identity is not concentrated in a few organisations.
 
 Instead of relying on one company to keep the authoritative record of who owns what, Web3 services are built on networks that many independent participants operate together. These networks keep a shared record, and the rules for changing it are set out in openly published software.
 
-This allows people to hold and transfer digital assets directly, rather than holding a balance on a platform that the platform controls. It is where the idea of ownership in “read, write and own” comes from.
+This allows people to hold and transfer digital assets directly, rather than holding a balance on a platform that the platform controls. It is where the idea of ownership in "read, write and own" comes from.
 
 The term Web3 was coined in 2014 by Gavin Wood, a co-founder of Ethereum. It is sometimes written as Web 3.0, although that name has also been used for other ideas, such as the semantic web. This resource uses Web3 only in the sense described here.
 
@@ -39,7 +45,7 @@ The term Web3 was coined in 2014 by Gavin Wood, a co-founder of Ethereum. It is 
 Web3 networks and the services built on them usually share several characteristics:
 
 * **Decentralised operation.** The network is run by many independent operators rather than by a single organisation.
-* **A shared, verifiable record.** Transactions are recorded on a ledger that anyone can inspect and check against the network’s rules.
+* **A shared, verifiable record.** Transactions are recorded on a ledger that anyone can inspect and check against the network's rules.
 * **Open-source software.** The software is usually public, so anyone can examine the rules, run the software themselves or build on it.
 * **Permissionless access.** Anyone can usually create a wallet and use the network without needing approval from an account provider.
 * **Direct ownership.** People control their assets with their own cryptographic credentials rather than through an account that someone else holds for them.
@@ -50,7 +56,7 @@ These are aims rather than guarantees. Networks differ in how decentralised and 
 
 ## What is a Web3 network?
 
-A Web3 network is a digital system in which many independent computers keep a shared record of balances and transactions, and agree on changes to that record by following a common set of rules. The record is known as a distributed ledger. The rules are defined by the network’s protocol and applied by the software that each participant runs.
+A Web3 network is a digital system in which many independent computers keep a shared record of balances and transactions, and agree on changes to that record by following a common set of rules. The record is known as a distributed ledger. The rules are defined by the network's protocol and applied by the software that each participant runs.
 
 Bitcoin, launched in 2009, was the first widely used network of this kind and was designed mainly to transfer its own coin. Ethereum, launched in 2015, added general-purpose programs known as smart contracts, which made it possible to create tokens and applications on top of the network. Much of this resource assumes a programmable network of this kind, since tokens and smart contracts depend on it.
 
@@ -61,10 +67,10 @@ Bitcoin, launched in 2009, was the first widely used network of this kind and wa
 Most Web3 networks are built from the same basic parts:
 
 * **Distributed ledger.** The shared record of which addresses control which assets. Many participants hold copies, and no single copy is the authority. Most networks are blockchains, which group transactions into blocks, each linked to the one before it.
-* **Nodes and node operators.** Nodes are computers running the network’s software. They check that transactions follow the rules and keep the ledger up to date. The people and organisations that run them are node operators.
+* **Nodes and node operators.** Nodes are computers running the network's software. They check that transactions follow the rules and keep the ledger up to date. The people and organisations that run them are node operators.
 * **Consensus.** The process through which nodes agree on which transactions are accepted and in what order, even when some participants are unreliable or dishonest. Proof of work and proof of stake are the best-known approaches.
 * **Wallets.** The software people use to manage the credentials that control their assets and to authorise transactions.
-* **The network coin.** The network’s native asset. It is used to pay for transactions and reward node operators and, on many networks, to secure consensus or take part in governance. Examples include ETH on Ethereum, SOL on Solana and ADA on Cardano.
+* **The network coin.** The network's native asset. It is used to pay for transactions and reward node operators and, on many networks, to secure consensus or take part in governance. Examples include ETH on Ethereum, SOL on Solana and ADA on Cardano.
 * **Smart contracts and tokens.** Smart contracts are programs that the network runs according to fixed rules. They can be used to create tokens, which can represent money, ownership, membership or other forms of value.
 
 The diagram below shows how these parts fit together. The infrastructure and the network coin make up the protocol level, which every user of the network depends on. Tokens and applications are built on top of it and can be designed for particular communities and purposes.
@@ -77,7 +83,7 @@ The diagram below shows how these parts fit together. The infrastructure and the
 
 Suppose Alice wants to send Bob some coins. She uses her wallet to create a transaction and authorise it with her credentials, and the wallet sends it to the network.
 
-Nodes check that Alice controls the coins and has not already spent them. The network’s consensus process places the transaction in order with others, and the ledger is updated so that the coins are recorded against Bob’s address. Alice pays a small fee in the network coin, which goes towards the operators who processed the transaction.
+Nodes check that Alice controls the coins and has not already spent them. The network's consensus process places the transaction in order with others, and the ledger is updated so that the coins are recorded against Bob's address. Alice pays a small fee in the network coin, which goes towards the operators who processed the transaction.
 
 No bank or payment company keeps the definitive record of the transfer. The record is kept and checked by the network as a whole.
 

@@ -1,3 +1,9 @@
+---
+description: >-
+  Worked numerical comparisons showing how network costs fall on different users
+  under transaction fees, holding charges and mixed funding.
+---
+
 # Who pays under holding charges and transaction fees?
 
 Suppose a network needs £10,000 for one year of operator costs. It processes 100,000 transactions, the annual average balance subject to the standard charge is one million coins, and one coin buys £1. Hold those assumptions fixed for the first comparison. The options below all meet the same budget before collection costs.
@@ -16,11 +22,11 @@ Suppose a network needs £10,000 for one year of operator costs. It processes 10
 
 An occasional holder averaging 100 coins and making two transactions pays 0.20 coin under fees, 1 coin under the holding charge or 0.60 coin under mixed funding. A frequent user averaging 20 coins and making 200 transactions pays 20, 0.20 or 10.10 coins respectively.
 
-A bakery averaging 2,000 coins for wages and ingredients and making 50 transactions pays 5, 20 or 12.50 coins. A balance can look idle on the ledger while it serves as next week’s payroll. The operator receives 10,000 coins under each baseline design. Its ability to pay bills depends on what those coins buy when spent.
+A bakery averaging 2,000 coins for wages and ingredients and making 50 transactions pays 5, 20 or 12.50 coins. A balance can look idle on the ledger while it serves as next week's payroll. The operator receives 10,000 coins under each baseline design. Its ability to pay bills depends on what those coins buy when spent.
 
 
 
-## Follow Alice’s money through Bob’s bakery
+## Follow Alice's money through Bob's bakery
 
 The [introductory example](../introduction/a-simple-worked-example.md) uses larger rates to make the cash flows easy to see. Assume one coin is worth £1 throughout the year, charges settle once on the opening balance, and there are no fees. Alice needs to decide what to do with 1,000 coins.
 
@@ -51,7 +57,7 @@ Source: [https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn\_1r
 **Key takeaways**
 
 * **Fee-only funding puts the cost on active users.** People who hold the coin idle pay nothing towards the network, while those who use it pay every fee. Above, the frequent user pays 20 coins under fees but 0.20 under a holding charge. Raising fees to fund a treasury makes this worse and gives active users a reason to move to cheaper networks. The bakery shows the exception: a business holding working balances pays more under a holding charge, which is why reduced rates and qualification rules matter.
-* **Fees can be low under either design, but income is steadier under a holding charge.** If operators are paid a fixed amount for their work, both designs can cut fees once that cost is covered. A fee-funded network has to forecast transaction volume and usually keeps a buffer so operators are always paid, and a fall in volume or price cuts their income. A holding charge does not depend on volume, so it gives operators more reliable income, although it still depends on the coin’s price.
+* **Fees can be low under either design, but income is steadier under a holding charge.** If operators are paid a fixed amount for their work, both designs can cut fees once that cost is covered. A fee-funded network has to forecast transaction volume and usually keeps a buffer so operators are always paid, and a fall in volume or price cuts their income. A holding charge does not depend on volume, so it gives operators more reliable income, although it still depends on the coin's price.
 * **A holding charge needs lasting demand to sustain it.** Open-source networks can be copied and run with a lower charge once development costs fall. A network that wants to keep its charge above the bare cost of operation needs incentives for productive use, or network effects strong enough that users stay.
 
 
@@ -66,7 +72,7 @@ Source: [https://docs.google.com/spreadsheets/d/1M6G4NXRzf\_ECmqUrcjCrB5RITkoSHT
 
 **Key takeaways**
 
-* **Coins disperse when the charge is above the yield holders can earn.** Most holders then gradually own fewer coins, which spreads ownership more widely, prevents it concentrating and strengthens the network’s decentralisation and security. Because the coin’s price may rise, owning fewer coins does not necessarily mean a holder loses purchasing power.
+* **Coins disperse when the charge is above the yield holders can earn.** Most holders then gradually own fewer coins, which spreads ownership more widely, prevents it concentrating and strengthens the network's decentralisation and security. Because the coin's price may rise, owning fewer coins does not necessarily mean a holder loses purchasing power.
 * **Some holders can still increase their share for a time.** A few may earn more than the charge from well-chosen liquidity positions. This is not a concern for concentration, because those returns come from taking real risk and supplying markets that have genuine demand.
 * **Price appreciation makes it harder for large holders to keep their share.** As the price rises, buying back the coins taken by the charge costs more. A small holder can top up easily, but a large holder needs ever-larger purchases. This is where the charge matters most: it stops large holders increasing their position indefinitely.
 * **Rapid appreciation may call for a supply increase.** If simply holding the coin pays better than supplying liquidity, the coin becomes less useful for lending and exchange. A small, predictable increase in supply can slow appreciation, although the right amount is hard to judge. Until reliable tools exist, a network can accept some appreciation and use the holding charge to capture part of that unearned gain.

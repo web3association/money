@@ -1,3 +1,9 @@
+---
+description: >-
+  An illustrative trial design for testing a network coin holding charge against
+  a baseline, monitoring outcomes and winding down safely if needed.
+---
+
 # How to pilot, review and stop a holding charge
 
 A pilot should answer whether a holding charge can pay for a useful service at an acceptable cost to its users. Begin with one network function, a published budget and a fixed review date. The following is an illustrative trial design.

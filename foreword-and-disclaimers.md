@@ -10,7 +10,7 @@ _George Lovegrove_
 
 
 
-## **Disclaimers**
+## Disclaimers
 
 As mentioned above, the original version of this resource was based on the material in Josh Sidman's [video course](https://www.youtube.com/watch?v=-tD_qkVrb7k\&list=PLOJIrice_aQHAbgeyEmK-LnQZrVv0nH_m). The work that followed is my own analysis of how those ideas could be applied to Web3 networks, and what that means for future systems of money.
 

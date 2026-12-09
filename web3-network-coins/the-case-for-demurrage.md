@@ -1,3 +1,9 @@
+---
+description: >-
+  The competitive and lifecycle arguments for demurrage on Web3 network coins,
+  alongside the conditions required for it to succeed.
+---
+
 # The case for demurrage
 
 The preceding analysis has compared some of the differences between storable and demurrage based solutions for Web3 network coins and their effects on funding, transaction costs, coin availability, demand and ownership concentration.
@@ -6,7 +12,7 @@ Demurrage is most compelling when these objectives must be addressed together. I
 
 
 
-## **The competitive case**
+## The competitive case
 
 Web3 networks operate in a highly open and competitive environment. Their software is commonly open source, allowing competitors to reproduce successful technical features and offer alternative economic terms. A network cannot rely indefinitely on proprietary technology or user lock-in. It must continue providing benefits that justify the cost of participation.
 
@@ -20,7 +26,7 @@ This advantage is conditional. A competitor can also copy the demurrage mechanis
 
 
 
-## **Network effects and established competitors**
+## Network effects and established competitors
 
 Economic design alone does not guarantee adoption. Established networks benefit from users, applications, token markets, identities and financial liquidity that cannot be reproduced immediately by copying software.
 
@@ -32,7 +38,7 @@ Established networks can respond by changing their own economic models. Competit
 
 
 
-## **The lifecycle case**
+## The lifecycle case
 
 The strength of the case for demurrage changes as a network develops.
 
@@ -46,7 +52,7 @@ This does not justify automatic increases based only on the age of the network. 
 
 
 
-## **Is demurrage inevitable?**
+## Is demurrage inevitable?
 
 Demurrage is not technically inevitable. Some networks may operate successfully with limited ongoing development, voluntary funding, commercial sponsorship or sufficient transaction-fee income. Others may accept concentrated ownership or prioritise nominal balance preservation.
 
@@ -63,7 +69,7 @@ The mechanism may also appear under different names, including a network coin ta
 
 
 
-## **Conditions for success**
+## Conditions for success
 
 Demurrage should be judged by its outcomes rather than by the existence or size of the charge. Its comparative case depends on whether the network can:
 
@@ -80,7 +86,7 @@ Conversely, if a network demonstrates that demurrage can sustain lower fees, eff
 
 
 
-## **Conclusion**
+## Conclusion
 
 Demurrage changes the network coin from an asset that can be retained indefinitely at negligible direct cost into one whose possession carries an ongoing responsibility. Holders remain free to keep the coin, use it productively or exchange it, but passive control is no longer entirely separated from the cost of maintaining the system that gives the asset its utility.
 
