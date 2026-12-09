@@ -1,3 +1,9 @@
+---
+description: >-
+  How Web3 networks keep a shared ledger through transactions, wallets, node
+  operators and consensus.
+---
+
 # How Web3 networks operate
 
 A Web3 network is a digital system in which multiple participants maintain and update a shared ledger according to a common set of rules. Instead of placing the authoritative record under the control of a single bank, company or database administrator, the network distributes responsibility across node operators running compatible software.

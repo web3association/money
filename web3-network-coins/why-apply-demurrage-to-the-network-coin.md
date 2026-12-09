@@ -1,3 +1,9 @@
+---
+description: >-
+  The advantages of a holding charge on the network coin for the coin itself,
+  the network, its treasury and wider society.
+---
+
 # Why apply demurrage to the network coin?
 
 Demurrage is a recurring charge applied to the possession of a monetary balance. Its purpose is to increase the cost of prolonged retention and create an incentive to spend, lend, invest or otherwise make the asset available.

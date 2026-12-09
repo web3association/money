@@ -1,3 +1,9 @@
+---
+description: >-
+  Why a Web3 network needs its own coin, and its role in paying for resources,
+  compensating nodes, consensus and governance.
+---
+
 # Role and necessity of the network coin
 
 A network coin is the native fungible asset of a Web3 network. It is recognised directly by the protocol and is commonly used to pay for network resources, compensate node operators and support the network’s security.

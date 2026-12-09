@@ -1,3 +1,9 @@
+---
+description: >-
+  The components of an interest rate, from the risk-free rate and risk premium
+  to inflation and administrative costs.
+---
+
 # Interest
 
 Interest is commonly understood as the additional amount paid by a borrower to a lender in return for the temporary use of money. A borrower must usually repay more than the amount originally received, while a lender expects to recover the amount provided together with an additional return.

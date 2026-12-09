@@ -1,3 +1,9 @@
+---
+description: >-
+  The case for a small holding charge on money and on Web3 network coins, and
+  the main proposals that follow from it.
+---
+
 # Demurrage money at a glance
 
 This resource argues for a small, regular holding charge, known as demurrage, on two things: **money**, including the token money that nations and communities issue, and **the coin of each Web3 network**. Web3 networks are where such a charge can be applied reliably, because every balance is recorded on a shared ledger.

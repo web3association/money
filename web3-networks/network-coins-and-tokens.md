@@ -1,3 +1,9 @@
+---
+description: >-
+  The difference between a network's native coin and the tokens created on it,
+  including stablecoins.
+---
+
 # Network coins & tokens
 
 Web3 networks can support several kinds of digital assets. The most important distinction for this analysis is between the coin native to the network and tokens created through the network’s programmable functionality.

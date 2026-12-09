@@ -1,3 +1,9 @@
+---
+description: >-
+  Optional technical reading on reduced rates for liquidity provision, lending,
+  borrowing and stablecoin collateral.
+---
+
 # Financial liquidity incentive options
 
 This is optional technical reading on reduced rates for liquidity providers. For the funding decision, compare [who pays under fees and holding charges](../who-pays-under-holding-charges-and-transaction-fees.md). Start here when a network needs to decide which lending, collateral or exchange positions qualify for a reduction.

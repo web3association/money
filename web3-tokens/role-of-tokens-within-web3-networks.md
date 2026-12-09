@@ -1,3 +1,9 @@
+---
+description: >-
+  What tokens are, what their issuers promise and when tokens can serve as
+  money.
+---
+
 # Role of tokens within Web3 networks
 
 A token is a digital asset created and maintained on a Web3 network. Unlike the native network coin, a token is normally implemented through a smart contract or another network-level mechanism.

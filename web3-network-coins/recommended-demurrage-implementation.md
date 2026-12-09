@@ -1,3 +1,9 @@
+---
+description: >-
+  The recommended starting design for a network coin holding charge: rates,
+  qualification rules, fees and rollout.
+---
+
 # Recommended demurrage implementation
 
 Compare [the costs of fee funding, a holding charge and mixed funding](who-pays-under-holding-charges-and-transaction-fees.md) and weigh [the risks](risks-and-challenges.md) before choosing parameters. The design below is the recommended starting point, introduced through [a time-limited pilot](how-to-pilot-review-and-stop-a-holding-charge.md) so that its rates are tested before the network relies on them.

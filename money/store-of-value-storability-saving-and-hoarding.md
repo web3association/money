@@ -1,3 +1,9 @@
+---
+description: >-
+  The difference between money as a store of value and its storability, and how
+  saving differs from hoarding.
+---
+
 # Store of value, storability, saving and hoarding
 
 In Philip Pye’s English translation of _The Natural Economic Order_, Silvio Gesell writes:

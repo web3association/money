@@ -1,3 +1,9 @@
+---
+description: >-
+  The design choices for token money: supply, demurrage, balance thresholds,
+  price stability and who can change the rules.
+---
+
 # Token money design and governance
 
 Token money can be implemented in many ways. Its creators can determine how units are issued, whether supply changes, how balances are taxed and who has authority to modify the system.

@@ -1,3 +1,9 @@
+---
+description: >-
+  What money is, the functions it performs and how commodity, representative and
+  fiat money differ.
+---
+
 # Money: definition, functions and forms
 
 A medium of exchange solves the coincidence-of-wants problem inherent in barter. In a barter system, two parties must each possess something the other wants, find one another and agree to exchange their goods or services in corresponding amounts. A generally accepted medium of exchange removes this requirement by introducing an intermediate step between selling and buying.

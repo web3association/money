@@ -1,3 +1,9 @@
+---
+description: >-
+  How a network's funding, adoption and liquidity needs change through its
+  genesis, growth and dispersion phases.
+---
+
 # Network development phases
 
 The objectives of a Web3 network change as it develops. A newly launched network has different funding, adoption and liquidity requirements from a mature network used by a global population.

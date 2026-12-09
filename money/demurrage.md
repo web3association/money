@@ -1,3 +1,9 @@
+---
+description: >-
+  How a carrying charge on money, known as demurrage, creates a shared incentive
+  to exchange and treats money as a public resource.
+---
+
 # Demurrage
 
 The previous pages have examined the asymmetry between low-cost storable money and the goods, services and labour for which it is exchanged. Gesell associated this asymmetry with the power to withhold demand, basic interest, restricted productive investment, unstable monetary circulation and the concentration of financial wealth.

@@ -1,3 +1,9 @@
+---
+description: >-
+  How the network coin's supply affects its price and purchasing power, and how
+  demurrage interacts with supply policy.
+---
+
 # Supply and price stability
 
 The supply of the network coin affects its availability, purchasing power, market value and suitability for different network functions. It can also influence the incentives to spend, lend, invest or retain the coin.

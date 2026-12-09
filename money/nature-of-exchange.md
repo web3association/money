@@ -1,3 +1,9 @@
+---
+description: >-
+  Why exchange is needed, from the limits of self-sufficiency to the division of
+  labour and specialisation.
+---
+
 # Nature of exchange
 
 Money can be understood more clearly by first considering why exchange is necessary. A useful conceptual starting point is a self-sufficient individual or community that produces everything it consumes. From there, it is possible to examine how specialisation creates a need for exchange and why direct barter becomes increasingly impractical as an economy grows.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Ways to apply demurrage on a Web3 network, from coin expiry to a periodic
+  network coin tax, and how they compare.
+---
+
 # Demurrage implementation approaches
 
 Demurrage can be implemented in several ways within a Web3 network. Each approach attempts to increase the cost of leaving the network coin idle, but they differ in how directly they impose that cost and how they affect users, applications, the coin supply and the network treasury.

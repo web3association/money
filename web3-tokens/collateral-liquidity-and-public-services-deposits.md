@@ -1,3 +1,9 @@
+---
+description: >-
+  How money can stay productive as collateral and liquidity, and how
+  public-services deposits create stable demand.
+---
+
 # Collateral, liquidity and public-services deposits
 
 Network coins can be committed as contract collateral, supplied as exchange liquidity and lent to borrowers. Token money can perform the same roles. Earlier pages described these uses briefly for community tokens. This page considers them for a nation’s currency issued as token money, together with a further step that only a government can take: making a minimum deposit in the currency a condition of access to public services.

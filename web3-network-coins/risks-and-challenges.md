@@ -1,3 +1,9 @@
+---
+description: >-
+  The adoption, funding, technical and governance risks of applying a holding
+  charge to a network coin.
+---
+
 # Risks and challenges
 
 Demurrage introduces a number of risks as well as opportunities. A poorly designed carrying charge can reduce demand, discourage early investment, create avoidance behaviour and increase the power of the treasury.

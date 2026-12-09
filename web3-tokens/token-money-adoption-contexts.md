@@ -1,3 +1,9 @@
+---
+description: >-
+  How token money could be adopted by countries, local and online communities
+  and online games.
+---
+
 # Token money adoption contexts
 
 Token money can be created for communities of different sizes and purposes. The appropriate policy depends on who will use it, what economic activity it supports and how its governance relates to the community.

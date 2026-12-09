@@ -1,3 +1,9 @@
+---
+description: >-
+  What a network coin must do, what it may do and the constraints that shape its
+  design.
+---
+
 # Responsibilities, goals and constraints
 
 The network coin is a mission-critical component when it is used to pay for network resources and compensate node operators. Its design can affect transaction processing, security, governance, financial activity and the long-term sustainability of the network.

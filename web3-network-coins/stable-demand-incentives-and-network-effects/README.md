@@ -1,3 +1,9 @@
+---
+description: >-
+  Why steady demand for the network coin matters under a holding charge, and how
+  incentives and network effects can support it.
+---
+
 # Stable demand, incentives & network effects
 
 A periodic charge creates an incentive not to retain the network coin. This is the intended effect of demurrage, but it also creates a potential problem for the network.

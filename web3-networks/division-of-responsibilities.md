@@ -1,3 +1,9 @@
+---
+description: >-
+  How responsibilities are divided between the network coin and tokens, from
+  network operation to monetary policy.
+---
+
 # Division of responsibilities
 
 A Web3 network can contain a native network coin and many user-created tokens. Although both can be fungible and transferable, they exist at different levels of the system.

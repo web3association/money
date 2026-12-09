@@ -1,3 +1,9 @@
+---
+description: >-
+  How money that costs little to hold affects investment, labour, circulation
+  and the distribution of wealth.
+---
+
 # Consequences of low-cost storable money
 
 Money’s durability, liquidity and ability to preserve purchasing power provide important benefits. They allow people to transfer value through time, prepare for future expenses and respond to uncertainty.

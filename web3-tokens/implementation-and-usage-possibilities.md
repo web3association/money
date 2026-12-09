@@ -1,3 +1,9 @@
+---
+description: >-
+  What programmable token money makes possible, from automated monetary rules to
+  token demurrage and commodity backing.
+---
+
 # Implementation and usage possibilities
 
 Token money is programmable. Its creators can determine how it is issued, transferred, taxed and governed, while applications can add incentives around how it is used.
