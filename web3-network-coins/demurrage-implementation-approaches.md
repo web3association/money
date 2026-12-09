@@ -16,7 +16,7 @@ The implementation must also determine what happens to any coins collected. They
 
 
 
-## **Coin expiry**
+## Coin expiry
 
 A coin-expiry system would make network coins unusable after a specified date or period. Holders would therefore need to spend or exchange them before they expired.
 
@@ -28,11 +28,11 @@ Expiry could also concentrate activity around fixed deadlines. Holders would att
 
 Allowing holders to renew expiring coins for a charge would reduce these problems, but would effectively recreate periodic demurrage through a more complicated process. Automatic renewal would resemble a direct balance charge, while manual renewal would impose unnecessary administrative work.
 
-Coin expiry therefore adds substantial complexity while weakening the coin’s usefulness as a common unit of exchange, liquidity and collateral. A gradual charge on balances can impose a carrying cost without creating multiple time-dependent classes of coin.
+Coin expiry therefore adds substantial complexity while weakening the coin's usefulness as a common unit of exchange, liquidity and collateral. A gradual charge on balances can impose a carrying cost without creating multiple time-dependent classes of coin.
 
 
 
-## **Incentivised activity**
+## Incentivised activity
 
 Instead of charging idle balances, the network could reward participants for transactions, consensus participation, liquidity provision or other productive uses.
 
@@ -48,7 +48,7 @@ Incentivised activity is therefore better used as a supporting mechanism than as
 
 
 
-## **Periodic network coin tax**
+## Periodic network coin tax
 
 A direct approach is to apply a recurring percentage charge to network coin balances. This can be described as a network coin tax or balance-based demurrage.
 
@@ -158,7 +158,7 @@ A simple and stable rate is easier to understand, while a variable rate can resp
 
 
 
-## **Comparing the approaches**
+## Comparing the approaches
 
 Coin expiry produces a strong incentive but weakens fungibility and creates complex time-dependent values. Wallets, exchanges and contracts would need to distinguish between coins approaching different expiry dates.
 

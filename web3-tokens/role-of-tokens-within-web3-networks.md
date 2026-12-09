@@ -28,7 +28,7 @@ The network therefore provides a shared technical environment rather than one mo
 
 
 
-## **Fungible tokens**
+## Fungible tokens
 
 The remaining analysis in this section is primarily concerned with fungible tokens.
 
@@ -42,7 +42,7 @@ A fractionally owned asset may be represented through fungible tokens even when 
 
 
 
-## **Tokens as representations of value**
+## Tokens as representations of value
 
 Tokens can represent value that exists entirely within a digital environment. An online community or game can create a token whose use is limited to its own applications and participants.
 
@@ -52,17 +52,17 @@ The Web3 network verifies who controls the token and processes transfers between
 
 Externally backed tokens therefore depend on both the security of the network and the reliability of the institution or arrangement providing the backing.
 
-A token representing a physical asset inherits some of that asset’s properties and risks. A gold-backed token may reflect changes in the market value of gold, while a fiat-backed token reflects the purchasing power of the associated currency.
+A token representing a physical asset inherits some of that asset's properties and risks. A gold-backed token may reflect changes in the market value of gold, while a fiat-backed token reflects the purchasing power of the associated currency.
 
 
 
-## **What does the issuer promise?**
+## What does the issuer promise?
 
 Before choosing a supply rule or a holding charge, an issuer should decide what promise the token makes to its users. A redeemable trading token needs a published redemption price, assets to meet claims and a rule for suspending redemption if those assets run short. A token with no redemption promise instead depends on people continuing to accept it. A stable target price alone tells a merchant little about whether a promised payment can be collected.
 
 
 
-## **Tokens as money**
+## Tokens as money
 
 A fungible token can be designed and adopted as money.
 
@@ -76,7 +76,7 @@ Web3 networks therefore create an open environment in which different forms of t
 
 
 
-## **Stablecoins**
+## Stablecoins
 
 Stablecoins are an important example of token-based money.
 
@@ -92,7 +92,7 @@ A stablecoin can fail without causing the underlying network to stop operating. 
 
 
 
-## **Community-specific money**
+## Community-specific money
 
 Tokens allow a monetary system to be designed for the circumstances of a particular community.
 
@@ -106,7 +106,7 @@ A token community can also replace its monetary system without replacing the ent
 
 
 
-## **Tokens and the network coin**
+## Tokens and the network coin
 
 Token money does not eliminate the need for the network coin.
 
@@ -114,7 +114,7 @@ The network coin continues paying for and supporting the infrastructure that pro
 
 Wallets can automate this process. A user may experience the transaction as occurring entirely in token money even though part of the token is exchanged for the network coin in the background.
 
-The two assets therefore perform complementary functions. The network coin supports the shared ledger, while the token implements the community’s monetary system.
+The two assets therefore perform complementary functions. The network coin supports the shared ledger, while the token implements the community's monetary system.
 
 The token can prioritise stable purchasing power and local acceptance without carrying the full responsibility of securing the global network.
 
@@ -122,13 +122,13 @@ The token can prioritise stable purchasing power and local acceptance without ca
 
 **Example: one merchant, two balances**
 
-A merchant receives a community token on a network whose own coin carries a holding charge. Operators verify transfers and maintain the ledger. A transaction fee pays for submitting a transfer, and the holding charge accrues over time on network coin balances and funds the network treasury. A merchant holding ten network coins for fees pays the network’s charge on those ten coins.
+A merchant receives a community token on a network whose own coin carries a holding charge. Operators verify transfers and maintain the ledger. A transaction fee pays for submitting a transfer, and the holding charge accrues over time on network coin balances and funds the network treasury. A merchant holding ten network coins for fees pays the network's charge on those ten coins.
 
-Suppose the merchant also holds 1,000 local trading tokens. The token issuer decides how units enter circulation, whether they can be redeemed and whether balances incur a charge. At a token rate of zero the merchant keeps all 1,000 tokens, although sending them may cost a network fee. At 1% a year, holding that balance for a year costs about ten tokens, in addition to any network fees. The network coin’s charge pays for the shared ledger, while any charge on the token follows the community’s own rules.
+Suppose the merchant also holds 1,000 local trading tokens. The token issuer decides how units enter circulation, whether they can be redeemed and whether balances incur a charge. At a token rate of zero the merchant keeps all 1,000 tokens, although sending them may cost a network fee. At 1% a year, holding that balance for a year costs about ten tokens, in addition to any network fees. The network coin's charge pays for the shared ledger, while any charge on the token follows the community's own rules.
 
 
 
-## **Tokens and financial liquidity**
+## Tokens and financial liquidity
 
 Tokens can provide liquidity within local and global financial markets.
 
@@ -144,11 +144,11 @@ The appropriate incentive can be governed by the token community rather than emb
 
 
 
-## **Tokens and demurrage**
+## Tokens and demurrage
 
-A token can implement demurrage through a recurring charge on balances. The charge can be transferred to a token treasury, removed from supply or redistributed according to the token’s rules.
+A token can implement demurrage through a recurring charge on balances. The charge can be transferred to a token treasury, removed from supply or redistributed according to the token's rules.
 
-Token demurrage can be adapted to the community’s circumstances. The community may select a fixed rate, a variable rate or different rates for particular uses.
+Token demurrage can be adapted to the community's circumstances. The community may select a fixed rate, a variable rate or different rates for particular uses.
 
 The token can preserve reasonably stable purchasing power while making prolonged idle storage costly. This separates the store-of-value function from low-cost storability in the same way described for the network coin.
 
@@ -158,7 +158,7 @@ A token therefore needs sufficient acceptance, liquidity and utility to sustain 
 
 
 
-## **Separation of failure**
+## Separation of failure
 
 One of the principal benefits of token money is that its failure does not necessarily become a network failure.
 
@@ -174,13 +174,13 @@ This separation does not make token failure unimportant. A widely adopted token 
 
 
 
-## **Who bears the loss?**
+## Who bears the loss?
 
 If a token issuer cannot honour redemptions, holders and merchants may lose money even while the underlying network continues validating transfers. A failure can also reach lenders or other tokens that accepted the first token as collateral. Record those exposures before assuming each currency can fail in isolation.
 
 
 
-## **Competition between token systems**
+## Competition between token systems
 
 Because tokens can be created relatively easily, token money operates in a competitive environment.
 
@@ -194,6 +194,6 @@ Token money must therefore balance flexibility with predictability.
 
 
 
-## **Choose the design for its users**
+## Choose the design for its users
 
 For how network coins and tokens compare as money, see [network coins & tokens](../web3-networks/network-coins-and-tokens.md). Continue to [token money design and governance](token-money-design-and-governance.md) for supply, redemption and rate choices, or [token money adoption contexts](token-money-adoption-contexts.md) for how those choices work out for countries, local and online communities and games.

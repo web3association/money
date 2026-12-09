@@ -6,7 +6,7 @@ description: >-
 
 # Network coins & tokens
 
-Web3 networks can support several kinds of digital assets. The most important distinction for this analysis is between the coin native to the network and tokens created through the network’s programmable functionality.
+Web3 networks can support several kinds of digital assets. The most important distinction for this analysis is between the coin native to the network and tokens created through the network's programmable functionality.
 
 A **network coin** is part of the underlying protocol. It is commonly used to pay for network resources, compensate node operators and support the security or governance of the network.
 
@@ -16,15 +16,15 @@ Both network coins and fungible tokens can be transferred, exchanged, held as as
 
 
 
-## **Network coins**
+## Network coins
 
-A network coin is the native fungible asset of a Web3 network. It exists as part of the network’s core ledger and is recognised directly by the protocol.
+A network coin is the native fungible asset of a Web3 network. It exists as part of the network's core ledger and is recognised directly by the protocol.
 
 Examples include ETH on Ethereum, SOL on Solana, ADA on Cardano and BNB on BNB Chain.
 
 The network coin is commonly connected to the operation of the network. Users or transaction sponsors may need it to pay transaction fees, while node operators receive it as compensation for processing activity and maintaining the ledger.
 
-Depending on the network’s design, the coin may also be used within its consensus process. In a proof-of-stake system, participants can commit network coins to help secure the network. Their economic exposure creates an incentive to follow the protocol’s rules.
+Depending on the network's design, the coin may also be used within its consensus process. In a proof-of-stake system, participants can commit network coins to help secure the network. Their economic exposure creates an incentive to follow the protocol's rules.
 
 The coin may also be involved in governance. Holdings, staking participation, fees or other coin-based contributions can influence decisions about network parameters, protocol upgrades and treasury expenditure.
 
@@ -32,7 +32,7 @@ These functions create a direct relationship between demand for the network and 
 
 
 
-## **Tokens**
+## Tokens
 
 Tokens are digital assets created on a Web3 network. On programmable networks, developers and communities can deploy smart contracts that define how a token is created, transferred and governed. Sometimes functionality for creating a token is built into the network itself as a primary function.
 
@@ -46,7 +46,7 @@ A single network can support a large number of tokens, each with different rules
 
 
 
-## **Native and application-level assets**
+## Native and application-level assets
 
 The difference between a network coin and a token can be understood as a difference between protocol-level and application-level assets.
 
@@ -56,13 +56,13 @@ Tokens belong primarily to the application level. Their rules are implemented wi
 
 This separation allows the core network to concentrate on maintaining a secure and reliable ledger while communities experiment with different assets on top of it.
 
-The separation also reduces the impact of an individual token’s failure. A badly designed token can harm its holders, but it does not necessarily alter the balances or rules of the network coin.
+The separation also reduces the impact of an individual token's failure. A badly designed token can harm its holders, but it does not necessarily alter the balances or rules of the network coin.
 
 By contrast, a serious failure involving the network coin can affect node compensation, transaction processing, consensus and every application relying on the network.
 
 
 
-## **Fungible and non-fungible tokens**
+## Fungible and non-fungible tokens
 
 Tokens can be fungible or non-fungible.
 
@@ -74,7 +74,7 @@ The monetary analysis in this documentation is primarily concerned with network 
 
 
 
-## **Tokens as representations of assets**
+## Tokens as representations of assets
 
 A token can represent an asset that exists outside the network. For example, it may represent a claim on fiat money, gold or another commodity held by a custodian.
 
@@ -88,7 +88,7 @@ The network verifies the transfer of the token, but it cannot independently guar
 
 
 
-## **Stablecoins**
+## Stablecoins
 
 Stablecoins are tokens designed to maintain a comparatively stable value. They are commonly linked to fiat currencies or other assets.
 
@@ -100,11 +100,11 @@ This illustrates the separation between the asset used for payment and the asset
 
 Stablecoins can adopt different methods for maintaining their value. Some depend on reserves held outside the network, while others use digital collateral and smart-contract mechanisms.
 
-Whatever method is used, the token’s stability is distinct from the security of the underlying network. A network can continue operating correctly even if a stablecoin loses its intended value.
+Whatever method is used, the token's stability is distinct from the security of the underlying network. A network can continue operating correctly even if a stablecoin loses its intended value.
 
 
 
-## **Network coins and tokens as money**
+## Network coins and tokens as money
 
 Both a network coin and a fungible token can potentially be used as money.
 
@@ -120,7 +120,7 @@ This gives the two assets different starting positions even when their supply an
 
 
 
-## **Acceptance and awareness**
+## Acceptance and awareness
 
 If a Web3 network achieves widespread adoption, its network coin is likely to become one of the best-known assets within that ecosystem.
 
@@ -136,7 +136,7 @@ The network coin may therefore have more general awareness than an individual to
 
 
 
-## **Demand**
+## Demand
 
 Demand for the network coin is connected to demand for the network itself. If the coin is required for transaction fees, participants need to obtain it whenever they use network resources.
 
@@ -150,7 +150,7 @@ A token may develop strong demand through stable value, asset backing, applicati
 
 
 
-## **Competition**
+## Competition
 
 Network coins compete primarily through competition between networks. A new network can emerge with different technical capabilities, fees, governance or economic incentives.
 
@@ -166,7 +166,7 @@ Competition can also occur for reasons unrelated to technical design. People may
 
 
 
-## **Governance**
+## Governance
 
 The network coin is governed as part of the wider network. Changes to its supply, fee role or consensus function can affect every participant and application.
 
@@ -184,7 +184,7 @@ Tokens can also be designed with fixed or immutable rules. This increases predic
 
 
 
-## **Implementation flexibility**
+## Implementation flexibility
 
 The network coin needs to support the continuing operation of the network. Its design must account for node compensation, fees, security and potentially governance.
 
@@ -200,7 +200,7 @@ This makes tokens more suitable for context-specific monetary experiments. If an
 
 
 
-## **Predictability**
+## Predictability
 
 A globally used network coin needs a high degree of predictability. Users, node operators and applications must understand how it will behave and whether its core properties are likely to change.
 
@@ -214,13 +214,13 @@ The appropriate balance depends on the purpose and scale of the token.
 
 
 
-## **Price stability**
+## Price stability
 
 The network coin may struggle to maintain stable purchasing power because its demand reflects activity across the entire network.
 
 If a network serves users in many countries and supports a wide range of applications, the economic conditions influencing demand can be highly complex. Increasing usage may cause the coin to appreciate, while declining activity or competition from another network may reduce its value.
 
-Changing the coin’s supply to offset every movement in demand would introduce substantial implementation and governance complexity. A fixed or simple supply policy is easier to secure but may allow the coin’s price to change as network activity expands or contracts.
+Changing the coin's supply to offset every movement in demand would introduce substantial implementation and governance complexity. A fixed or simple supply policy is easier to secure but may allow the coin's price to change as network activity expands or contracts.
 
 Tokens can focus on a narrower economic environment. A token created for a particular country or community may be governed using information relevant to that economy.
 
@@ -230,7 +230,7 @@ Some tokens, including stablecoins, connect their value to existing fiat currenc
 
 
 
-## **Financial collateral and liquidity**
+## Financial collateral and liquidity
 
 Both network coins and tokens can be used as financial collateral. They can also be deposited in protocols that facilitate exchange, lending and borrowing.
 
@@ -246,7 +246,7 @@ The reliability of each asset depends on its design and adoption. A network coin
 
 
 
-## **Failure and systemic importance**
+## Failure and systemic importance
 
 A network coin is a mission-critical component when it is used to pay fees or compensate node operators. A serious collapse in its demand or value can weaken the economic incentives supporting the network.
 
@@ -260,7 +260,7 @@ However, a token can become systemically important within a particular applicati
 
 
 
-## **Coexistence within one network**
+## Coexistence within one network
 
 A Web3 network does not need to choose between having a network coin and supporting token-based money. Both can exist and perform different functions.
 
@@ -270,13 +270,13 @@ Tokens can provide different mediums of exchange for different communities. Each
 
 This creates a layered monetary environment. The network coin supports the ledger, while tokens use that ledger to implement context-specific assets and monetary systems.
 
-A person may use several forms of money without interacting directly with the complexity of each conversion. Wallets and applications can exchange assets in the background according to the user’s preferences.
+A person may use several forms of money without interacting directly with the complexity of each conversion. Wallets and applications can exchange assets in the background according to the user's preferences.
 
 The existence of multiple tokens therefore does not eliminate the need for a network coin, and the existence of a network coin does not prevent communities from creating other forms of money.
 
 
 
-## **Demurrage and relative desirability**
+## Demurrage and relative desirability
 
 If a network coin and a token adopt the same supply and demurrage policies, the network coin may be more desirable to hold because of its protocol-level demand.
 
@@ -284,7 +284,7 @@ The network coin is needed for network activity, is likely to have broad awarene
 
 This creates an important relationship between their monetary policies. If a token carries a substantially higher holding charge than the network coin while offering similar expected growth, users may prefer the network coin.
 
-The network coin’s demurrage rate could therefore influence the rates that token-based monetary systems can sustain. A token may require a lower rate, more stable purchasing power or other characteristics that make it desirable within its intended community.
+The network coin's demurrage rate could therefore influence the rates that token-based monetary systems can sustain. A token may require a lower rate, more stable purchasing power or other characteristics that make it desirable within its intended community.
 
 At the same time, setting the network-coin rate too low may encourage excessive storage of the native asset. Setting it too high may weaken demand and encourage users to hold tokens or external assets until the network coin is required.
 

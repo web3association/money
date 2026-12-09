@@ -10,13 +10,13 @@ A Web3 network is a digital system in which multiple participants maintain and u
 
 The network receives transactions from users, verifies whether those transactions follow its rules, agrees on their order and records the resulting changes in the shared ledger. Programmable networks can also execute smart contracts and maintain tokens created through those contracts.
 
-The reliability of the system depends on the network’s ability to keep these different participants in agreement, reject invalid activity and provide sufficient incentives for people to continue operating the required infrastructure.
+The reliability of the system depends on the network's ability to keep these different participants in agreement, reject invalid activity and provide sufficient incentives for people to continue operating the required infrastructure.
 
 
 
-## **The distributed ledger**
+## The distributed ledger
 
-A ledger is a record of ownership, balances and transactions. Banks maintain ledgers recording the balances and obligations associated with their customers’ accounts. A Web3 network also maintains a ledger, but copies of that ledger are stored and updated by multiple network participants.
+A ledger is a record of ownership, balances and transactions. Banks maintain ledgers recording the balances and obligations associated with their customers' accounts. A Web3 network also maintains a ledger, but copies of that ledger are stored and updated by multiple network participants.
 
 The ledger records the current state of the network. This state may include coin balances, token balances, deployed smart contracts and information stored by applications.
 
@@ -24,11 +24,11 @@ When a valid transaction is accepted, the state changes. A transfer from Alice t
 
 The ledger provides a shared reference that allows participants to determine which transactions have occurred and which assets are controlled by each address.
 
-Because multiple nodes maintain the ledger, no single copy should be treated independently as authoritative. The network’s consensus process determines which version of the ledger is accepted as the current state.
+Because multiple nodes maintain the ledger, no single copy should be treated independently as authoritative. The network's consensus process determines which version of the ledger is accepted as the current state.
 
 
 
-## **Transactions**
+## Transactions
 
 A transaction is an instruction submitted to the network. It asks the network to make a particular change to its recorded state.
 
@@ -36,21 +36,21 @@ A transaction may transfer a network coin, transfer a token, execute a smart con
 
 Alice begins a transaction through her wallet. The wallet prepares the necessary information, including the destination, the asset being transferred and the amount. Alice then authorises the instruction using the cryptographic credentials associated with her address.
 
-The authorised transaction is transmitted to the network. Nodes inspect it to determine whether it complies with the protocol’s rules. They may check whether Alice has authority over the relevant assets, whether her balance is sufficient and whether the transaction has already been submitted or completed.
+The authorised transaction is transmitted to the network. Nodes inspect it to determine whether it complies with the protocol's rules. They may check whether Alice has authority over the relevant assets, whether her balance is sufficient and whether the transaction has already been submitted or completed.
 
-If the transaction is valid, it can be included in the ledger. If it violates the network’s rules, nodes reject it.
+If the transaction is valid, it can be included in the ledger. If it violates the network's rules, nodes reject it.
 
 The network does not need to understand why Alice is making the transaction or whether she considers it economically beneficial. Its responsibility is to determine whether the instruction is technically valid under the protocol.
 
 
 
-## **Wallets and authorisation**
+## Wallets and authorisation
 
 A wallet is the software through which a user interacts with a Web3 network. It allows the user to inspect assets, prepare transactions and provide the cryptographic authorisation required to control an address.
 
-The wallet does not necessarily contain the digital assets themselves. The assets exist as records within the network’s state. The wallet manages the credentials that allow the user to instruct the network to transfer or use those assets.
+The wallet does not necessarily contain the digital assets themselves. The assets exist as records within the network's state. The wallet manages the credentials that allow the user to instruct the network to transfer or use those assets.
 
-This differs from a conventional bank account. A bank maintains an account connected to a customer’s legal identity and decides whether to process instructions involving that account. A Web3 network generally evaluates whether a transaction is authorised by the cryptographic credentials controlling the relevant address.
+This differs from a conventional bank account. A bank maintains an account connected to a customer's legal identity and decides whether to process instructions involving that account. A Web3 network generally evaluates whether a transaction is authorised by the cryptographic credentials controlling the relevant address.
 
 The underlying protocol may not know the legal identity of the person operating the wallet. Applications built on the network can still introduce identity requirements, but these are distinct from the basic mechanism used to authorise a transaction.
 
@@ -58,11 +58,11 @@ Direct wallet control gives users greater independence from account providers. I
 
 
 
-## **Node operators**
+## Node operators
 
 A node is a computer running software that participates in the Web3 network. The person or organisation responsible for it is a node operator.
 
-Nodes receive transactions, apply the network’s validation rules and maintain information about the ledger. Depending on the network’s design, nodes may also participate directly in determining which transactions are added and in what order.
+Nodes receive transactions, apply the network's validation rules and maintain information about the ledger. Depending on the network's design, nodes may also participate directly in determining which transactions are added and in what order.
 
 Node operators contribute hardware, storage, computing capacity, internet connectivity and operational effort. A network intended for continuous global use requires nodes to remain available and synchronised.
 
@@ -72,9 +72,9 @@ The number of nodes alone does not determine the extent of decentralisation. It 
 
 
 
-## **Full nodes and verification**
+## Full nodes and verification
 
-Some nodes independently verify transactions and the state of the ledger. They apply the network’s rules rather than simply trusting information supplied by another participant.
+Some nodes independently verify transactions and the state of the ledger. They apply the network's rules rather than simply trusting information supplied by another participant.
 
 Independent verification makes it more difficult for an operator to introduce invalid transactions or change balances arbitrarily. Other nodes will reject activity that does not comply with the agreed protocol.
 
@@ -84,7 +84,7 @@ The network remains most verifiable when users and organisations have a practica
 
 
 
-## **Consensus**
+## Consensus
 
 Consensus is the process through which network participants agree on the accepted state of the distributed ledger.
 
@@ -98,11 +98,11 @@ The consensus process does not imply that every node communicates directly with 
 
 
 
-## **Preventing conflicting transactions**
+## Preventing conflicting transactions
 
 Digital information can ordinarily be copied. Without a shared ledger, Alice could attempt to send the same digital asset to both Bob and Charlie.
 
-The network prevents this by evaluating each transaction against the accepted ledger state. Once Alice’s transfer to Bob has been included, the state records that Alice no longer controls the transferred amount. A later attempt to transfer the same amount to Charlie will be rejected if her remaining balance is insufficient.
+The network prevents this by evaluating each transaction against the accepted ledger state. Once Alice's transfer to Bob has been included, the state records that Alice no longer controls the transferred amount. A later attempt to transfer the same amount to Charlie will be rejected if her remaining balance is insufficient.
 
 The ordering of transactions is therefore important. The consensus mechanism establishes which valid transaction occurred first and ensures that nodes apply later transactions to the resulting state.
 
@@ -110,21 +110,21 @@ This ability to maintain scarcity and consistent ownership records is one of the
 
 
 
-## **Malicious and unreliable participants**
+## Malicious and unreliable participants
 
 A Web3 network cannot assume that every participant will behave honestly. Some nodes may disconnect, fail to update their software or submit invalid information. Others may attempt to censor transactions, manipulate the ledger or gain an unfair financial advantage.
 
-The protocol must continue operating even when some participants are unreliable. Nodes should be able to reject invalid transactions by applying the network’s publicly defined rules.
+The protocol must continue operating even when some participants are unreliable. Nodes should be able to reject invalid transactions by applying the network's publicly defined rules.
 
 An individual operator may be able to delay a transaction when responsible for a particular part of the processing sequence, but another operator may subsequently include it. Persistent censorship generally requires control or coordination across a sufficiently influential portion of the network.
 
 The amount of influence required depends on the consensus mechanism. If control becomes concentrated, the network may become more vulnerable to censorship, ledger manipulation and governance capture.
 
-Decentralisation is therefore not simply an organisational preference. It is part of the network’s security model.
+Decentralisation is therefore not simply an organisational preference. It is part of the network's security model.
 
 
 
-## **Incentivising node operation**
+## Incentivising node operation
 
 Operating a node requires resources. Participants may need to purchase hardware, maintain servers, provide storage and bandwidth, monitor software and respond to technical problems.
 
@@ -138,7 +138,7 @@ The reward mechanism must provide enough compensation to sustain reliable operat
 
 
 
-## **Paying for network usage**
+## Paying for network usage
 
 Networks commonly require users to pay a fee when submitting transactions. The fee compensates node operators and helps prevent a user from consuming unlimited network resources.
 
@@ -154,9 +154,9 @@ Later pages will examine whether other forms of income, including a periodic cha
 
 
 
-## **The network coin**
+## The network coin
 
-The network coin is the native fungible asset associated with the network protocol. Unlike a token created through a smart contract, it is normally integrated directly into the network’s operation.
+The network coin is the native fungible asset associated with the network protocol. Unlike a token created through a smart contract, it is normally integrated directly into the network's operation.
 
 Its responsibilities may include paying transaction fees, compensating node operators, participating in the consensus mechanism and influencing governance. The exact combination varies between networks.
 
@@ -168,23 +168,23 @@ The network coin is therefore more than an application-specific digital asset. I
 
 
 
-## **Smart contracts**
+## Smart contracts
 
 A smart contract is a program deployed on a Web3 network. It contains instructions that the network executes when users submit relevant transactions.
 
 A smart contract can receive, hold and transfer digital assets according to predefined rules. It can support arrangements such as exchanges, loans, collateral deposits, collective treasuries and other agreements.
 
-The term “contract” does not necessarily mean that every program is a legal contract. It describes software that automatically applies programmed conditions within the network.
+The term "contract" does not necessarily mean that every program is a legal contract. It describes software that automatically applies programmed conditions within the network.
 
 Suppose Alice and Bob want to exchange two digital assets. Instead of trusting one participant to transfer first, they can place their assets into a smart contract. The contract completes the exchange when both required deposits have been received.
 
-The network’s nodes execute the same contract rules and agree on the resulting state. Neither participant needs to control the ledger or operate a central database.
+The network's nodes execute the same contract rules and agree on the resulting state. Neither participant needs to control the ledger or operate a central database.
 
-Automation can reduce the need for an intermediary to administer the agreement. However, it transfers importance to the program’s design. If the code contains an error or fails to account for a particular situation, the network may still execute it as written.
+Automation can reduce the need for an intermediary to administer the agreement. However, it transfers importance to the program's design. If the code contains an error or fails to account for a particular situation, the network may still execute it as written.
 
 
 
-## **Deterministic execution**
+## Deterministic execution
 
 Nodes need to reach the same result when executing a smart contract. If identical instructions produced different outcomes on different nodes, the participants could not agree on the ledger state.
 
@@ -198,21 +198,21 @@ For this reason, network-level systems benefit from minimising unnecessary relia
 
 
 
-## **Tokens**
+## Tokens
 
 Programmable Web3 networks often allow for the creation of tokens. A token is an asset represented through rules and records maintained on the network.
 
 Tokens may be fungible, meaning each unit is interchangeable with another unit of the same type. They may also represent distinct assets whose individual identity matters.
 
-A fungible token can represent money, a commodity claim, ownership, membership or another divisible form of value. The token’s contract or parameters define how balances are recorded, whether new units can be created and under what conditions units can be transferred or removed.
+A fungible token can represent money, a commodity claim, ownership, membership or another divisible form of value. The token's contract or parameters define how balances are recorded, whether new units can be created and under what conditions units can be transferred or removed.
 
-Tokens inherit the transaction processing and security environment of the underlying network, but they do not necessarily inherit the network coin’s monetary policy or governance. Each token can have its own rules and controlling community.
+Tokens inherit the transaction processing and security environment of the underlying network, but they do not necessarily inherit the network coin's monetary policy or governance. Each token can have its own rules and controlling community.
 
 A token can fail or lose demand without causing the underlying network to stop operating. This separation allows communities to experiment with different assets while the network continues maintaining the shared ledger.
 
 
 
-## **Network operation and application activity**
+## Network operation and application activity
 
 It is useful to distinguish the core network from the applications operating on it.
 
@@ -228,7 +228,7 @@ This separation reduces the number of mechanisms that must be treated as mission
 
 
 
-## **Governance and protocol changes**
+## Governance and protocol changes
 
 Web3 networks may need to change over time. Developers may identify software defects, security improvements, performance changes or new functionality.
 
@@ -238,7 +238,7 @@ Some networks use explicit governance processes in which participants vote on pr
 
 If participants adopt incompatible rules, the network can split into separate versions. Each version may maintain its own ledger and community from the point of separation.
 
-Governance is therefore connected to both technical coordination and economic incentives. Participants must decide which changes preserve the network’s security, reliability and usefulness.
+Governance is therefore connected to both technical coordination and economic incentives. Participants must decide which changes preserve the network's security, reliability and usefulness.
 
 A globally adopted network faces particular governance challenges. Large populations make collective decisions slower and more complex, while delegating control to a small group can reintroduce concentrated power.
 
@@ -246,7 +246,7 @@ For this reason, the protocol benefits from predictable rules and from limiting 
 
 
 
-## **Open-source software**
+## Open-source software
 
 Many Web3 networks make their software publicly available. Open-source code allows participants to inspect the protocol, run their own nodes and verify the rules being applied.
 
@@ -258,7 +258,7 @@ This reduces the extent to which technology alone can create a permanent competi
 
 
 
-## **Permissionlessness and decentralisation**
+## Permissionlessness and decentralisation
 
 Permissionlessness and decentralisation are related but distinct characteristics.
 

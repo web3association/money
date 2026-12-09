@@ -6,11 +6,11 @@ description: >-
 
 # Store of value, storability, saving and hoarding
 
-In Philip Pye’s English translation of _The Natural Economic Order_, Silvio Gesell writes:
+In Philip Pye's English translation of _The Natural Economic Order_, Silvio Gesell writes:
 
-> “Money is an instrument of exchange and nothing else.”
+> "Money is an instrument of exchange and nothing else."
 
-This statement reflects Gesell’s belief that money should primarily facilitate the exchange of goods and services. Money is commonly expected to serve as both a medium of exchange and a store of value, but these functions can create different incentives.
+This statement reflects Gesell's belief that money should primarily facilitate the exchange of goods and services. Money is commonly expected to serve as both a medium of exchange and a store of value, but these functions can create different incentives.
 
 To function as a medium of exchange, money must move between participants in the economy. To function as a store of value, it must be retained for future use. The qualities that make money attractive to hold can therefore also make it easier to withdraw from circulation.
 
@@ -32,13 +32,13 @@ The tension identified by Gesell does not arise merely because people retain mon
 
 ## Store of value
 
-A store of value is an asset’s ability to preserve purchasing power through time. It enables someone to receive value in the present and retain a meaningful proportion of that value for future use.
+A store of value is an asset's ability to preserve purchasing power through time. It enables someone to receive value in the present and retain a meaningful proportion of that value for future use.
 
 An asset does not need to preserve purchasing power perfectly to function as a store of value. Its future value may be affected by inflation or deflation, changes in market demand, risk of loss, maintenance and storage costs or changes in the condition of the asset.
 
 These factors can make an asset more or less effective as a store of value, but they do not necessarily prevent it from performing that function.
 
-Money acts as a store of value when it can be retained and later exchanged for goods and services without losing too much purchasing power. The relevant question is how much the money will purchase when it is eventually used, not merely whether the same nominal number of monetary units remains in the holder’s possession.
+Money acts as a store of value when it can be retained and later exchanged for goods and services without losing too much purchasing power. The relevant question is how much the money will purchase when it is eventually used, not merely whether the same nominal number of monetary units remains in the holder's possession.
 
 For example, someone might retain £100 for a year and still possess £100 at the end of that period. The nominal quantity has remained unchanged, but its purchasing power may have increased or decreased as prices changed. The effectiveness of the money as a store of value depends on the amount of goods and services the £100 can purchase, rather than on the nominal balance alone.
 
@@ -50,7 +50,7 @@ Storability describes how easily and inexpensively an asset or monetary balance 
 
 For the purposes of this analysis, storable money is money that can be held for future use without physically deteriorating, expiring, requiring substantial maintenance or imposing significant storage or carrying costs.
 
-Storability does not describe whether money’s purchasing power remains stable. A form of money can be easy to store while losing purchasing power. Conversely, an asset can preserve purchasing power while being difficult or expensive to store.
+Storability does not describe whether money's purchasing power remains stable. A form of money can be easy to store while losing purchasing power. Conversely, an asset can preserve purchasing power while being difficult or expensive to store.
 
 The distinction can therefore be stated simply:
 
@@ -86,7 +86,7 @@ Gold is also physically storable. It does not rot, rust or expire, and its high 
 
 Gold is not entirely costless to store. Large holdings may require secure facilities, insurance and protection against theft. Nevertheless, it can generally be retained for long periods without the deterioration experienced by food, manufactured inventory and many other forms of tangible wealth.
 
-Gold therefore combines relatively strong physical storability with the ability to preserve purchasing power over extended periods. From Gesell’s perspective, this combination becomes important when gold is used as money because it allows purchasing power to be withdrawn from circulation and retained with comparatively little loss.
+Gold therefore combines relatively strong physical storability with the ability to preserve purchasing power over extended periods. From Gesell's perspective, this combination becomes important when gold is used as money because it allows purchasing power to be withdrawn from circulation and retained with comparatively little loss.
 
 
 
@@ -122,7 +122,7 @@ Such a system would be difficult to administer if people could conceal their gol
 
 ## Saving
 
-Saving means setting aside part of one’s present income or wealth for future use. People save because they expect to have future needs and because their capacity to earn income may change over time.
+Saving means setting aside part of one's present income or wealth for future use. People save because they expect to have future needs and because their capacity to earn income may change over time.
 
 Savings can be held in several forms. People may decide to retain money, deposit money with a financial institution, lend it to another participant, invest it in a business, purchase financial assets or acquire buildings, equipment or other physical assets.
 
@@ -165,7 +165,7 @@ The distinction between saving and hoarding is consequently based on what happen
 
 
 
-## Gesell’s distinction
+## Gesell's distinction
 
 Gesell did not deny that people need to save. His objection was to the assumption that idle money should be the ideal instrument for preserving and accumulating wealth.
 
@@ -189,4 +189,4 @@ What matters to the holder is the combined effect. If the expected appreciation 
 
 This is why value preservation and low-cost storability should not be treated as the same problem. The purchasing power of a monetary unit can remain reasonably stable while the monetary system imposes an ongoing cost on prolonged possession.
 
-The ability to preserve purchasing power can help make money acceptable for exchange and useful for short-term saving. The characteristic that becomes central to Gesell’s analysis is the ability to withhold money from circulation for prolonged periods at comparatively little cost.
+The ability to preserve purchasing power can help make money acceptable for exchange and useful for short-term saving. The characteristic that becomes central to Gesell's analysis is the ability to withhold money from circulation for prolonged periods at comparatively little cost.

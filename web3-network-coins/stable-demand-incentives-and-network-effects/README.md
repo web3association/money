@@ -12,17 +12,17 @@ Users can exchange digital assets rapidly. If the network coin carries a cost th
 
 If this behaviour becomes widespread, demand for the coin may be brief and transactional. Users buy it immediately before submitting a transaction, while node operators and other recipients sell it shortly after receiving it.
 
-The resulting sell pressure can weaken the coin’s market value. This can reduce the purchasing power of node rewards, make the network less expensive to attack and limit the value of treasury income.
+The resulting sell pressure can weaken the coin's market value. This can reduce the purchasing power of node rewards, make the network less expensive to attack and limit the value of treasury income.
 
 The network therefore needs to maintain long-term demand while discouraging excessive idle storage. Demurrage cannot be designed independently of the useful functions and incentives that give the coin value.
 
 
 
-## **Why network coin demand matters**
+## Why network coin demand matters
 
-Demand influences the coin’s market value and the willingness of participants to accept it. This matters across several network functions.
+Demand influences the coin's market value and the willingness of participants to accept it. This matters across several network functions.
 
-In a proof-of-stake system, the coin’s value influences the cost of acquiring consensus power. If the price is low, an attacker may be able to purchase a substantial stake more cheaply.
+In a proof-of-stake system, the coin's value influences the cost of acquiring consensus power. If the price is low, an attacker may be able to purchase a substantial stake more cheaply.
 
 The distribution of ownership remains important. A high price does not guarantee security if a small number of participants already control most of the supply. However, a severe decline in demand can still reduce the economic cost of acquiring influence.
 
@@ -38,7 +38,7 @@ The coin therefore needs enough sustained demand to support consensus, operation
 
 
 
-## **Physical and digital monetary demand**
+## Physical and digital monetary demand
 
 Demurrage affects digital assets differently from physical money because digital exchange is fast and can be automated.
 
@@ -54,7 +54,7 @@ A carrying charge that would produce gradual behavioural change in a physical sy
 
 
 
-## **Transaction demand is short-term demand**
+## Transaction demand is short-term demand
 
 Transaction fees create a basic source of demand. Users need the network coin when they submit transactions or compensate the network for resource use.
 
@@ -70,9 +70,9 @@ The network benefits from secondary uses that create durable demand without enco
 
 
 
-## **Too little demand**
+## Too little demand
 
-If demurrage is high relative to the coin’s benefits, users may avoid holding it.
+If demurrage is high relative to the coin's benefits, users may avoid holding it.
 
 Node operators may exchange rewards immediately, users may maintain only minimal balances and liquidity providers may prefer tokens without a comparable charge.
 
@@ -86,7 +86,7 @@ Creating artificial scarcity or increasing transaction fees would conflict with 
 
 
 
-## **Too much demand**
+## Too much demand
 
 Excessive demand can create the opposite problem.
 
@@ -102,11 +102,11 @@ Balanced demand means the coin retains enough value to support operation and sec
 
 
 
-## **Idle coins**
+## Idle coins
 
 Coins held idle provide limited direct utility to the network. They do not support token exchange, become available to borrowers, secure contractual agreements or pay for network resources.
 
-Passive holding can support the market price, particularly during the network’s early development. However, a mature network benefits more when longer-term demand is connected to positions that provide security, availability or liquidity.
+Passive holding can support the market price, particularly during the network's early development. However, a mature network benefits more when longer-term demand is connected to positions that provide security, availability or liquidity.
 
 The challenge is to create alternatives that remain attractive after accounting for the demurrage charge and the risks of participation.
 
@@ -114,7 +114,7 @@ A holder should be able to reduce the cost of possession by making coins availab
 
 
 
-## **Assessing demand**
+## Assessing demand
 
 The network needs information about whether demand for the coin is weakening, stable or becoming excessive.
 
@@ -122,7 +122,7 @@ Market price alone is an incomplete measure. A price may rise because of specula
 
 Transaction volume is also difficult to interpret. A small number of participants can create many transfers between wallets they control. Low fees make this manipulation inexpensive.
 
-Changes in transaction activity can also reflect external events rather than changes in the coin’s desirability. A temporary economic disruption may reduce transactions without indicating a long-term demand problem.
+Changes in transaction activity can also reflect external events rather than changes in the coin's desirability. A temporary economic disruption may reduce transactions without indicating a long-term demand problem.
 
 Metrics based on optional uses may provide more useful information. The amount of coin voluntarily supplied as financial liquidity or committed as contract collateral indicates whether participants choose the coin when alternatives are available.
 
@@ -186,7 +186,7 @@ A relatively stable rate with infrequent, well-signalled adjustments may offer m
 
 
 
-## **Creating demand through useful functions**
+## Creating demand through useful functions
 
 The strongest source of demand is usefulness. Participants should choose the coin because it performs functions that matter within the network.
 
@@ -266,7 +266,7 @@ This creates continuing demand, but it disadvantages users with limited resource
 
 Restricting features to liquidity providers creates a similar problem. Wealthier users receive greater access because they can commit more capital.
 
-These mechanisms generate demand by limiting service rather than improving the coin’s utility. A competing network can remove the restriction and offer the same technical functionality more broadly.
+These mechanisms generate demand by limiting service rather than improving the coin's utility. A competing network can remove the restriction and offer the same technical functionality more broadly.
 
 For that reason, subscription and restricted-feature incentives are less compelling than voluntary financial uses.
 
@@ -298,7 +298,7 @@ A global network should not depend entirely on external legislation for its econ
 
 
 
-## **Financial liquidity incentives**
+## Financial liquidity incentives
 
 Financial liquidity incentives can create longer-term demand while improving the practical utility and availability of the network coin.
 
@@ -321,7 +321,7 @@ A detailed comparison is provided on the financial liquidity incentive options p
 
 
 
-## **Network effects**
+## Network effects
 
 Network effects occur when a service becomes more valuable as more people use it.
 
@@ -403,7 +403,7 @@ This produces a reinforcing relationship between coin demand, token adoption and
 
 
 
-## **Combining network effects**
+## Combining network effects
 
 No single adoption factor guarantees that users will remain on a network.
 
@@ -419,7 +419,7 @@ Financial liquidity is especially compelling because its efficiency results natu
 
 
 
-## **Demand and the sustainable demurrage rate**
+## Demand and the sustainable demurrage rate
 
 Network effects and productive functions determine how much demurrage the coin can sustain.
 

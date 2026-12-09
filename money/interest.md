@@ -32,7 +32,7 @@ For the purposes of this analysis, an observed lending rate can be divided into 
 3. Expected inflation or deflation
 4. Administrative costs.
 
-Gesell’s objection concerned the first component. He did not argue that lenders should receive no compensation for the risk of loss, changes in purchasing power, administration or genuine financial services.
+Gesell's objection concerned the first component. He did not argue that lenders should receive no compensation for the risk of loss, changes in purchasing power, administration or genuine financial services.
 
 
 
@@ -72,7 +72,7 @@ Lenders and borrowers therefore consider expected changes in purchasing power wh
 
 If a loan has a nominal rate of 8 per cent and inflation over the same period is 3 per cent, the approximate real rate is 5 per cent. The nominal rate is the rate stated in the contract, while the real rate adjusts for changes in purchasing power.
 
-This inflation or deflation component does not represent basic interest in Gesell’s narrow definition. It compensates for an expected change in the value of the monetary unit during the loan.
+This inflation or deflation component does not represent basic interest in Gesell's narrow definition. It compensates for an expected change in the value of the monetary unit during the loan.
 
 
 
@@ -88,13 +88,13 @@ These costs do not arise from the ability of money itself to generate a return. 
 
 ## Interest in the narrow sense
 
-When this analysis refers to Gesell’s claim that interest should disappear, it refers specifically to basic interest. It does not refer to the entire observed rate charged on every loan.
+When this analysis refers to Gesell's claim that interest should disappear, it refers specifically to basic interest. It does not refer to the entire observed rate charged on every loan.
 
 A lending arrangement could continue to include compensation for the probability of default, adjustments for expected inflation or deflation, payment for administration and payment for other genuine services.
 
 This distinction is important. The statement that basic interest might disappear does not imply that every borrower should be able to obtain a loan at no cost. A risky and administratively complex loan could still require substantial compensation even if the underlying monetary component of interest were absent.
 
-The question addressed by Gesell’s theory is narrower: why can an owner of comparatively secure and liquid money expect a return simply for surrendering control of it for a period?
+The question addressed by Gesell's theory is narrower: why can an owner of comparatively secure and liquid money expect a return simply for surrendering control of it for a period?
 
 
 
@@ -102,7 +102,7 @@ The question addressed by Gesell’s theory is narrower: why can an owner of com
 
 Interest has existed in different forms for thousands of years. Economists, philosophers and religious traditions have proposed many explanations for why it arises and whether it is justified.
 
-There is no single theory that has been accepted in every period or school of economic thought. The principal explanations considered here are abstinence theory, fructification theory, productivity theory, time-preference theory, the real theory of interest and Gesell’s monetary theory of interest.
+There is no single theory that has been accepted in every period or school of economic thought. The principal explanations considered here are abstinence theory, fructification theory, productivity theory, time-preference theory, the real theory of interest and Gesell's monetary theory of interest.
 
 
 
@@ -114,11 +114,11 @@ According to this theory, someone who possesses wealth has the option to consume
 
 The theory highlights the relationship between saving and the formation of investment capital. If all income were consumed immediately, fewer resources would be available for equipment, infrastructure and other long-term productive activities.
 
-Gesell’s objection was that abstinence alone does not normally cause physical wealth to increase. If someone refrains from drinking a quantity of milk, the milk does not become more valuable. It spoils. A factory that remains unused does not automatically generate a return. Its machinery may deteriorate or become obsolete. Inventory stored in a warehouse imposes costs and may lose value.
+Gesell's objection was that abstinence alone does not normally cause physical wealth to increase. If someone refrains from drinking a quantity of milk, the milk does not become more valuable. It spoils. A factory that remains unused does not automatically generate a return. Its machinery may deteriorate or become obsolete. Inventory stored in a warehouse imposes costs and may lose value.
 
 Even gold, which is resistant to physical decay, may require security, storage and insurance. Retaining physical wealth can therefore produce a negative return rather than a positive one.
 
-From Gesell’s perspective, postponing consumption does not by itself explain why the owner of money should receive a positive return. It explains why resources might become available for future use, but it does not establish why the act of waiting must necessarily be rewarded.
+From Gesell's perspective, postponing consumption does not by itself explain why the owner of money should receive a positive return. It explains why resources might become available for future use, but it does not establish why the act of waiting must necessarily be rewarded.
 
 
 
@@ -188,13 +188,13 @@ His alternative was to locate the cause of basic interest in the characteristics
 
 
 
-## Gesell’s monetary theory of interest
+## Gesell's monetary theory of interest
 
 Gesell argued that basic interest is not a consequence of natural fertility, the productivity of capital or a universal preference for present consumption. He described it as a consequence of the form of money adopted by society.
 
 Money is a human institution created to facilitate exchange. Its characteristics are therefore not fixed by nature. If a particular form of money creates economic advantages for its holder, those advantages arise from the design of the monetary system.
 
-The central feature in Gesell’s explanation is the difference between the storability of money and the storability of goods, services and labour.
+The central feature in Gesell's explanation is the difference between the storability of money and the storability of goods, services and labour.
 
 Goods and productive assets normally impose costs on their owners. Food spoils, inventory requires storage, machinery becomes obsolete and buildings require maintenance. Labour that is not used today cannot generally be stored and sold tomorrow.
 
@@ -204,7 +204,7 @@ The owner of goods may be compelled to sell because delay produces a loss. The o
 
 In his account, basic interest is that payment. It is the price the borrower or producer pays to persuade the money holder to surrender liquidity.
 
-The power of money to earn basic interest therefore does not arise from the money producing new wealth by itself. It arises from the holder’s ability to delay exchange.
+The power of money to earn basic interest therefore does not arise from the money producing new wealth by itself. It arises from the holder's ability to delay exchange.
 
 Gesell referred to the resulting return as a tribute that money can demand from goods. If the tribute is not available, money can remain outside the market while goods continue to deteriorate and sellers continue to incur costs.
 
@@ -243,12 +243,12 @@ Gesell regarded this tendency as artificial rather than natural because it arise
 
 Most money in modern fiat economies does not exist as physical notes and coins. It exists as deposits recorded within the banking system.
 
-Commercial banks create deposit money when they make loans. If a bank approves a loan of £1,000, it credits the borrower’s account with a deposit of £1,000. The borrower can then transfer or spend that deposit.
+Commercial banks create deposit money when they make loans. If a bank approves a loan of £1,000, it credits the borrower's account with a deposit of £1,000. The borrower can then transfer or spend that deposit.
 
 The act of lending creates:
 
-* a £1,000 asset for the bank, representing the borrower’s obligation to repay; and
-* a £1,000 deposit liability, representing the money available in the borrower’s account.
+* a £1,000 asset for the bank, representing the borrower's obligation to repay; and
+* a £1,000 deposit liability, representing the money available in the borrower's account.
 
 When the principal is repaid, the corresponding deposit money is removed from circulation. The borrower must also pay the financing charges associated with the loan, including interest and fees.
 
@@ -302,4 +302,4 @@ From this perspective, the monetary system creates continuing pressure for econo
 
 Fuders argues that this pressure complicates efforts to achieve environmental sustainability. An economic system in which financial obligations require continuous expansion may conflict with ecological systems that cannot support unlimited material growth.
 
-Gesell’s theory attributes this pressure ultimately to the ability of money to command basic interest. If low-cost monetary storability creates a minimum return that productive investment must exceed, then interest affects which investments proceed, how capital is allocated and how income is distributed.
+Gesell's theory attributes this pressure ultimately to the ability of money to command basic interest. If low-cost monetary storability creates a minimum return that productive investment must exceed, then interest affects which investments proceed, how capital is allocated and how income is distributed.

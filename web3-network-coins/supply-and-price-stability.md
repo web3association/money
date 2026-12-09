@@ -8,7 +8,7 @@ description: >-
 
 The supply of the network coin affects its availability, purchasing power, market value and suitability for different network functions. It can also influence the incentives to spend, lend, invest or retain the coin.
 
-A supply that grows much faster than demand can reduce the coin’s purchasing power. A supply that remains fixed or contracts while demand grows can cause appreciation and create an incentive to hold the coin.
+A supply that grows much faster than demand can reduce the coin's purchasing power. A supply that remains fixed or contracts while demand grows can cause appreciation and create an incentive to hold the coin.
 
 The network must consider these effects alongside demurrage. Demurrage changes the cost of retaining a balance, while supply policy determines how the total number of coins changes.
 
@@ -16,7 +16,7 @@ A network can impose demurrage while maintaining a fixed, expansionary, contract
 
 
 
-## **Supply and circulation**
+## Supply and circulation
 
 The total supply describes how many network coins exist. The circulating or liquid supply describes how many are practically available for exchange and other uses.
 
@@ -30,21 +30,21 @@ A network can therefore use supply policy to influence the number of units and d
 
 
 
-## **Price and purchasing power**
+## Price and purchasing power
 
 The price of the network coin can be expressed relative to fiat currencies, tokens, goods and services. If one coin purchases more over time, its purchasing power has increased. If it purchases less, its purchasing power has declined.
 
 Price changes reflect both supply and demand. A fixed supply does not guarantee a fixed price because demand can change. An expanding supply does not guarantee depreciation if demand grows even faster.
 
-Network demand can change because of transaction activity, application adoption, financial liquidity, staking, speculation and confidence in the network’s future.
+Network demand can change because of transaction activity, application adoption, financial liquidity, staking, speculation and confidence in the network's future.
 
-External conditions can also influence the price. Changes in national economies, regulation, interest rates and wider digital-asset markets may affect demand even when the network’s internal activity remains stable.
+External conditions can also influence the price. Changes in national economies, regulation, interest rates and wider digital-asset markets may affect demand even when the network's internal activity remains stable.
 
 Supply policy is therefore only one influence on purchasing power.
 
 
 
-## **Why price stability matters**
+## Why price stability matters
 
 Stable purchasing power makes an asset easier to use for payments, financial contracts and economic planning.
 
@@ -58,7 +58,7 @@ Stable prices therefore support the medium-of-exchange and store-of-value functi
 
 
 
-## **The network coin does not need to be the primary medium of exchange**
+## The network coin does not need to be the primary medium of exchange
 
 Price stability is especially important for money used daily to price goods, services, wages and debts.
 
@@ -70,11 +70,11 @@ However, the coin still benefits from moderate stability. It may be used to pay 
 
 Rapid price changes make these functions less predictable. Operators may not know whether rewards will cover their costs, borrowers may face unexpected repayment burdens and liquidity providers may experience frequent rebalancing.
 
-The appropriate goal is therefore not necessarily perfect price stability. It is to avoid changes severe enough to weaken the coin’s operational and financial usefulness.
+The appropriate goal is therefore not necessarily perfect price stability. It is to avoid changes severe enough to weaken the coin's operational and financial usefulness.
 
 
 
-## **Demurrage and supply policy**
+## Demurrage and supply policy
 
 Demurrage can operate independently of the total supply.
 
@@ -92,7 +92,7 @@ Transferring collected coins to a treasury preserves a clearer distinction. Demu
 
 
 
-## **Contractionary supply**
+## Contractionary supply
 
 A contractionary policy reduces the total number of network coins over time.
 
@@ -152,7 +152,7 @@ For these reasons, contraction offers few advantages that cannot also be pursued
 
 
 
-## **Fixed supply**
+## Fixed supply
 
 A fixed-supply policy keeps the total number of coins unchanged.
 
@@ -162,7 +162,7 @@ A fixed supply is the simplest policy to implement and explain. The network does
 
 This predictability reduces governance and implementation risk. Participants can verify the maximum or total supply without relying on economic data, price oracles or discretionary decisions.
 
-For a global network, simplicity is particularly valuable. A failure in the native coin’s monetary policy could affect every application.
+For a global network, simplicity is particularly valuable. A failure in the native coin's monetary policy could affect every application.
 
 
 
@@ -174,7 +174,7 @@ If demand for the coin grows while supply remains unchanged, each coin is likely
 
 A growing network may create continuing appreciation because the same number of coins supports more users, applications and financial activity.
 
-This appreciation preserves or increases purchasing power for holders. It also supports the coin’s market value and can strengthen the economic cost of attacking a proof-of-stake network.
+This appreciation preserves or increases purchasing power for holders. It also supports the coin's market value and can strengthen the economic cost of attacking a proof-of-stake network.
 
 However, appreciation encourages storage. Participants may prefer holding the coin to spending or providing it as liquidity.
 
@@ -210,7 +210,7 @@ If appreciation later becomes persistently disruptive, the community can conside
 
 
 
-## **Expansionary supply**
+## Expansionary supply
 
 An expansionary policy increases the total number of network coins over time.
 
@@ -218,7 +218,7 @@ New coins can be distributed to node operators, transferred to the treasury or a
 
 Expansion may occur at a fixed rate or vary according to governance decisions and economic conditions.
 
-If the coin’s supply grows at approximately the same rate as demand, expansion can reduce appreciation and support more stable purchasing power.
+If the coin's supply grows at approximately the same rate as demand, expansion can reduce appreciation and support more stable purchasing power.
 
 For example, if network demand grows persistently while supply remains fixed, prices denominated in the coin may fall. A modest increase in supply can accommodate some of the additional demand and reduce the rate at which the coin appreciates.
 
@@ -298,7 +298,7 @@ Fixed-rate expansion therefore offers moderate flexibility without attempting pr
 
 
 
-## **Elastic supply**
+## Elastic supply
 
 An elastic policy allows the total supply to expand and contract according to rules, data or governance decisions.
 
@@ -306,7 +306,7 @@ The objective is usually to align supply more closely with demand. If demand gro
 
 In theory, a sufficiently accurate elastic policy could maintain more stable purchasing power than fixed or predetermined supply mechanisms.
 
-This could improve the coin’s use in transaction fees, lending, exchange liquidity and collateral. Borrowers and lenders would face less uncertainty, while node operators could estimate the purchasing power of future compensation more reliably.
+This could improve the coin's use in transaction fees, lending, exchange liquidity and collateral. Borrowers and lenders would face less uncertainty, while node operators could estimate the purchasing power of future compensation more reliably.
 
 The difficulty is determining how much demand has changed and how supply should respond.
 
@@ -330,7 +330,7 @@ This is one reason tokens are more suitable for community-specific monetary syst
 
 An elastic supply mechanism requires data. The network must identify changes in demand and determine whether those changes are temporary, speculative or connected to real economic activity.
 
-Possible measures include transaction activity, the coin’s price, financial liquidity, collateral use, active users and wider economic indicators.
+Possible measures include transaction activity, the coin's price, financial liquidity, collateral use, active users and wider economic indicators.
 
 Each measure has limitations and can potentially be manipulated.
 
@@ -432,7 +432,7 @@ A governance-based elastic policy can avoid some automatic manipulation but intr
 
 **Implementation risk**
 
-A rule-based supply mechanism becomes part of the network’s core infrastructure.
+A rule-based supply mechanism becomes part of the network's core infrastructure.
 
 An error can affect every holder, node operator and application. A manipulated input could create or remove large quantities of the coin.
 
@@ -444,7 +444,7 @@ An elastic policy should therefore be adopted only when its inputs and rules can
 
 
 
-## **Price stability versus protocol stability**
+## Price stability versus protocol stability
 
 Perfect price stability is not necessarily worth unlimited technical complexity.
 
@@ -458,13 +458,13 @@ This supports beginning with a simpler supply policy and accepting a degree of a
 
 
 
-## **Reducing short-term volatility**
+## Reducing short-term volatility
 
 Long-term purchasing power and short-term volatility are related but distinct concerns.
 
 Even if the network does not attempt to maintain a fixed long-term price, it can encourage deeper liquidity that reduces sudden market movements.
 
-Token-exchange liquidity provides more buy and sell capacity. Larger transactions then have less effect on the coin’s price.
+Token-exchange liquidity provides more buy and sell capacity. Larger transactions then have less effect on the coin's price.
 
 Lock-up incentives may also reduce abrupt withdrawals. If liquidity remains committed during periods of stress, markets can continue processing exchanges.
 
@@ -474,7 +474,7 @@ Liquidity incentives can reduce some forms of volatility, but they do not replac
 
 
 
-## **Demurrage and appreciation**
+## Demurrage and appreciation
 
 The effective cost of holding the network coin depends on both demurrage and price appreciation.
 
@@ -490,9 +490,9 @@ The network should examine longer-term trends rather than attempt to offset ever
 
 
 
-## **Demurrage and inflation**
+## Demurrage and inflation
 
-An expansionary supply that exceeds demand growth reduces the purchasing power of each coin. Demurrage reduces balances independently of the unit’s purchasing power.
+An expansionary supply that exceeds demand growth reduces the purchasing power of each coin. Demurrage reduces balances independently of the unit's purchasing power.
 
 Applying both at high rates can impose a substantial combined cost. Users may receive fewer units over time while each remaining unit also purchases less.
 
@@ -504,7 +504,7 @@ Expansion is more appropriately used to accommodate persistent demand growth or 
 
 
 
-## **Selecting a starting policy**
+## Selecting a starting policy
 
 A new network operates under substantial uncertainty. It does not know its long-term growth rate, the sustainable demurrage rate or how users will divide holdings between the network coin and tokens.
 
@@ -518,7 +518,7 @@ If appreciation becomes rapid enough to disrupt lending, liquidity and network a
 
 
 
-## **Moving towards expansion**
+## Moving towards expansion
 
 A low and predictable expansion rate can reduce persistent appreciation without requiring the network to estimate every change in demand.
 
@@ -532,7 +532,7 @@ Expansion should be introduced only when the problem created by fixed-supply app
 
 
 
-## **Moving towards elasticity**
+## Moving towards elasticity
 
 An elastic supply offers the greatest theoretical ability to maintain stable purchasing power but also introduces the greatest risk.
 
@@ -540,13 +540,13 @@ The network would need reliable indicators of global demand and rules resistant 
 
 As Web3 networks mature, better data and mechanisms may make this more practical. Historical information about transaction activity, liquidity, demurrage and price behaviour can improve understanding.
 
-However, an elastic policy should not be adopted merely because it appears economically ideal. It must be secure enough for the network’s global and mission-critical role.
+However, an elastic policy should not be adopted merely because it appears economically ideal. It must be secure enough for the network's global and mission-critical role.
 
 Until that threshold is met, accepting moderate price changes is safer than introducing a fragile stabilisation mechanism.
 
 
 
-## **A staged approach**
+## A staged approach
 
 The appropriate supply policy may change as the network develops.
 
@@ -558,4 +558,4 @@ As the network becomes larger and growth stabilises, a fixed supply may produce 
 
 If demand continues expanding at a persistent and measurable rate, modest issuance can improve price stability. If growth becomes highly variable and reliable economic data becomes available, an elastic mechanism may eventually be considered.
 
-The network’s development stage therefore influences the balance between investment, circulation, supply and demurrage.
+The network's development stage therefore influences the balance between investment, circulation, supply and demurrage.

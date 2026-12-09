@@ -16,7 +16,7 @@ Greater flexibility also creates greater variation in risk. A token may be gover
 
 
 
-## **Environment specific implementations**
+## Environment specific implementations
 
 A token community can choose monetary properties appropriate to its circumstances.
 
@@ -30,9 +30,9 @@ This separation allows the network to remain simple while tokens provide more ad
 
 
 
-## **Supply policy**
+## Supply policy
 
-A token’s supply policy determines how many units exist and under what conditions the quantity changes.
+A token's supply policy determines how many units exist and under what conditions the quantity changes.
 
 A fixed supply is simple and predictable but may cause appreciation when demand grows. An expansionary supply can accommodate growth but may reduce purchasing power when issuance exceeds demand.
 
@@ -46,7 +46,7 @@ The narrower scope reduces complexity without eliminating it.
 
 
 
-## **Demurrage policy**
+## Demurrage policy
 
 A token can apply a periodic carrying charge to discourage idle storage.
 
@@ -60,7 +60,7 @@ The token community must decide whether the additional precision justifies the g
 
 
 
-## **Balance thresholds**
+## Balance thresholds
 
 A community might want small balances to remain exempt from demurrage while applying the charge above a threshold.
 
@@ -70,13 +70,13 @@ On a permissionless network, participants can create many wallets and divide the
 
 An identity system could connect several wallets to the same participant, but this introduces privacy, administration and Sybil-resistance questions.
 
-The example illustrates the flexibility of token money and the difficulty of implementing certain policies based on environments that don’t have reliable identity solutions in place.
+The example illustrates the flexibility of token money and the difficulty of implementing certain policies based on environments that don't have reliable identity solutions in place.
 
 A simple proportional rate may be easier to apply consistently, even if it cannot distinguish between different types of holders.
 
 
 
-## **Price stability**
+## Price stability
 
 A community using a token as its principal medium of exchange benefits from reasonably stable purchasing power.
 
@@ -90,7 +90,7 @@ External demand and speculation can affect its value. A token cannot maintain pr
 
 
 
-## **Immutable implementation**
+## Immutable implementation
 
 A token can be deployed with rules that cannot easily be changed.
 
@@ -102,15 +102,15 @@ The disadvantage is rigidity. A mistake in the original implementation may be di
 
 A fixed and immutable system is most appropriate when the community values predictability more highly than policy flexibility.
 
-Even then, users can effectively change policy by moving to a replacement token. Immutability applies to the original asset, not to the community’s future choices.
+Even then, users can effectively change policy by moving to a replacement token. Immutability applies to the original asset, not to the community's future choices.
 
 
 
-## **Governed implementation**
+## Governed implementation
 
 A token can instead allow authorised participants to change its parameters.
 
-The community may vote on supply, demurrage, treasury expenditure and other rules. This provides flexibility but makes governance part of the token’s risk.
+The community may vote on supply, demurrage, treasury expenditure and other rules. This provides flexibility but makes governance part of the token's risk.
 
 Voting based on token holdings gives greater influence to large owners. A one-person, one-vote system requires a reliable way to establish unique participants.
 
@@ -118,11 +118,11 @@ Contribution-based governance may recognise labour or community activity, but co
 
 A governing council can make decisions efficiently, but it concentrates authority. The council may change the system for the benefit of its members or fail to represent the wider community.
 
-No governance model removes every trade-off. The appropriate process depends on the token’s scale, purpose and membership.
+No governance model removes every trade-off. The appropriate process depends on the token's scale, purpose and membership.
 
 
 
-## **Automated governance**
+## Automated governance
 
 Some communities may prefer rules that adjust automatically.
 
@@ -138,7 +138,7 @@ Even so, a token used as money should avoid complexity that its community cannot
 
 
 
-## **Scale and governance complexity**
+## Scale and governance complexity
 
 The size of the token community affects the practicality of governance.
 
@@ -152,7 +152,7 @@ Token governance should therefore be designed for the actual community rather th
 
 
 
-## **Treasury governance**
+## Treasury governance
 
 A token subject to demurrage can generate recurring treasury income.
 
@@ -168,7 +168,7 @@ The legitimacy of demurrage depends partly on whether participants consider the 
 
 
 
-## **Local financial-liquidity incentives**
+## Local financial-liquidity incentives
 
 A token community can create incentives for liquidity relevant to its own economy.
 
@@ -176,19 +176,19 @@ The token may be paired with local assets, the network coin and widely accepted 
 
 A carrying-charge reduction can encourage holders to provide this liquidity. The community can also support lending if borrowers require access to the token for commerce.
 
-These incentives can be managed locally rather than through the underlying network’s global governance.
+These incentives can be managed locally rather than through the underlying network's global governance.
 
 The token community should avoid subsidising unused markets or fake transaction volume. Incentives should correspond to genuine availability and exchange demand.
 
 
 
-## **Relationship with the network-coin policy**
+## Relationship with the network-coin policy
 
 Token money operates in the same financial environment as the network coin.
 
 If both assets have similar expected appreciation and carrying costs, users may prefer the network coin because it has protocol-level demand and broader liquidity.
 
-The network coin’s demurrage rate can therefore influence how high a token’s rate can be while remaining attractive.
+The network coin's demurrage rate can therefore influence how high a token's rate can be while remaining attractive.
 
 A token can compensate through more stable purchasing power, stronger local acceptance or benefits connected to the community.
 
@@ -196,7 +196,7 @@ The token does not need to be more desirable for every global user. It needs to 
 
 
 
-## **Systemic-failure risks**
+## Systemic-failure risks
 
 Token governance may become ineffective or captured. Supply changes may cause inflation, demurrage may weaken demand and technical defects may affect balances.
 

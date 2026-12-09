@@ -28,7 +28,7 @@ A network imposing demurrage from launch may appear less attractive, particularl
 
 This can worsen the usual early-network coordination problem. Developers may not build without users, while users may not join without applications.
 
-One response is to delay demurrage during the genesis phase or introduce it at a very low initial rate. The genesis allocation can fund early development while investment demand supports the coin’s value.
+One response is to delay demurrage during the genesis phase or introduce it at a very low initial rate. The genesis allocation can fund early development while investment demand supports the coin's value.
 
 The charge can increase gradually as applications, liquidity and productive uses become available.
 
@@ -48,7 +48,7 @@ Productive-use reductions can create longer-term demand, but they must compensat
 
 If the network has little utility or weak financial markets, incentives may be insufficient. A high carrying charge cannot substitute for genuine demand.
 
-The network must be prepared to reduce the rate when evidence shows that it is undermining the coin’s operational role.
+The network must be prepared to reduce the rate when evidence shows that it is undermining the coin's operational role.
 
 
 
@@ -90,7 +90,7 @@ Demurrage is unfamiliar to most users. People are accustomed to seeing the same 
 
 A balance that declines automatically may be perceived as confiscation or a technical defect, even when its purchasing power remains stable.
 
-The term “tax” may also create resistance, particularly when no government administers the network.
+The term "tax" may also create resistance, particularly when no government administers the network.
 
 Clear wallet interfaces are essential. Users should be able to see the annual rate, the amount charged and the destination of the collected coins.
 
@@ -190,7 +190,7 @@ Continuous updates to every balance could also create substantial computation an
 
 Rounding becomes significant for very small balances. The protocol must ensure that repeated calculations do not create inconsistent results or unfairly consume small holdings.
 
-Any defect in the native coin’s accounting can affect the entire network. The mechanism therefore requires extensive testing and a simple, auditable formula.
+Any defect in the native coin's accounting can affect the entire network. The mechanism therefore requires extensive testing and a simple, auditable formula.
 
 
 
@@ -268,7 +268,7 @@ Evaluating impact is difficult. Infrastructure and research may provide benefits
 
 The funding process needs transparent objectives and methods for reviewing completed work. It should also be able to stop initiatives that fail to deliver.
 
-The sustainable demurrage rate is partly limited by the treasury’s demonstrated capacity to allocate income.
+The sustainable demurrage rate is partly limited by the treasury's demonstrated capacity to allocate income.
 
 
 

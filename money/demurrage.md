@@ -22,11 +22,11 @@ If money is to facilitate exchange without altering the bargaining position of t
 
 He writes:
 
-> “Only money that goes out of date like a newspaper, rots like potatoes, rusts like iron, evaporates like ether, is capable of standing the test as an instrument for the exchange of potatoes, newspapers, iron and ether.”
+> "Only money that goes out of date like a newspaper, rots like potatoes, rusts like iron, evaporates like ether, is capable of standing the test as an instrument for the exchange of potatoes, newspapers, iron and ether."
 
 Gesell did not necessarily mean that the physical monetary instrument had to deteriorate. His objective was to ensure that retaining money imposed an ongoing cost. He continued:
 
-> “So we must make money worse as a commodity if we wish to make it better as a medium of exchange. As the owners of goods are always in a hurry for exchange, it is only just and fair that the owners of money, which is the medium of exchange, should also be in a hurry.”
+> "So we must make money worse as a commodity if we wish to make it better as a medium of exchange. As the owners of goods are always in a hurry for exchange, it is only just and fair that the owners of money, which is the medium of exchange, should also be in a hurry."
 
 The purpose of demurrage is therefore to reduce the advantage money obtains from its comparatively low-cost storability.
 
@@ -56,7 +56,7 @@ Demurrage places a carrying cost on the monetary side of the transaction. Both t
 
 Gesell writes:
 
-> “Supply is under a direct impulsion inherent in the nature of wares, and for this reason I propose a similar impulsion for demand. In the process of settling the price, supply would then no longer be at a disadvantage in comparison with demand.”
+> "Supply is under a direct impulsion inherent in the nature of wares, and for this reason I propose a similar impulsion for demand. In the process of settling the price, supply would then no longer be at a disadvantage in comparison with demand."
 
 The objective is not to force every holder to purchase the first available good or accept unfavourable terms. Money holders would remain free to decide how and when to use their balances. However, prolonged delay would no longer be costless.
 
@@ -176,7 +176,7 @@ From a Gesellian perspective, this demonstrates the limitation of changing the q
 
 ## Regulating supply versus influencing velocity
 
-Gesell’s proposal shifts attention from monetary supply alone to the circulation of the existing supply.
+Gesell's proposal shifts attention from monetary supply alone to the circulation of the existing supply.
 
 Conventional policy attempts to respond to weak demand by increasing the amount of money or reducing the cost of borrowing. Gesell argued that a carrying charge could make the existing money more likely to circulate.
 
@@ -190,7 +190,7 @@ Demurrage attempts to reduce the slack by placing the existing money under a con
 
 Gesell writes:
 
-> “If money were under impulsion to circulate, minute changes in the quantity of money would suffice to make demand fit like a glove the natural variations of production.”
+> "If money were under impulsion to circulate, minute changes in the quantity of money would suffice to make demand fit like a glove the natural variations of production."
 
 This does not mean velocity can be increased without limit. People require transactional balances, institutions need reserves and practical constraints affect how quickly exchange can occur. The intended objective is to reduce large and unpredictable changes in monetary retention.
 
@@ -220,11 +220,11 @@ A separate question is whether demurrage money should be backed by a commodity s
 
 Supporters of hard money often argue that commodity backing restricts money creation and protects purchasing power. From this perspective, the rigidity of supply is an advantage because governments and banks cannot create unlimited quantities of money.
 
-Gesell distinguished between money’s quality as a store of wealth and its quality as a medium of exchange. He writes:
+Gesell distinguished between money's quality as a store of wealth and its quality as a medium of exchange. He writes:
 
-> “The power of money to effect exchanges, its technical quality from the mercantile standpoint, is in inverse proportion to its technical quality from the banking standpoint.”
+> "The power of money to effect exchanges, its technical quality from the mercantile standpoint, is in inverse proportion to its technical quality from the banking standpoint."
 
-By the mercantile standpoint, Gesell meant money’s effectiveness in facilitating exchange. By the banking standpoint, he meant its suitability for being retained as a liquid reserve or financial asset.
+By the mercantile standpoint, Gesell meant money's effectiveness in facilitating exchange. By the banking standpoint, he meant its suitability for being retained as a liquid reserve or financial asset.
 
 Hard money may be attractive to hold because it is scarce and durable. However, these same qualities make it easier to withdraw from circulation.
 
@@ -246,13 +246,13 @@ For longer-term saving, people may choose loans, bonds, property, productive equ
 
 Gesell writes:
 
-> “All the commodities of the world are at the disposal of those who wish to save, so why should they make their savings in the form of money? Money was not made to be saved!”
+> "All the commodities of the world are at the disposal of those who wish to save, so why should they make their savings in the form of money? Money was not made to be saved!"
 
 His statement does not mean that people should consume everything they earn. It means that the medium of exchange should not necessarily be the preferred instrument for accumulating large quantities of wealth indefinitely.
 
 Under demurrage, the saver must decide whether to accept the cost of liquidity or transfer the money into another form. The alternatives may involve lending, investment or purchasing an asset.
 
-This can make savings available to other participants while preserving the individual’s ability to prepare for the future.
+This can make savings available to other participants while preserving the individual's ability to prepare for the future.
 
 
 
@@ -266,7 +266,7 @@ The carrying charge changes the incentive to retain money; it does not determine
 
 The design of the broader financial and institutional system therefore remains important. If the most attractive alternatives are speculative assets, demurrage may redirect money towards those assets rather than new productive capacity.
 
-Gesell’s expectation was that as money became less attractive to hold, owners would become more willing to accept lower returns from productive lending and investment. The monetary threshold described previously would decline, allowing more projects to proceed.
+Gesell's expectation was that as money became less attractive to hold, owners would become more willing to accept lower returns from productive lending and investment. The monetary threshold described previously would decline, allowing more projects to proceed.
 
 Risk, expected demand and real resource constraints would continue to determine which investments were viable. Demurrage would remove or reduce the additional advantage available from retaining liquidity.
 
@@ -288,4 +288,4 @@ Such adjustments would introduce questions of governance, measurement and predic
 
 The central objective would remain the same: to prevent the medium of exchange from being withheld for prolonged periods without a sufficient cost.
 
-Demurrage therefore seeks to preserve money’s usefulness as a transferable store of purchasing power while removing the special advantage created by low-cost monetary storability. Digital ledgers and programmable monetary systems make it possible to consider how such a carrying charge could be implemented automatically, consistently and transparently within Web3 networks.
+Demurrage therefore seeks to preserve money's usefulness as a transferable store of purchasing power while removing the special advantage created by low-cost monetary storability. Digital ledgers and programmable monetary systems make it possible to consider how such a carrying charge could be implemented automatically, consistently and transparently within Web3 networks.

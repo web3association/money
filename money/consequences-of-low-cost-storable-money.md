@@ -6,13 +6,13 @@ description: >-
 
 # Consequences of low-cost storable money
 
-Money’s durability, liquidity and ability to preserve purchasing power provide important benefits. They allow people to transfer value through time, prepare for future expenses and respond to uncertainty.
+Money's durability, liquidity and ability to preserve purchasing power provide important benefits. They allow people to transfer value through time, prepare for future expenses and respond to uncertainty.
 
 Silvio Gesell nevertheless argued that conventional money combines these useful qualities with comparatively low carrying costs. Its owner can often postpone spending, lending or investing without experiencing the same immediate losses faced by people holding goods or offering labour.
 
-In Gesell’s theory, this initial monetary asymmetry creates a chain of effects involving interest, productive investment, employment and wages, production and competition, monetary circulation, inflation and deflation, economic crises and the distribution of income and wealth.
+In Gesell's theory, this initial monetary asymmetry creates a chain of effects involving interest, productive investment, employment and wages, production and competition, monetary circulation, inflation and deflation, economic crises and the distribution of income and wealth.
 
-These effects should not be understood as automatic or as the only forces operating in an economy. Investment, employment, prices and inequality are influenced by many institutional, technological, political and social conditions. Gesell’s narrower claim was that the ability to retain money at comparatively little cost creates an additional monetary influence across each of these areas.
+These effects should not be understood as automatic or as the only forces operating in an economy. Investment, employment, prices and inequality are influenced by many institutional, technological, political and social conditions. Gesell's narrower claim was that the ability to retain money at comparatively little cost creates an additional monetary influence across each of these areas.
 
 
 
@@ -22,7 +22,7 @@ These effects should not be understood as automatic or as the only forces operat
 
 **Interest establishes an investment threshold**
 
-Using terminology later associated with John Maynard Keynes, Gesell’s argument can be expressed by saying that the monetary rate of interest establishes a threshold that the expected return on productive investment must exceed.
+Using terminology later associated with John Maynard Keynes, Gesell's argument can be expressed by saying that the monetary rate of interest establishes a threshold that the expected return on productive investment must exceed.
 
 The expected marginal efficiency of capital is the anticipated return from creating or acquiring an additional productive asset. Examples could include purchasing machinery, building a factory, constructing housing, developing new technology or expanding productive capacity. An investor compares the expected return from a project with the returns available from alternative uses of the same funds.
 
@@ -34,7 +34,7 @@ The relevant investment threshold is therefore not simply a basic interest rate.
 
 Money itself should not be confused with an interest-bearing financial asset. Physical cash does not ordinarily pay nominal interest. Bank accounts, bonds and other financial assets produce returns because of the arrangements attached to them.
 
-Gesell nevertheless believed that the liquidity of money provides the foundation for basic interest. The owner’s ability to retain money establishes the conditions under which a return can be demanded before liquidity is surrendered. That return then becomes part of the benchmark against which productive investments are assessed.
+Gesell nevertheless believed that the liquidity of money provides the foundation for basic interest. The owner's ability to retain money establishes the conditions under which a return can be demanded before liquidity is surrendered. That return then becomes part of the benchmark against which productive investments are assessed.
 
 
 
@@ -46,7 +46,7 @@ A factory may remain unbuilt, machinery may not be purchased and a potentially u
 
 Capital formation is also constrained by real conditions, including the availability of labour, access to land and resources, technical knowledge, energy requirements, regulation, consumer demand, managerial capacity and physical depreciation.
 
-Gesell’s claim was not that interest is the only limit on investment. It was that monetary interest adds a separate financial constraint.
+Gesell's claim was not that interest is the only limit on investment. It was that monetary interest adds a separate financial constraint.
 
 By allowing wealth holders to retain liquidity or choose relatively secure financial assets, conventional money may prevent some productive projects with low but positive expected real returns from proceeding.
 
@@ -73,7 +73,7 @@ The process may become self-perpetuating:
 
 This is a theoretical tendency rather than an uncontested economic law. Returns on capital can also persist because of genuine risk, innovation, entrepreneurial skill, monopoly power, ownership of scarce resources, intellectual property and continuing technological change.
 
-Gesell’s specific contention was that basic monetary interest creates a floor beneath which expected returns on newly created productive assets cannot ordinarily fall without discouraging further private investment.
+Gesell's specific contention was that basic monetary interest creates a floor beneath which expected returns on newly created productive assets cannot ordinarily fall without discouraging further private investment.
 
 
 
@@ -101,13 +101,13 @@ Workers may have less bargaining power when employment opportunities are scarce.
 
 When many workers compete for a limited number of jobs, employers can generally offer less favourable wages and conditions than they would have to offer if businesses were competing intensely for labour.
 
-Workers also face a temporal constraint. A person’s capacity to work today cannot usually be stored and sold at a later date. Workers who depend on wages to meet rent, food and other living expenses may be unable to wait for more favourable employment terms.
+Workers also face a temporal constraint. A person's capacity to work today cannot usually be stored and sold at a later date. Workers who depend on wages to meet rent, food and other living expenses may be unable to wait for more favourable employment terms.
 
 Owners of liquid monetary wealth may have a greater capacity to postpone hiring, investing or entering an agreement.
 
 In this qualified sense, Gesell associated restricted capital formation and monetary withholding power with unemployment, economic dependence, weaker labour bargaining power and a smaller share of production going to workers.
 
-Other factors, including labour law, trade unions, skills, education, technology and market concentration, also influence wages and bargaining power. Gesell’s argument concerns the additional effect of a monetary system in which access to purchasing power can be withheld.
+Other factors, including labour law, trade unions, skills, education, technology and market concentration, also influence wages and bargaining power. Gesell's argument concerns the additional effect of a monetary system in which access to purchasing power can be withheld.
 
 
 
@@ -121,7 +121,7 @@ This outcome is not guaranteed. Additional investment may strengthen dominant fi
 
 Automation may also increase returns for owners without increasing employment proportionately. Even when production costs decline, firms with substantial market power may retain the gains as profit instead of passing them to consumers.
 
-Gesell’s argument is therefore strongest when stated conditionally: to the extent that monetary interest restricts productive investment and effective competition, consumers may face higher real costs or fewer available goods and services than they would in a more capital-abundant economy.
+Gesell's argument is therefore strongest when stated conditionally: to the extent that monetary interest restricts productive investment and effective competition, consumers may face higher real costs or fewer available goods and services than they would in a more capital-abundant economy.
 
 The benefit of greater capital formation would not necessarily appear as a fall in the overall nominal price level. If monetary policy kept average prices stable, the benefits might instead appear as higher real wages, increased output, improved products, shorter working hours and lower relative prices in the affected industries.
 
@@ -153,7 +153,7 @@ Savings held through banks and financial markets may be lent to others. This can
 
 However, financial intermediation does not guarantee that this will happen. Banks may become more cautious, reject loan applications, retain additional reserves or reduce lending during periods of uncertainty. Households and businesses may become unwilling to borrow, repay existing debts, delay investment or increase precautionary balances. Even when money is lent, its next recipient may also decide to retain it.
 
-Gesell’s criticism was that the circulation of conventional money depends on the changing confidence and preferences of successive holders. The quantity of money can remain unchanged while its contribution to current expenditure varies substantially.
+Gesell's criticism was that the circulation of conventional money depends on the changing confidence and preferences of successive holders. The quantity of money can remain unchanged while its contribution to current expenditure varies substantially.
 
 
 
@@ -161,7 +161,7 @@ Gesell’s criticism was that the circulation of conventional money depends on t
 
 Aggregate demand refers to total expenditure on goods and services across the economy.
 
-Expectations about money’s future purchasing power can influence both the amount and timing of expenditure. If people expect deflation, they may postpone purchases because the same money is expected to buy more in the future. Businesses may delay investment because they anticipate receiving lower prices for future output.
+Expectations about money's future purchasing power can influence both the amount and timing of expenditure. If people expect deflation, they may postpone purchases because the same money is expected to buy more in the future. Businesses may delay investment because they anticipate receiving lower prices for future output.
 
 If people expect inflation, they may bring purchases forward or exchange monetary balances for goods, property, securities, commodities or foreign currency.
 
@@ -198,7 +198,7 @@ Deflation does not mean that every person will postpone every purchase. Essentia
 
 The strength of the effect depends on whether the decline is expected to continue, household and business debt, income security, access to credit and the ability of public policy to restore confidence.
 
-Gesell’s argument concerns the additional incentive deflation creates to retain money, not an absolute cessation of exchange.
+Gesell's argument concerns the additional incentive deflation creates to retain money, not an absolute cessation of exchange.
 
 
 
@@ -227,7 +227,7 @@ The cumulative process can be represented as follows:
 
 During periods of optimism, the opposite dynamic can occur. Rising income and asset prices may strengthen confidence, encourage borrowing and accelerate investment. Credit expansion can support further expenditure and rising asset values. If expectations later reverse, the movement back towards liquidity can be sudden and destabilising.
 
-Gesell treated money’s ability to be withheld as a fundamental source of this instability. A more qualified interpretation is that low-cost monetary storability and liquidity preference provide mechanisms through which an initial disturbance can spread and intensify.
+Gesell treated money's ability to be withheld as a fundamental source of this instability. A more qualified interpretation is that low-cost monetary storability and liquidity preference provide mechanisms through which an initial disturbance can spread and intensify.
 
 Economic crises can also be caused or worsened by supply disruptions, excessive leverage, banking failures, asset bubbles, policy errors, wars, natural disasters or technological changes.
 
@@ -249,11 +249,11 @@ Gesell believed basic interest could therefore contribute to the concentration o
 
 The distributional effect is not as simple as a direct transfer from poor borrowers to rich lenders. Borrowers can include wealthy households, profitable corporations, governments or property investors. Creditors can include ordinary savers, pension funds, insurance schemes and public institutions. Taxes, defaults, inflation, consumption and investment losses can also prevent wealth from compounding indefinitely.
 
-Gesell’s objection concerned basic interest specifically. It did not concern compensation for risk, administration or genuine financial services.
+Gesell's objection concerned basic interest specifically. It did not concern compensation for risk, administration or genuine financial services.
 
 Nevertheless, ownership of net interest-bearing assets is generally concentrated among households and institutions possessing greater financial wealth. People with few assets may receive interest through savings or pensions while simultaneously paying it through mortgages, consumer debts, rent, taxation and the prices charged by indebted businesses.
 
-Gesell’s structural claim was that basic interest tends to favour participants who possess more financial assets than debt.
+Gesell's structural claim was that basic interest tends to favour participants who possess more financial assets than debt.
 
 
 
@@ -275,7 +275,7 @@ People without substantial assets remain dependent primarily on income from labo
 
 Debt payments can limit their ability to accumulate financial wealth, while existing asset owners continue receiving income.
 
-In Gesell’s account, the monetary system can therefore transform an initial inequality in wealth into a persistent inequality of income and economic power.
+In Gesell's account, the monetary system can therefore transform an initial inequality in wealth into a persistent inequality of income and economic power.
 
 This tendency is affected by taxation, inheritance rules, public services, labour institutions and patterns of ownership. Basic interest is not the only cause of inequality, but Gesell regarded it as an important reinforcing mechanism.
 
@@ -305,7 +305,7 @@ Riskier borrowers may then be excluded from formal credit and forced to use less
 
 This does not mean restrictions on lending rates are always ineffective or undesirable. Well-designed regulations can protect borrowers from exploitation, improve transparency, prevent extreme charges and reduce abusive lending practices.
 
-Gesell’s narrower point was that regulating the visible interest rate does not change the monetary conditions from which he believed basic interest arose. If the money holder retains the option not to lend, the underlying bargaining advantage remains.
+Gesell's narrower point was that regulating the visible interest rate does not change the monetary conditions from which he believed basic interest arose. If the money holder retains the option not to lend, the underlying bargaining advantage remains.
 
 Interest-rate controls can regulate lending practices without eliminating the incentive to withhold money.
 
@@ -327,4 +327,4 @@ Gesell therefore believed that monetary expansion alone leaves the option to ret
 
 His proposed alternative combined management of the money supply with a carrying charge intended to encourage circulation. The monetary authority would adjust the quantity of money to support price stability, while the carrying charge would discourage prolonged retention.
 
-Whether such a system would achieve its intended outcomes remains disputed. However, it follows directly from Gesell’s diagnosis: if the underlying problem is the ability to withhold money at comparatively little cost, changing the quantity of money without changing that incentive does not remove the problem.
+Whether such a system would achieve its intended outcomes remains disputed. However, it follows directly from Gesell's diagnosis: if the underlying problem is the ability to withhold money at comparatively little cost, changing the quantity of money without changing that incentive does not remove the problem.

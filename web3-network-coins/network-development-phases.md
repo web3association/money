@@ -20,7 +20,7 @@ The framework illustrates how the balance between investment, storage, circulati
 
 
 
-## **Genesis phase**
+## Genesis phase
 
 The genesis phase begins with the launch of the network and its initial allocation of coins.
 
@@ -114,7 +114,7 @@ The initial allocation and any staking rewards should be designed with this long
 
 Coin usage is likely to be relatively low.
 
-Transactions may consist primarily of initial distributions, investment activity, node rewards and payments to contributors. The coin may also be traded as participants form expectations about the network’s future.
+Transactions may consist primarily of initial distributions, investment activity, node rewards and payments to contributors. The coin may also be traded as participants form expectations about the network's future.
 
 The limited velocity is not necessarily evidence of failure. The network is still constructing the applications and relationships that will create practical demand.
 
@@ -152,7 +152,7 @@ The network can then consider introducing or increasing demurrage to generate co
 
 
 
-## **Growth phase**
+## Growth phase
 
 The growth phase begins when the network has functioning infrastructure and an expanding base of users and applications.
 
@@ -232,7 +232,7 @@ They pay some demurrage but may also experience coin appreciation as more applic
 
 Holding may therefore remain profitable during this phase. If appreciation and low-risk financial yields exceed the carrying charge, large balances can continue growing in purchasing power and possibly in nominal units.
 
-This is not necessarily undesirable while the network is still attracting capital and expanding. Investment demand helps fund development and supports the coin’s market value.
+This is not necessarily undesirable while the network is still attracting capital and expanding. Investment demand helps fund development and supports the coin's market value.
 
 However, the network should monitor whether ownership concentration is becoming more severe. The carrying charge may need to rise gradually as growth stabilises and the coin becomes more widely required.
 
@@ -304,13 +304,13 @@ The genesis allocation is no longer the principal funding source. Recurring inco
 
 Governance should also be distributed more broadly. Founding entities should no longer be the only organisations capable of maintaining the protocol or administering funding.
 
-At this point, the network’s priorities shift further from attracting initial capital towards maintaining availability, decentralisation and long-term reliability.
+At this point, the network's priorities shift further from attracting initial capital towards maintaining availability, decentralisation and long-term reliability.
 
 The relationship between demurrage and low-risk yield becomes especially important.
 
 
 
-## **Dispersion phase**
+## Dispersion phase
 
 The dispersion phase is the mature stage in which the network prioritises broad access and prevents persistent concentration of coin ownership.
 
@@ -346,7 +346,7 @@ By the dispersion phase, founding entities should no longer possess indispensabl
 
 Protocol maintenance, node operation, governance and treasury administration should involve a wider range of independent participants.
 
-Founding organisations may continue contributing knowledge and development work, but the network should be capable of replacing them if they leave or lose the community’s confidence.
+Founding organisations may continue contributing knowledge and development work, but the network should be capable of replacing them if they leave or lose the community's confidence.
 
 The governance structure must be effective enough to manage the demurrage rate, treasury expenditure and other necessary parameters without depending on permanent central stewardship.
 
@@ -364,7 +364,7 @@ Applications and public infrastructure may also continue evolving.
 
 The funding process should be well established and capable of distinguishing maintenance from speculative development. Contributors should receive compensation based on useful work rather than access to political or governance influence.
 
-As the network’s value grows, even a modest carrying charge may generate significant funding. This increases both the opportunity for valuable work and the risk of treasury capture.
+As the network's value grows, even a modest carrying charge may generate significant funding. This increases both the opportunity for valuable work and the risk of treasury capture.
 
 Transparent evaluation and decentralised oversight become increasingly important.
 
@@ -378,7 +378,7 @@ Passive storage is no longer the obvious strategy. Low-risk yield may offset par
 
 Holders are encouraged to determine how much liquidity they genuinely require and move excess balances into productive investments or other assets.
 
-They may still hold network coins for fees, consensus, collateral and exposure to the network’s continued growth. The coin does not become undesirable; its quantity becomes costly to maintain without contribution.
+They may still hold network coins for fees, consensus, collateral and exposure to the network's continued growth. The coin does not become undesirable; its quantity becomes costly to maintain without contribution.
 
 The network can use tax reductions to direct coins towards liquidity, lending and security. Community members choose between paying the full cost of inactivity and accepting the opportunities and risks associated with productive use.
 
@@ -438,11 +438,11 @@ The network coin supports this utility by funding operation and coordinating par
 
 Demurrage becomes more important as dependence on the network grows. A coin required for access should not become permanently concentrated among a small number of passive holders.
 
-Broad availability and decentralised ownership support the network’s public function. The coin remains valuable, but it does not become the final objective of activity within the ecosystem.
+Broad availability and decentralised ownership support the network's public function. The coin remains valuable, but it does not become the final objective of activity within the ecosystem.
 
 
 
-## **Changing priorities over time**
+## Changing priorities over time
 
 During genesis, the principal priorities are initial funding, technical reliability and the creation of useful applications. Investment and coin storage provide important support.
 
@@ -450,4 +450,4 @@ During growth, continuing treasury income, productive use and increasing velocit
 
 During dispersion, broad availability and decentralised ownership become central. The carrying charge should make persistent low-risk concentration difficult while preserving enough demand to support security and operation.
 
-This lifecycle approach avoids treating demurrage as an unchanging requirement applied identically from launch. Its timing and rate should reflect the network’s development, available uses and dependence on the coin.
+This lifecycle approach avoids treating demurrage as an unchanging requirement applied identically from launch. Its timing and rate should reflect the network's development, available uses and dependence on the coin.

@@ -78,9 +78,9 @@ The division of labour is a double-edged process. It greatly increases productiv
 
 In an advanced division-of-labour economy, almost no one produces all or even most of the things they need. A farmer may produce food but depend on other people for machinery, fuel, clothing, housing and medical care. A software developer may provide valuable technical work but produce none of their own food or physical necessities.
 
-Once people give up self-sufficiency, access to the products of other people’s labour becomes essential. Individuals must be able to convert what they produce into the different goods and services they require.
+Once people give up self-sufficiency, access to the products of other people's labour becomes essential. Individuals must be able to convert what they produce into the different goods and services they require.
 
-A person’s ability to obtain food and shelter no longer depends only on their capacity to produce something useful. It also depends on the reliability of the system through which their contribution can be exchanged.
+A person's ability to obtain food and shelter no longer depends only on their capacity to produce something useful. It also depends on the reliability of the system through which their contribution can be exchanged.
 
 The exchange process therefore becomes a vital part of the economic structure. If exchange becomes unreliable, producers may be unable to obtain necessities even when the economy possesses sufficient productive resources.
 
@@ -94,7 +94,7 @@ As a community grows, decisions must be made about who performs each form of wor
 
 In a household or small community, these decisions can be based on trust, personal knowledge, custom and continuing relationships. The participants may not need to calculate the precise value of every individual contribution.
 
-This becomes more difficult as the number of participants increases. People increasingly interact with individuals they do not know personally. It is harder to track everyone’s needs, contributions and obligations through informal relationships alone.
+This becomes more difficult as the number of participants increases. People increasingly interact with individuals they do not know personally. It is harder to track everyone's needs, contributions and obligations through informal relationships alone.
 
 One possible approach is to give a central authority responsibility for production and distribution. The authority determines which work should be performed, who should perform it and how the resulting goods and services should be allocated.
 
@@ -130,11 +130,11 @@ Suppose Alice produces apples and wants milk. Bob produces milk but wants eggs r
 
 Alice and Bob cannot easily exchange because Bob does not want what Alice is offering. Bob and Charlie face the same problem because Charlie does not want milk. Alice and Charlie could exchange apples for eggs, but Alice wants milk rather than eggs.
 
-A sequence of exchanges might eventually satisfy everyone. Alice could exchange apples for Charlie’s eggs and then exchange the eggs for Bob’s milk. However, this requires Alice to find the relevant participants, negotiate multiple transactions and temporarily accept something she does not actually want.
+A sequence of exchanges might eventually satisfy everyone. Alice could exchange apples for Charlie's eggs and then exchange the eggs for Bob's milk. However, this requires Alice to find the relevant participants, negotiate multiple transactions and temporarily accept something she does not actually want.
 
 The process becomes more difficult when goods differ in divisibility and durability. A cow cannot easily be divided into small units for minor purchases. Perishable goods may deteriorate while their owner searches for a suitable exchange. Services may need to be provided at a particular time and cannot usually be stored.
 
-The coincidence-of-wants problem becomes increasingly restrictive as the economy grows. A specialist may produce something valuable but still be unable to obtain necessities if the people possessing those necessities do not want the specialist’s particular output.
+The coincidence-of-wants problem becomes increasingly restrictive as the economy grows. A specialist may produce something valuable but still be unable to obtain necessities if the people possessing those necessities do not want the specialist's particular output.
 
 
 
@@ -144,7 +144,7 @@ Even when two participants want what the other possesses, they may not want corr
 
 A builder may be willing to provide several months of work in exchange for a vehicle, but the vehicle owner may only need a small repair. The values and quantities involved do not align easily.
 
-The timing of wants can also differ. A farmer may want assistance during harvest season, while the potential worker may not need the farmer’s produce until several months later. Barter requires the exchange to be coordinated despite this difference in timing.
+The timing of wants can also differ. A farmer may want assistance during harvest season, while the potential worker may not need the farmer's produce until several months later. Barter requires the exchange to be coordinated despite this difference in timing.
 
 Participants may attempt to keep informal records of obligations. One person provides something now in return for a promise that another good or service will be provided later. This can overcome some immediate limitations, but it introduces the need for trust, accounting and enforcement.
 
@@ -158,7 +158,7 @@ The coincidence-of-wants problem can be overcome by introducing something that p
 
 Alice can sell her apples for an accepted intermediate asset. She can then use that asset to purchase milk from Bob. Bob accepts it because he expects to use it later to purchase eggs or anything else he needs.
 
-The intermediate asset separates Alice’s sale of apples from her purchase of milk. Bob does not need to want apples, and Alice does not need to obtain eggs before approaching him.
+The intermediate asset separates Alice's sale of apples from her purchase of milk. Bob does not need to want apples, and Alice does not need to obtain eggs before approaching him.
 
 Each participant only needs to find someone willing to exchange their output for the generally accepted asset. They can then use that asset in a separate transaction with someone else.
 

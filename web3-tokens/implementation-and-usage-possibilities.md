@@ -16,7 +16,7 @@ This flexibility creates a broad range of possibilities, but it also makes simpl
 
 
 
-## **New governance structures**
+## New governance structures
 
 Token communities can redesign how monetary decisions are made.
 
@@ -34,7 +34,7 @@ Web3 networks make these arrangements technically possible, but they do not dete
 
 
 
-## **Automated monetary rules**
+## Automated monetary rules
 
 A token can operate through predetermined rules that respond to on-chain conditions.
 
@@ -50,7 +50,7 @@ Automated rules should still remain understandable. A system that participants c
 
 
 
-## **Token demurrage**
+## Token demurrage
 
 A token can apply demurrage directly to balances.
 
@@ -64,7 +64,7 @@ Every reduction increases complexity and creates opportunities for avoidance. A 
 
 
 
-## **New medium-of-exchange designs**
+## New medium-of-exchange designs
 
 A token can remain focused on the basic task of transferring value. It can also incorporate rules and incentives connected to community objectives.
 
@@ -80,7 +80,7 @@ The programmability of tokens makes experimentation possible, but monetary usefu
 
 
 
-## **Commodity-backed token money**
+## Commodity-backed token money
 
 A token can represent ownership of a commodity such as gold, silver, wood, corn or wheat.
 
@@ -90,7 +90,7 @@ Tokenisation makes the asset more divisible and easier to transfer. A participan
 
 If many people are willing to accept the claim, the token can function as money.
 
-The token inherits risks from both the commodity and the representation system. Its value changes with the commodity’s market price, while holders depend on the backing being genuine and redeemable.
+The token inherits risks from both the commodity and the representation system. Its value changes with the commodity's market price, while holders depend on the backing being genuine and redeemable.
 
 The underlying commodity may impose storage and security costs even when the digital token is easy to hold. Those costs must be funded somewhere within the system.
 
@@ -98,7 +98,7 @@ A commodity-backed token may therefore be highly storable for the user while rel
 
 
 
-## **Commodity tokens not intended as money**
+## Commodity tokens not intended as money
 
 A token created to represent ownership can acquire monetary use without being designed as a currency.
 
@@ -114,7 +114,7 @@ Web3 networks nevertheless increase the number of assets that can technically pa
 
 
 
-## **Fractional-ownership money**
+## Fractional-ownership money
 
 A valuable asset such as property or a collectible can be divided into many fungible ownership tokens.
 
@@ -124,13 +124,13 @@ If the ownership tokens are liquid and widely valued, people may accept them as 
 
 A house token was not necessarily created as money, but it can become a medium of exchange when participants are willing to receive fractional ownership.
 
-The token’s purchasing power depends on the value and income of the underlying asset. It also depends on the legal and institutional arrangements connecting the token to ownership.
+The token's purchasing power depends on the value and income of the underlying asset. It also depends on the legal and institutional arrangements connecting the token to ownership.
 
-A decline in the asset’s value affects the token, while disputes over custody or ownership rights can undermine confidence.
+A decline in the asset's value affects the token, while disputes over custody or ownership rights can undermine confidence.
 
 
 
-## **Asset-backed monetary diversity**
+## Asset-backed monetary diversity
 
 Commodity and fractional-ownership tokens increase the range of assets available for exchange.
 
@@ -146,13 +146,13 @@ Wallets and applications can automate conversion, but they cannot remove the und
 
 
 
-## **Incentive layers**
+## Incentive layers
 
 The token itself can remain simple while applications create incentives around its use.
 
 A business may offer a discount to customers paying with community token money. An application may provide benefits to participants who have recently contributed to a shared initiative.
 
-The incentive does not need to become part of the token’s core monetary policy. It can be implemented as a separate application layer.
+The incentive does not need to become part of the token's core monetary policy. It can be implemented as a separate application layer.
 
 This separation reduces complexity. The token provides a consistent medium of exchange, while businesses and communities experiment with different rewards.
 
@@ -162,7 +162,7 @@ Application-level incentives also allow several organisations to create differen
 
 
 
-## **Contribution-based incentives**
+## Contribution-based incentives
 
 A community may want to reward people who provide labour, knowledge or support to particular initiatives.
 
@@ -178,7 +178,7 @@ Keeping the incentive separate from the core token limits the damage if the veri
 
 
 
-## **Local liquidity incentives**
+## Local liquidity incentives
 
 A token-money system benefits from markets through which users can enter and exit.
 
@@ -194,7 +194,7 @@ Incentives should focus on markets that participants actually use. Subsidising a
 
 
 
-## **Contract collateral**
+## Contract collateral
 
 Token money can be used as collateral within community agreements.
 
@@ -202,19 +202,19 @@ A local business, online platform or game can require participants to commit tok
 
 The collateral creates an economic consequence for failing to comply with the applicable conditions.
 
-A community token may be more appropriate than the network coin when the agreement is specific to that community. The participants already understand and accept the token’s value.
+A community token may be more appropriate than the network coin when the agreement is specific to that community. The participants already understand and accept the token's value.
 
 The network coin can remain available as a broader form of collateral when parties need an asset with global liquidity.
 
-Token collateral is exposed to the monetary system’s stability. A rapid decline in token value may leave an agreement under-collateralised.
+Token collateral is exposed to the monetary system's stability. A rapid decline in token value may leave an agreement under-collateralised.
 
 
 
-## **Multiple forms of token money**
+## Multiple forms of token money
 
 Applications can accept several tokens and allow users to select their preferred form of payment.
 
-The recipient may specify which assets they accept, while the sender’s wallet converts automatically when necessary.
+The recipient may specify which assets they accept, while the sender's wallet converts automatically when necessary.
 
 This allows community money, commodity tokens and fractional-ownership assets to coexist.
 
@@ -226,7 +226,7 @@ A token can retain a specialised role without becoming the dominant currency for
 
 
 
-## **Simplicity and composability**
+## Simplicity and composability
 
 Tokens interact with wallets, exchanges, lending protocols and other smart contracts. This composability increases their usefulness but also means unusual token rules can create compatibility problems.
 
@@ -240,7 +240,7 @@ Additional functionality can often be placed in separate contracts rather than e
 
 
 
-## **Failure and continuing experimentation**
+## Failure and continuing experimentation
 
 Some token-money implementations will fail. They may lose acceptance, become unstable or experience governance and technical problems.
 

@@ -14,7 +14,7 @@ Each can use the same Web3 infrastructure while adopting different monetary syst
 
 
 
-## **Countries**
+## Countries
 
 A nation state could represent its national currency through a token on a Web3 network.
 
@@ -26,7 +26,7 @@ A national token would need to interact with legal-tender rules, taxation and ex
 
 The advantage of the token model is that national monetary policy remains separate from the network coin. The country does not need the global network to change its native supply or demurrage rules.
 
-National economic information can inform the token’s policy. This is more manageable than asking the network coin to respond to every country simultaneously.
+National economic information can inform the token's policy. This is more manageable than asking the network coin to respond to every country simultaneously.
 
 However, residents can still hold other digital assets. A poorly managed national token may lose demand as users move into stablecoins, network coins or foreign token currencies.
 
@@ -42,7 +42,7 @@ Existing institutions may manage supply and price stability. Alternatively, some
 
 A national population is large, so completely direct governance of every monetary parameter may be impractical. Delegation and institutional administration are likely to remain important.
 
-Web3 infrastructure can increase transparency by making token supply and transactions visible according to the network’s design. It does not automatically make monetary governance decentralised.
+Web3 infrastructure can increase transparency by making token supply and transactions visible according to the network's design. It does not automatically make monetary governance decentralised.
 
 The governing authority can still possess administrative powers over the token. Users need to understand whether balances can be frozen, supply can be changed and contracts can be upgraded.
 
@@ -70,7 +70,7 @@ If the government also requires a public-services deposit, it needs to check tha
 
 
 
-## **Local communities**
+## Local communities
 
 Towns, cities and smaller geographic regions may create token money for local exchange.
 
@@ -122,7 +122,7 @@ The association can let members vote on the rate, publish redemption reserves an
 
 
 
-## **Online communities**
+## Online communities
 
 Online communities form around interests, professions, causes, projects and shared forms of participation.
 
@@ -164,7 +164,7 @@ Local liquidity incentives can encourage members to make the token available aga
 
 
 
-## **Online games**
+## Online games
 
 Large online games often contain internal economies.
 
@@ -200,13 +200,13 @@ Players may provide services, create assets or complete work valued by other par
 
 Token money makes these payments transferable and potentially exchangeable for assets outside the game.
 
-This also connects the game economy to external speculation and regulation. Changes in the token’s value can affect participants who depend on it as income.
+This also connects the game economy to external speculation and regulation. Changes in the token's value can affect participants who depend on it as income.
 
 The game token may therefore move beyond an entertainment asset and begin performing monetary functions for a substantial online community.
 
 
 
-## **Overlapping communities**
+## Overlapping communities
 
 A person can belong to several token communities at the same time.
 

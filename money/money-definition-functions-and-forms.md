@@ -18,11 +18,11 @@ By separating individual exchanges in this way, money greatly expands the scale 
 
 There is an important difference between barter and monetary exchange. In barter, buying and selling are two parts of the same action. A person cannot sell one good without simultaneously receiving another good or service in return. The value offered and the value received are directly connected within the same transaction.
 
-This principle is related to what is commonly known in economics as Say’s Law. Its simplest formulation is that “supply creates its own demand”. By producing goods and services for exchange, producers also create purchasing power with which other goods and services can be acquired.
+This principle is related to what is commonly known in economics as Say's Law. Its simplest formulation is that "supply creates its own demand". By producing goods and services for exchange, producers also create purchasing power with which other goods and services can be acquired.
 
 The introduction of money changes this relationship. Because money acts as an intermediate step, selling and buying become separate actions. A person can sell something today, retain the money and postpone purchasing something else until a later date.
 
-This separation is one of money’s most useful characteristics. It allows exchange to take place between people who do not have directly corresponding wants, and it allows purchasing power to be transferred across time. However, it also makes it possible for money received from a sale not to return immediately to circulation. Someone can sell without subsequently buying, lending or investing. The implications of retaining money in this way will become important later in this analysis.
+This separation is one of money's most useful characteristics. It allows exchange to take place between people who do not have directly corresponding wants, and it allows purchasing power to be transferred across time. However, it also makes it possible for money received from a sale not to return immediately to circulation. Someone can sell without subsequently buying, lending or investing. The implications of retaining money in this way will become important later in this analysis.
 
 
 
@@ -62,7 +62,7 @@ A store of value does not have to preserve purchasing power perfectly. Inflation
 
 The ability to transfer value through time is useful for individuals and businesses. It makes it possible to retain earnings, prepare for future expenses and delay a purchase without having to hold the particular goods that will eventually be consumed.
 
-However, money’s store-of-value function must be distinguished from its storability. Store of value describes how effectively money preserves purchasing power. Storability describes how easily and inexpensively a monetary balance can be retained. These ideas are related but are not identical.
+However, money's store-of-value function must be distinguished from its storability. Store of value describes how effectively money preserves purchasing power. Storability describes how easily and inexpensively a monetary balance can be retained. These ideas are related but are not identical.
 
 
 
@@ -86,7 +86,7 @@ Money has taken several forms throughout history. Three important categories are
 
 
 
-## **Commodity money**
+## Commodity money
 
 Commodity money is money made from, or directly represented by, a commodity that is considered valuable independently of its monetary use. Historical examples include gold, silver, copper, shells and salt.
 
@@ -98,16 +98,16 @@ The value of commodity money is linked to the material from which it is made. Th
 
 **Problems with commodity money**
 
-* **Low-cost storability** - Some forms of commodity money, particularly precious metals such as gold and silver, can be retained for long periods without physically deteriorating. This makes them attractive to hold but also makes it possible to withdraw money from circulation for extended periods.
-* **Rigidity of supply** - The supply of commodity money is tied to the physical availability and extraction of the underlying commodity. Its supply may therefore be unable to respond easily to changes in economic activity or demand for money.
-* **Imbalance of bargaining power** - Durable commodity money may give its holder more freedom to postpone an exchange than a seller holding goods that deteriorate or incur storage costs. A holder of gold can often wait, while a seller of food, labour or other time-sensitive goods may face increasing pressure to transact.
-* **High production costs** - Mining, refining, transporting and minting precious metals can require substantial amounts of labour, energy and other resources.
-* **Storage and transport costs** - Physical commodities can be heavy, bulky or expensive to secure. Large transfers may be difficult to conduct efficiently.
-* **Market fluctuations** - The monetary value of commodity money can change with supply and demand for the underlying commodity. Its purchasing power may therefore fluctuate even when its physical quantity remains unchanged.
+* **Low-cost storability:** Some forms of commodity money, particularly precious metals such as gold and silver, can be retained for long periods without physically deteriorating. This makes them attractive to hold but also makes it possible to withdraw money from circulation for extended periods.
+* **Rigidity of supply:** The supply of commodity money is tied to the physical availability and extraction of the underlying commodity. Its supply may therefore be unable to respond easily to changes in economic activity or demand for money.
+* **Imbalance of bargaining power:** Durable commodity money may give its holder more freedom to postpone an exchange than a seller holding goods that deteriorate or incur storage costs. A holder of gold can often wait, while a seller of food, labour or other time-sensitive goods may face increasing pressure to transact.
+* **High production costs:** Mining, refining, transporting and minting precious metals can require substantial amounts of labour, energy and other resources.
+* **Storage and transport costs:** Physical commodities can be heavy, bulky or expensive to secure. Large transfers may be difficult to conduct efficiently.
+* **Market fluctuations:** The monetary value of commodity money can change with supply and demand for the underlying commodity. Its purchasing power may therefore fluctuate even when its physical quantity remains unchanged.
 
 
 
-## **Representative money**
+## Representative money
 
 Representative money is an instrument that represents a claim on an underlying commodity or asset. It can be redeemed for a specified amount of whatever provides its backing.
 
@@ -119,12 +119,12 @@ This makes exchange more convenient because paper or ledger-based claims can be 
 
 **Problems with representative money**
 
-* **It inherits problems from commodity money** - Because representative money is a claim on an underlying commodity, it can inherit limitations associated with that commodity, including supply rigidity and fluctuations in value.
-* **Vulnerability of the backing -** The reserves may be lost, stolen, mismanaged or misrepresented. Certificates can also be issued in quantities that exceed the assets available for redemption.
-* **Dependence on trust and confidence** - Users must trust that the institution managing the reserves possesses the assets it claims to hold and will honour redemption requests. A loss of confidence can destabilise the currency.
-* **Risk of manipulation** - The relationship between the representative money and its backing can be changed. Institutions or governments may alter the redemption terms or reduce the proportion of reserves held against the outstanding money.
-* **Management complexity** - Maintaining, protecting, auditing and redeeming reserves can be administratively complex and expensive.
-* **Limited control over supply** - The quantity of representative money that can be issued is constrained by the availability of its backing asset. This may limit the system’s ability to adjust the money supply in response to changing economic conditions.
+* **It inherits problems from commodity money:** Because representative money is a claim on an underlying commodity, it can inherit limitations associated with that commodity, including supply rigidity and fluctuations in value.
+* **Vulnerability of the backing:** The reserves may be lost, stolen, mismanaged or misrepresented. Certificates can also be issued in quantities that exceed the assets available for redemption.
+* **Dependence on trust and confidence:** Users must trust that the institution managing the reserves possesses the assets it claims to hold and will honour redemption requests. A loss of confidence can destabilise the currency.
+* **Risk of manipulation:** The relationship between the representative money and its backing can be changed. Institutions or governments may alter the redemption terms or reduce the proportion of reserves held against the outstanding money.
+* **Management complexity:** Maintaining, protecting, auditing and redeeming reserves can be administratively complex and expensive.
+* **Limited control over supply:** The quantity of representative money that can be issued is constrained by the availability of its backing asset. This may limit the system's ability to adjust the money supply in response to changing economic conditions.
 
 
 
@@ -134,7 +134,7 @@ Fiat money is money that is not redeemable for a fixed quantity of a physical co
 
 Modern national currencies are predominantly fiat currencies. They can exist as banknotes and coins, but most fiat money is held and transferred digitally through bank accounts and payment systems.
 
-In modern fiat systems, money is created through the activities of central banks and commercial banks. Central banks issue physical currency and create central-bank reserves. Commercial banks create deposit money when they make loans, crediting the borrower’s account with a new bank deposit.
+In modern fiat systems, money is created through the activities of central banks and commercial banks. Central banks issue physical currency and create central-bank reserves. Commercial banks create deposit money when they make loans, crediting the borrower's account with a new bank deposit.
 
 This allows the money supply to respond more flexibly to economic activity than under a strictly commodity-backed system. However, it also gives monetary authorities and the banking system substantial influence over the quantity, allocation and conditions of money creation.
 
@@ -142,7 +142,7 @@ This allows the money supply to respond more flexibly to economic activity than 
 
 **Problems with fiat money**
 
-* **Inflation and over-issuance** - Because fiat money is not limited by the availability of a physical commodity, governments and banking systems can create additional money. If the money supply grows faster than the availability of goods and services, the currency’s purchasing power may decline. In extreme cases, persistent over-issuance and loss of confidence can contribute to very high inflation or hyperinflation.
-* **Dependence on institutional trust** - Fiat money has no fixed redemption value in an underlying commodity. Its use depends on confidence in the institutions, laws and economic systems that support it. A serious loss of trust can weaken acceptance of the currency.
-* **Interest and debt cycles** - A large proportion of fiat money is created through bank lending. Borrowers must repay principal as well as the financing charges associated with their loans. This system can contribute to growing levels of debt and can encourage the accumulation of interest-bearing financial assets.
-* **Potential for abuse** - The ability to create and allocate money can be used irresponsibly. Poor monetary, fiscal or banking decisions can contribute to inflation, financial instability, asset-price distortions and the concentration of economic power.
+* **Inflation and over-issuance:** Because fiat money is not limited by the availability of a physical commodity, governments and banking systems can create additional money. If the money supply grows faster than the availability of goods and services, the currency's purchasing power may decline. In extreme cases, persistent over-issuance and loss of confidence can contribute to very high inflation or hyperinflation.
+* **Dependence on institutional trust:** Fiat money has no fixed redemption value in an underlying commodity. Its use depends on confidence in the institutions, laws and economic systems that support it. A serious loss of trust can weaken acceptance of the currency.
+* **Interest and debt cycles:** A large proportion of fiat money is created through bank lending. Borrowers must repay principal as well as the financing charges associated with their loans. This system can contribute to growing levels of debt and can encourage the accumulation of interest-bearing financial assets.
+* **Potential for abuse:** The ability to create and allocate money can be used irresponsibly. Poor monetary, fiscal or banking decisions can contribute to inflation, financial instability, asset-price distortions and the concentration of economic power.

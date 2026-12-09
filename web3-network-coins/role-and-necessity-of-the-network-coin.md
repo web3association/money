@@ -6,7 +6,7 @@ description: >-
 
 # Role and necessity of the network coin
 
-A network coin is the native fungible asset of a Web3 network. It is recognised directly by the protocol and is commonly used to pay for network resources, compensate node operators and support the network’s security.
+A network coin is the native fungible asset of a Web3 network. It is recognised directly by the protocol and is commonly used to pay for network resources, compensate node operators and support the network's security.
 
 The coin creates an economic connection between the people using the network and the people operating it. Users generate demand for transaction processing, computation and storage, while node operators provide the infrastructure required to satisfy that demand.
 
@@ -16,7 +16,7 @@ For this kind of network, a native coin provides one of the most direct ways to 
 
 
 
-## **The role of the network coin**
+## The role of the network coin
 
 The network coin can perform several connected functions. It can provide a common asset for pricing network resources, compensate node operators, support participation in consensus and contribute to governance.
 
@@ -32,7 +32,7 @@ Users obtain the coin because they need network resources. Operators receive the
 
 
 
-## **A circular network economy**
+## A circular network economy
 
 A circular economy is created when the activity taking place within the network helps finance the infrastructure required to maintain that activity.
 
@@ -54,7 +54,7 @@ A network without a circular funding mechanism may depend on initial coin alloca
 
 
 
-## **A common unit for network resources**
+## A common unit for network resources
 
 The network requires a consistent way to calculate the cost of processing transactions and compensating operators.
 
@@ -64,7 +64,7 @@ Using a single native coin allows the protocol to express these costs through on
 
 If many independently governed assets were accepted, the network would need to compare their values. It would have to decide how much of each asset represented equivalent payment and update those relationships as market conditions changed.
 
-A native coin avoids much of this complexity. The protocol defines network costs in its own unit, while markets outside the core protocol determine the coin’s value relative to other assets.
+A native coin avoids much of this complexity. The protocol defines network costs in its own unit, while markets outside the core protocol determine the coin's value relative to other assets.
 
 Users who prefer another asset can exchange it for the native coin before submitting a transaction. Wallets and applications may automate this process so that the conversion is not visible as a separate action.
 
@@ -72,13 +72,13 @@ Node operators can similarly exchange the coins they receive for whichever asset
 
 
 
-## **The network coin and node compensation**
+## The network coin and node compensation
 
 Node compensation must be reliable enough to support continuing participation.
 
 If the value of the rewards falls below the cost of operating a node, some operators may leave. A decline in participation can reduce decentralisation, resilience and security.
 
-If the rewards are unnecessarily high, users may pay excessive fees or the network may create more coins than are required. This can transfer value towards operators and affect the coin’s supply.
+If the rewards are unnecessarily high, users may pay excessive fees or the network may create more coins than are required. This can transfer value towards operators and affect the coin's supply.
 
 The network must therefore balance adequate compensation against the cost imposed on users and coin holders.
 
@@ -86,17 +86,17 @@ A native coin makes it possible to calculate and distribute rewards through the 
 
 This reduces dependence on an external payment administrator. Operators do not need to submit invoices to a company or wait for a central organisation to approve payment.
 
-For a permissionless network, this independence is important. Anyone who meets the protocol’s requirements can potentially participate and receive compensation without entering a private contract with a central owner.
+For a permissionless network, this independence is important. Anyone who meets the protocol's requirements can potentially participate and receive compensation without entering a private contract with a central owner.
 
 
 
-## **The network coin and consensus**
+## The network coin and consensus
 
 A consensus mechanism allows nodes to agree on the accepted state of the ledger. The network coin can support this process by attaching an economic cost to participation and misconduct.
 
 In a proof-of-stake network, participants commit network coins as part of the consensus mechanism. Their stake may influence their opportunity to validate transactions or participate in determining the accepted ledger state.
 
-The coins placed at risk create an incentive to behave according to the protocol. A participant that acts maliciously may lose some or all of its stake, depending on the network’s rules.
+The coins placed at risk create an incentive to behave according to the protocol. A participant that acts maliciously may lose some or all of its stake, depending on the network's rules.
 
 The security of this approach depends partly on the value and distribution of the network coin. If acquiring a large proportion of the coin is inexpensive, an attacker may be able to obtain enough influence to disrupt consensus.
 
@@ -108,7 +108,7 @@ The coin therefore remains important even when it is not itself the principal re
 
 
 
-## **The network coin and governance**
+## The network coin and governance
 
 A network coin can also contribute to governance. Holders, stakers or people who have paid fees and taxes may participate in decisions about protocol parameters, software upgrades and treasury expenditure.
 
@@ -124,7 +124,7 @@ A token community could modify its supply or governance rules to gain additional
 
 
 
-## **Could tokens replace the network coin?**
+## Could tokens replace the network coin?
 
 A programmable Web3 network may contain many fungible tokens. It is therefore reasonable to ask whether these tokens could pay transaction fees and compensate node operators instead of a native coin.
 
@@ -144,7 +144,7 @@ A single native coin avoids the need to govern a changing list of payment assets
 
 
 
-## **Token governance risks**
+## Token governance risks
 
 Tokens are generally controlled by smart contracts and application-level governance. Their rules may be changed by administrators, token holders or other authorised participants.
 
@@ -160,7 +160,7 @@ The asset responsible for funding network operation should therefore be governed
 
 
 
-## **Node operator selected tokens**
+## Node operator selected tokens
 
 Another possibility would be to allow each node operator to decide which tokens they were willing to accept.
 
@@ -176,11 +176,11 @@ This preserves a common protocol-level unit without preventing individual financ
 
 
 
-## **Wallet token conversion**
+## Wallet token conversion
 
 Users do not necessarily need to experience the native coin as a barrier to network access.
 
-A wallet can determine how much network coin is required, exchange another token into that amount and submit the transaction. The conversion can occur as part of the user’s broader transaction process.
+A wallet can determine how much network coin is required, exchange another token into that amount and submit the transaction. The conversion can occur as part of the user's broader transaction process.
 
 A user may appear to pay with a token even though the underlying network receives its native coin. The complexity is handled by the wallet, exchange or application rather than by the core protocol.
 
@@ -190,7 +190,7 @@ The network retains a simple and consistent compensation mechanism while users r
 
 
 
-## **Could external funding replace the network coin?**
+## Could external funding replace the network coin?
 
 A network could attempt to compensate node operators through external funding. Governments, companies, charities or other institutions could contribute money to a treasury, which would then pay the operators.
 
@@ -208,13 +208,13 @@ A network intended to become mission-critical should avoid depending entirely on
 
 
 
-## **External funding and control**
+## External funding and control
 
 External funding can also create concentrated influence.
 
-An institution providing a large proportion of the network’s operating income may expect control over governance, transaction rules or access. Even when the institution has no formal authority, the threat of withdrawing funding can affect network decisions.
+An institution providing a large proportion of the network's operating income may expect control over governance, transaction rules or access. Even when the institution has no formal authority, the threat of withdrawing funding can affect network decisions.
 
-This dependence would weaken the network’s claim to operate as an independent and decentralised system.
+This dependence would weaken the network's claim to operate as an independent and decentralised system.
 
 A native coin does not automatically remove concentrated power. Large holders, founding organisations and dominant node operators may still exercise substantial influence.
 
@@ -224,11 +224,11 @@ External contributions can supplement this system without becoming the sole basi
 
 
 
-## **Could node operation be voluntary?**
+## Could node operation be voluntary?
 
 Some networks may rely on volunteers or organisations that operate nodes because they benefit indirectly from access to the ledger.
 
-Businesses may run nodes to verify their own transactions, developers may operate infrastructure for their applications and community members may participate because they support the network’s objectives.
+Businesses may run nodes to verify their own transactions, developers may operate infrastructure for their applications and community members may participate because they support the network's objectives.
 
 This voluntary activity can be valuable, but it may not be sufficient for every network role. Participants may be willing to verify information for themselves without supplying the capacity required to process transactions for a global population.
 
@@ -240,7 +240,7 @@ The need for a coin is therefore stronger when operating the network imposes sub
 
 
 
-## **Networks with limited economic requirements**
+## Networks with limited economic requirements
 
 Not every Web3 network has the same requirements. A small or permissioned network may know its operators in advance and fund them through contractual arrangements.
 
@@ -252,7 +252,7 @@ For these networks, a native coin creates an internal mechanism for coordinating
 
 
 
-## **The advantages of a native coin**
+## The advantages of a native coin
 
 A network coin provides a common asset that is directly connected to the protocol. It can be used without requiring the network to evaluate independently governed tokens, external currencies or funding institutions.
 
@@ -266,7 +266,7 @@ Its simplicity becomes increasingly important as the network grows. A globally a
 
 
 
-## **The risks created by a network coin**
+## The risks created by a network coin
 
 The network coin also introduces important risks.
 

@@ -22,7 +22,7 @@ These outcomes depend on the rate, implementation and use of the collected coins
 
 
 
-## **Advantages and opportunities**
+## Advantages and opportunities
 
 The advantages and opportunities of network-coin demurrage can be divided into four areas:
 
@@ -33,7 +33,7 @@ The advantages and opportunities of network-coin demurrage can be divided into f
 
 
 
-## **Improving the network coin as a fungible asset**
+## Improving the network coin as a fungible asset
 
 
 
@@ -43,7 +43,7 @@ A large nominal supply does not guarantee practical availability. Coins may rema
 
 Digital money is particularly easy to store. A network coin does not rot, rust or require physical storage space, and a large balance can be held using the same type of wallet as a small balance. Once a participant has secured the relevant credentials, the direct cost of leaving a balance idle may be very low.
 
-Staking and financial protocols can make retention even more attractive. Rather than merely preserving a balance, a holder may receive additional coins while maintaining exposure to the asset’s price. If the network grows and the coin appreciates, the holder can benefit from both increasing coin ownership and increasing purchasing power.
+Staking and financial protocols can make retention even more attractive. Rather than merely preserving a balance, a holder may receive additional coins while maintaining exposure to the asset's price. If the network grows and the coin appreciates, the holder can benefit from both increasing coin ownership and increasing purchasing power.
 
 This creates strong incentives to accumulate and retain the asset. When retention has little cost, holders can wait indefinitely for higher prices and remove coins from the market. A user may need only a small amount for a transaction, but that amount must still be obtainable from someone willing to sell, lend or provide it.
 
@@ -104,7 +104,7 @@ These reductions should be limited to clearly valuable, durable and verifiable p
 
 **Supporting more efficient financial markets**
 
-The network coin can provide liquidity for token exchanges or be made available through lending protocols. These functions can help maintain reliable demand and improve the efficiency of the network’s financial markets.
+The network coin can provide liquidity for token exchanges or be made available through lending protocols. These functions can help maintain reliable demand and improve the efficiency of the network's financial markets.
 
 The coin may act as a common pairing across token markets. This reduces the need for every token to maintain a deep direct market against every other token. Deeper network-coin liquidity can help to reduce exchange slippage, make tokens easier to trade, make the network coin easier to obtain, improve price discovery and support applications that require collateral or liquidity.
 
@@ -137,7 +137,7 @@ Demurrage addresses only one source of concentration: the ability to preserve an
 
 
 
-## **Improving the network**
+## Improving the network
 
 
 
@@ -215,7 +215,7 @@ Transferring collected coins to a treasury keeps the units within the economy an
 
 Demurrage income could subsidise or fund node operation.
 
-Under a fee-only model, operator income declines when transaction volume falls even though the network must continue operating. Operators remain exposed to changes in both transaction volume and the coin’s market value.
+Under a fee-only model, operator income declines when transaction volume falls even though the network must continue operating. Operators remain exposed to changes in both transaction volume and the coin's market value.
 
 A recurring balance charge provides a more stable nominal base from which operators can be compensated. More predictable funding can support a stable and decentralised operator population.
 
@@ -225,7 +225,7 @@ Demurrage income should not simply be distributed to all holders in proportion t
 
 The amount allocated should be sufficient to sustain a decentralised set of operators without providing excessive rewards that transfer unnecessary value to large infrastructure providers.
 
-Operators would still be exposed to the coin’s purchasing power. A predictable number of coins does not guarantee that the income will cover real operating expenses if the market value declines. Balanced demand and moderate price stability therefore remain important.
+Operators would still be exposed to the coin's purchasing power. A predictable number of coins does not guarantee that the income will cover real operating expenses if the market value declines. Balanced demand and moderate price stability therefore remain important.
 
 
 
@@ -237,7 +237,7 @@ This spreads part of the operating cost across coin holders rather than placing 
 
 Lower fees can help to reduce barriers to participation, support low-value exchanges, improve competitiveness, benefit users in lower-income economies and encourage application adoption.
 
-Some transaction charge may still be required to allocate scarce network resources and prevent spam. The advantage is that fees can focus on resource management rather than financing the network’s entire operating budget.
+Some transaction charge may still be required to allocate scarce network resources and prevent spam. The advantage is that fees can focus on resource management rather than financing the network's entire operating budget.
 
 This separates two functions:
 
@@ -250,7 +250,7 @@ The goal is not necessarily to eliminate fees. It is to avoid charging active us
 
 **Aligning network funding incentives**
 
-Under a transaction fee based model, active users bear the cost of maintaining the network. People who hold the coin without transacting make no direct contribution, even though they benefit from the network’s security, maintenance and growth.
+Under a transaction fee based model, active users bear the cost of maintaining the network. People who hold the coin without transacting make no direct contribution, even though they benefit from the network's security, maintenance and growth.
 
 Demurrage spreads part of this cost across holders according to the amount of the network coin they control.
 
@@ -268,13 +268,13 @@ A fixed supply is the simplest starting point because it allows participants to 
 
 
 
-## **Treasury advantages and ecosystem growth**
+## Treasury advantages and ecosystem growth
 
 
 
 **Funding maintenance and development**
 
-A genesis allocation can fund development during the network’s early stages, but it is finite. A recurring balance charge can provide long-term treasury income after that allocation has been spent.
+A genesis allocation can fund development during the network's early stages, but it is finite. A recurring balance charge can provide long-term treasury income after that allocation has been spent.
 
 The income can support node operation, protocol maintenance, security reviews, research, technical improvements, application infrastructure, open-source tools and shared standards.
 
@@ -326,7 +326,7 @@ This connects investment returns more closely to the success of the ecosystem ra
 
 
 
-## **Wider benefits for society**
+## Wider benefits for society
 
 
 

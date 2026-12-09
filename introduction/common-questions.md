@@ -12,7 +12,7 @@ A small, regular charge on holding money, so that keeping it idle carries a cost
 
 
 
-## Isn’t demurrage just inflation by another name?
+## Isn't demurrage just inflation by another name?
 
 No. Inflation reduces the purchasing power of every unit of money, including wages and contracts fixed in money terms, and its rate is unpredictable. Demurrage is a known charge on balances actually held, and each remaining unit can keep its purchasing power. See [demurrage](../money/demurrage.md).
 
@@ -32,11 +32,11 @@ Every user, node operator and application depends on the coin, so it is a shared
 
 ## Where do the collected coins go?
 
-Into the network’s treasury, which spends them on node operation, maintenance, development and, eventually, wider public goods, returning them to circulation. See [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md).
+Into the network's treasury, which spends them on node operation, maintenance, development and, eventually, wider public goods, returning them to circulation. See [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md).
 
 
 
-## Won’t people simply switch to an uncharged coin?
+## Won't people simply switch to an uncharged coin?
 
 They can, which limits how high the rate can go. The network has to stay useful enough to justify the charge, and productive uses such as staking, liquidity, lending and collateral pay a reduced rate. See [stable demand, incentives & network effects](../web3-network-coins/stable-demand-incentives-and-network-effects/) and [risks and challenges](../web3-network-coins/risks-and-challenges.md).
 
@@ -62,4 +62,4 @@ Yes. A nation could issue its currency as token money with its own holding charg
 
 ## Has demurrage been tried?
 
-Only on a small scale, such as in the Austrian town of Wörgl in 1932–33 and in regional currencies such as Germany’s Chiemgauer. No national currency or large network has used it. See [a short history of demurrage](../background/a-short-history-of-demurrage.md).
+Only on a small scale, such as in the Austrian town of Wörgl in 1932–33 and in regional currencies such as Germany's Chiemgauer. No national currency or large network has used it. See [a short history of demurrage](../background/a-short-history-of-demurrage.md).
