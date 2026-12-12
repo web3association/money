@@ -14,7 +14,7 @@ A network coin is not logically required by every possible distributed system. A
 
 For this kind of network, a native coin provides one of the most direct ways to create a self-contained and circular economy.
 
-
+<br>
 
 ## The role of the network coin
 
@@ -30,7 +30,7 @@ The network coin allows the protocol to reward operators without depending on a 
 
 Users obtain the coin because they need network resources. Operators receive the coin because they provide those resources. This relationship gives the coin demand and allows it to transfer value between the two groups.
 
-
+<br>
 
 ## A circular network economy
 
@@ -52,7 +52,7 @@ The native coin connects each stage of this process. Its value reflects, at leas
 
 A network without a circular funding mechanism may depend on initial coin allocations, donations, corporate subsidies or government funding. These sources can support early development, but they may not provide a reliable long-term basis for operation.
 
-
+<br>
 
 ## A common unit for network resources
 
@@ -70,7 +70,7 @@ Users who prefer another asset can exchange it for the native coin before submit
 
 Node operators can similarly exchange the coins they receive for whichever assets they prefer. The protocol does not need to implement every individual preference at the network level.
 
-
+<br>
 
 ## The network coin and node compensation
 
@@ -88,7 +88,7 @@ This reduces dependence on an external payment administrator. Operators do not n
 
 For a permissionless network, this independence is important. Anyone who meets the protocol's requirements can potentially participate and receive compensation without entering a private contract with a central owner.
 
-
+<br>
 
 ## The network coin and consensus
 
@@ -106,7 +106,7 @@ A network coin is not the only conceivable way to organise consensus. Proof-of-w
 
 The coin therefore remains important even when it is not itself the principal resource used to determine consensus influence.
 
-
+<br>
 
 ## The network coin and governance
 
@@ -122,7 +122,7 @@ Using independently created tokens for network governance would introduce additi
 
 A token community could modify its supply or governance rules to gain additional influence over the underlying network. A native coin avoids this conflict by providing one protocol-level asset governed as part of the network itself.
 
-
+<br>
 
 ## Could tokens replace the network coin?
 
@@ -142,7 +142,7 @@ The governance of approved tokens would also create continuing work. New tokens 
 
 A single native coin avoids the need to govern a changing list of payment assets at the core protocol level.
 
-
+<br>
 
 ## Token governance risks
 
@@ -158,7 +158,7 @@ These problems are manageable at the application level because users can decide 
 
 The asset responsible for funding network operation should therefore be governed with the network rather than by an independent application community.
 
-
+<br>
 
 ## Node operator selected tokens
 
@@ -174,7 +174,7 @@ Node operators are still free to prefer different assets, but this preference ca
 
 This preserves a common protocol-level unit without preventing individual financial choice.
 
-
+<br>
 
 ## Wallet token conversion
 
@@ -188,7 +188,7 @@ This separation is valuable because wallet software can compete and improve with
 
 The network retains a simple and consistent compensation mechanism while users receive greater flexibility at the application level.
 
-
+<br>
 
 ## Could external funding replace the network coin?
 
@@ -206,7 +206,7 @@ External funding may also fail to grow in line with the network. If usage expand
 
 A network intended to become mission-critical should avoid depending entirely on financial decisions made outside its own protocol.
 
-
+<br>
 
 ## External funding and control
 
@@ -222,7 +222,7 @@ However, a coin-based circular economy gives the network a mechanism for funding
 
 External contributions can supplement this system without becoming the sole basis of continued operation.
 
-
+<br>
 
 ## Could node operation be voluntary?
 
@@ -238,7 +238,7 @@ A native coin provides a direct reward for contribution rather than relying enti
 
 The need for a coin is therefore stronger when operating the network imposes substantial and continuing costs.
 
-
+<br>
 
 ## Networks with limited economic requirements
 
@@ -250,7 +250,7 @@ The argument for a network coin applies most strongly to open and permissionless
 
 For these networks, a native coin creates an internal mechanism for coordinating users and operators without requiring prior personal or institutional relationships.
 
-
+<br>
 
 ## The advantages of a native coin
 
@@ -264,7 +264,7 @@ This design is simpler than accepting many tokens at the protocol level and more
 
 Its simplicity becomes increasingly important as the network grows. A globally adopted ledger may become mission-critical for businesses, communities and financial applications. Each additional dependency creates another possible source of failure.
 
-
+<br>
 
 ## The risks created by a network coin
 

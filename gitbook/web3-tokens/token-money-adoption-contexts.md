@@ -12,7 +12,7 @@ The principal contexts considered here are countries, local geographic communiti
 
 Each can use the same Web3 infrastructure while adopting different monetary systems. A token does not need global acceptance to be useful. It only needs enough acceptance within its intended environment to facilitate exchange.
 
-
+<br>
 
 ## Countries
 
@@ -32,7 +32,7 @@ However, residents can still hold other digital assets. A poorly managed nationa
 
 National monetary authority therefore operates within a more competitive environment.
 
-
+<br>
 
 **National governance**
 
@@ -46,7 +46,7 @@ Web3 infrastructure can increase transparency by making token supply and transac
 
 The governing authority can still possess administrative powers over the token. Users need to understand whether balances can be frozen, supply can be changed and contracts can be upgraded.
 
-
+<br>
 
 **National price stability**
 
@@ -60,7 +60,7 @@ A national token designed to preserve stable purchasing power must therefore acc
 
 Demurrage may encourage circulation, but an excessive rate can accelerate movement into alternative currencies.
 
-
+<br>
 
 **Example: a national token used for wages and contracts**
 
@@ -68,7 +68,7 @@ A worker receives 2,000 units each month, while a business holds a three-month p
 
 If the government also requires a public-services deposit, it needs to check that the balance remains available when a claim falls due. [Collateral, liquidity and public-services deposits](collateral-liquidity-and-public-services-deposits.md) follows such a claim and links to the fiscal and access decisions covered in Tax.
 
-
+<br>
 
 ## Local communities
 
@@ -84,7 +84,7 @@ A local token does not need to replace national money. It can operate as a compl
 
 Residents can continue using national and global currencies for external trade while using the local token within the community.
 
-
+<br>
 
 **Local acceptance**
 
@@ -98,7 +98,7 @@ The community may also create incentives for local use. These incentives need to
 
 Broad local acceptance creates a network effect. Each additional business accepting the token makes it more useful to residents and other businesses.
 
-
+<br>
 
 **Local governance**
 
@@ -112,7 +112,7 @@ Identity can make one-person, one-vote arrangements more practical, but it requi
 
 The token design should reflect whether membership is based on residence, economic participation or another relationship.
 
-
+<br>
 
 **Example: a voluntary local trading currency**
 
@@ -120,7 +120,7 @@ A group of shops issues a redeemable token. A shop accepts 500 units and expects
 
 The association can let members vote on the rate, publish redemption reserves and offer an exit window before a change. If merchants routinely redeem receipts before paying suppliers, the association should look first at acceptance and redemption terms, since weak circulation usually reflects too few places to spend the token.
 
-
+<br>
 
 ## Online communities
 
@@ -134,7 +134,7 @@ The token can also connect economic participation with community governance or a
 
 An online community does not need legal-tender status for its token to function internally. Acceptance depends on the willingness of members and service providers to use it.
 
-
+<br>
 
 **Online-community governance**
 
@@ -148,7 +148,7 @@ Members can also leave for another online community or hold several community to
 
 The token must continue providing enough utility and acceptance to justify any carrying charge or governance obligations.
 
-
+<br>
 
 **Online-community liquidity**
 
@@ -162,7 +162,7 @@ A community interested primarily in exchange may attempt to stabilise the token 
 
 Local liquidity incentives can encourage members to make the token available against the network coin and other widely used assets.
 
-
+<br>
 
 ## Online games
 
@@ -176,7 +176,7 @@ A game does not need to use the network coin as its principal medium of exchange
 
 The network coin continues supporting the underlying transaction infrastructure.
 
-
+<br>
 
 **Game-economy design**
 
@@ -190,7 +190,7 @@ The developer or player community may govern these policies. Central control all
 
 Community governance distributes influence but may make design changes slower and allow participants to vote for policies that improve their own financial positions.
 
-
+<br>
 
 **Work within online games**
 
@@ -204,7 +204,7 @@ This also connects the game economy to external speculation and regulation. Chan
 
 The game token may therefore move beyond an entertainment asset and begin performing monetary functions for a substantial online community.
 
-
+<br>
 
 ## Overlapping communities
 

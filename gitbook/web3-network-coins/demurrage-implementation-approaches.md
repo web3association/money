@@ -14,7 +14,7 @@ A suitable implementation should be predictable, difficult to avoid and simple e
 
 The implementation must also determine what happens to any coins collected. They could be removed from supply or transferred to a network treasury and returned to circulation through node compensation, development funding and other expenditure.
 
-
+<br>
 
 ## Coin expiry
 
@@ -30,7 +30,7 @@ Allowing holders to renew expiring coins for a charge would reduce these problem
 
 Coin expiry therefore adds substantial complexity while weakening the coin's usefulness as a common unit of exchange, liquidity and collateral. A gradual charge on balances can impose a carrying cost without creating multiple time-dependent classes of coin.
 
-
+<br>
 
 ## Incentivised activity
 
@@ -46,7 +46,7 @@ More targeted incentives, such as benefits for consensus participation or supply
 
 Incentivised activity is therefore better used as a supporting mechanism than as the primary implementation of demurrage. In particular, productive positions could receive a reduced demurrage rate rather than newly issued rewards. This encourages useful activity while preserving a direct and consistent cost for retaining the network coin.
 
-
+<br>
 
 ## Periodic network coin tax
 
@@ -60,7 +60,7 @@ The monetary unit would not expire. Every coin would remain interchangeable with
 
 Holding the balance would incur a cost, but the individual units would continue to function consistently.
 
-
+<br>
 
 **Proportional treatment**
 
@@ -74,7 +74,7 @@ A percentage charge scales automatically with the amount held.
 
 The system could still introduce different rates for different forms of use, but the underlying calculation would remain proportional to the balance or position.
 
-
+<br>
 
 **Applying the charge to wallets and smart contracts**
 
@@ -90,7 +90,7 @@ For example, coins committed to consensus or made available through recognised l
 
 The difference would reflect the function being performed. It would not mean that smart contracts generally escape the charge.
 
-
+<br>
 
 **Frequency of collection**
 
@@ -108,7 +108,7 @@ The implementation could calculate accumulated demurrage when a wallet or contra
 
 Whatever mechanism is used, users should be able to predict the charge from the published annual rate.
 
-
+<br>
 
 **Transferring collected coins to the treasury**
 
@@ -124,7 +124,7 @@ The treasury must avoid becoming a permanent store of inactive coins. If collect
 
 Demurrage income should therefore be connected to a funding process capable of returning coins to circulation through useful expenditure.
 
-
+<br>
 
 **Removing collected coins from supply**
 
@@ -140,7 +140,7 @@ The choice between treasury transfer and burning therefore has significant conse
 
 For a system intended to combine demurrage with sustainable network funding, treasury transfer is the more directly aligned approach.
 
-
+<br>
 
 **Predictability**
 
@@ -156,7 +156,7 @@ However, frequent or unexpected changes would weaken confidence. Participants ne
 
 A simple and stable rate is easier to understand, while a variable rate can respond more closely to changing demand and economic growth. This trade-off is considered in later pages.
 
-
+<br>
 
 ## Comparing the approaches
 

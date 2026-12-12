@@ -20,7 +20,7 @@ Applying demurrage to the network coin can make an asset required by the entire 
 
 These outcomes depend on the rate, implementation and use of the collected coins. Demurrage does not automatically create productive investment, decentralised ownership or effective treasury expenditure. It creates incentives and resources that can make those outcomes more achievable.
 
-
+<br>
 
 ## Advantages and opportunities
 
@@ -31,11 +31,11 @@ The advantages and opportunities of network-coin demurrage can be divided into f
 3. Creating reliable treasury funding and supporting ecosystem growth
 4. Funding wider public goods
 
-
+<br>
 
 ## Improving the network coin as a fungible asset
 
-
+<br>
 
 **Increasing network-coin availability**
 
@@ -53,7 +53,7 @@ This can increase the amount of the coin available through token exchanges and l
 
 Greater availability does not require every coin to change hands constantly. Coins committed to staking, liquidity, lending or collateral may remain in a position for an extended period while still supporting network operation or making resources available to others.
 
-
+<br>
 
 **Increasing network-coin velocity**
 
@@ -67,7 +67,7 @@ The same units can then support multiple transactions over time. Higher and more
 
 The objective is not to maximise velocity without limit. Users require working balances, node operators need reserves, and staking, collateral and long-term liquidity positions may provide value while remaining committed. The objective is to make the actively available supply more reliable and less dependent on speculative expectations or changing confidence.
 
-
+<br>
 
 **Making smaller supply changes more effective**
 
@@ -84,7 +84,7 @@ By encouraging existing coins to remain available, demurrage can make smaller su
 
 Demurrage does not eliminate the need to consider supply, and it cannot compensate for unlimited issuance or rapid changes in demand. It can, however, reduce the number and scale of supply changes required.
 
-
+<br>
 
 **Encouraging productive use through granular incentives**
 
@@ -100,7 +100,7 @@ The network can therefore direct incentives towards outcomes that are collective
 
 These reductions should be limited to clearly valuable, durable and verifiable positions. Overly broad or activity-based incentives could encourage artificial transactions, inactive token markets or other forms of avoidance.
 
-
+<br>
 
 **Supporting more efficient financial markets**
 
@@ -112,7 +112,7 @@ Coins locked for fixed periods can provide especially reliable market depth. A l
 
 Getting these incentives right can create powerful network effects. More efficient markets make the network more useful, attracting users and developers and creating further demand for the coin.
 
-
+<br>
 
 **Reducing passive concentration of ownership**
 
@@ -135,11 +135,11 @@ Holders can still increase their balances by providing goods, services, labour, 
 
 Demurrage addresses only one source of concentration: the ability to preserve and increase a large monetary position through low-cost, low-risk retention. Participants may still accumulate coins through successful businesses, risky investments, control of productive resources or preferential financial opportunities.
 
-
+<br>
 
 ## Improving the network
 
-
+<br>
 
 **Treating the network coin as a shared operational resource**
 
@@ -153,7 +153,7 @@ A concentrated and inactive supply can make the cost of obtaining the coin more 
 
 Demurrage applies a carrying cost to private control of this shared operational resource. Holders retain ownership and remain free to decide how to use their coins, but indefinite inactivity is no longer costless.
 
-
+<br>
 
 **Supporting coin dispersion**
 
@@ -167,7 +167,7 @@ The outcome depends on how treasury income is used. Returning collected coins pr
 
 Demurrage therefore creates an opportunity for greater dispersion, but treasury and governance design determine whether that opportunity is realised.
 
-
+<br>
 
 **Improving consensus decentralisation**
 
@@ -181,7 +181,7 @@ An excessive demurrage rate could also weaken security. If it causes demand and 
 
 Demurrage supports consensus decentralisation only when the rate discourages persistent concentration without undermining demand for the coin.
 
-
+<br>
 
 **Improving governance decentralisation**
 
@@ -195,7 +195,7 @@ It does not remove every governance problem. Wealthy participants can still purc
 
 Demurrage provides one supporting mechanism for resisting the persistence and compounding of ownership-based power.
 
-
+<br>
 
 **Creating predictable network income**
 
@@ -209,7 +209,7 @@ The network can therefore estimate expected income over longer periods and plan 
 
 Transferring collected coins to a treasury keeps the units within the economy and provides an ongoing source of funding. The treasury must return them to circulation through node compensation and payments for useful work. Allowing them to accumulate indefinitely would reproduce the inactivity that demurrage is intended to discourage.
 
-
+<br>
 
 **Providing reliable node-operator compensation**
 
@@ -227,7 +227,7 @@ The amount allocated should be sufficient to sustain a decentralised set of oper
 
 Operators would still be exposed to the coin's purchasing power. A predictable number of coins does not guarantee that the income will cover real operating expenses if the market value declines. Balanced demand and moderate price stability therefore remain important.
 
-
+<br>
 
 **Reducing transaction fees**
 
@@ -246,7 +246,7 @@ This separates two functions:
 
 The goal is not necessarily to eliminate fees. It is to avoid charging active users more than is required for resource allocation and security.
 
-
+<br>
 
 **Aligning network funding incentives**
 
@@ -256,7 +256,7 @@ Demurrage spreads part of this cost across holders according to the amount of th
 
 Participants who make their coins available through recognised productive positions can receive reductions, while inactive holders bear more of the cost. This connects contribution more closely to both the benefits of holding the coin and the way it is used.
 
-
+<br>
 
 **Supporting flexible supply policies**
 
@@ -266,11 +266,11 @@ For example, an elastic model could issue coins through the treasury and remove 
 
 A fixed supply is the simplest starting point because it allows participants to understand the monetary structure without relying on external data or discretionary issuance. As the network gathers evidence about adoption, velocity and purchasing power, other policies can be considered.
 
-
+<br>
 
 ## Treasury advantages and ecosystem growth
 
-
+<br>
 
 **Funding maintenance and development**
 
@@ -288,7 +288,7 @@ Funding should be released according to milestones and observable contributions 
 
 If the treasury cannot use its income effectively, the network should consider reducing the charge rather than accumulating idle coins.
 
-
+<br>
 
 **Creating an ecosystem growth cycle**
 
@@ -310,7 +310,7 @@ The cycle is not guaranteed. Funded initiatives may fail to produce sufficient v
 
 The community must evaluate the success and outcomes from funded work rather than assume that greater expenditure always produces greater growth. An increased tax rate is justified only when the additional expenditure is likely to produce benefits greater than its costs.
 
-
+<br>
 
 **Capturing part of coin appreciation**
 
@@ -324,11 +324,11 @@ During a growth phase, appreciation may exceed the carrying charge, allowing bot
 
 This connects investment returns more closely to the success of the ecosystem rather than relying solely on engineered scarcity. As the network matures, productive participation can become more important than passive retention.
 
-
+<br>
 
 ## Wider benefits for society
 
-
+<br>
 
 **Funding global public goods**
 

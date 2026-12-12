@@ -8,7 +8,7 @@ description: >-
 
 The idea of a charge on holding money is more than a century old, but it has only been tried on a small scale. This page sets out where the idea came from, where it has been tried and why digital ledgers change what is possible.
 
-
+<br>
 
 ## Silvio Gesell
 
@@ -16,7 +16,7 @@ Silvio Gesell (1862–1930) was a German-born merchant who ran a business in Arg
 
 His answer was "free money": notes that lost a small part of their value each month unless their holder paid to keep them current by attaching a stamp. He paired it with "free land", public ownership of land leased to its users, because he saw idle money and land held for speculation as related problems.
 
-
+<br>
 
 ## Stamped money in the 1930s
 
@@ -26,7 +26,7 @@ During the Great Depression, several communities tried Gesell's idea as a way to
 * **Wörgl, Austria (1932–33).** The town issued stamped work certificates that lost 1 per cent of their value each month unless stamped. They circulated quickly and paid for public works, until the Austrian National Bank had them stopped in 1933. [Fisher's contemporary account.](https://userpage.fu-berlin.de/~roehrigw/fisher/stamp4.html)
 * **The United States (1932–33).** Many towns issued or planned stamp scrip, and the economist Irving Fisher promoted it in his book _Stamp Scrip_ (1933). Most schemes were short-lived and were overtaken by national recovery measures.
 
-
+<br>
 
 ## Keynes and later economists
 
@@ -34,7 +34,7 @@ John Maynard Keynes discussed Gesell in [chapter 23 of _The General Theory_](htt
 
 Milton Friedman argued the opposite case in _The Optimum Quantity of Money_ (1969): because money costs almost nothing to create, people should not be charged for holding it. After the 2008 financial crisis, economists such as [Willem Buiter](https://www.nber.org/papers/w15118) revisited a charge on currency as a way to let interest rates fall below zero. They treated it as a tool of monetary policy rather than a permanent source of public revenue.
 
-
+<br>
 
 ## Regional and digital currencies
 
@@ -42,7 +42,7 @@ A few regional currencies have used a holding charge on a small scale. Germany's
 
 No national currency or large Web3 network has used a holding charge.
 
-
+<br>
 
 ## Why digital ledgers change the picture
 

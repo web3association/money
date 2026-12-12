@@ -14,7 +14,7 @@ This distinction helps determine where different responsibilities should be plac
 
 Some responsibilities can be shared. Both network coins and tokens can preserve value, provide financial liquidity and act as collateral. The appropriate division depends on the scale of the responsibility, the consequences of failure and the amount of flexibility required.
 
-
+<br>
 
 ## Network operation
 
@@ -40,7 +40,7 @@ A single native coin provides a common unit for compensating operators and prici
 
 The core protocol therefore does not need to accept many independently governed tokens as direct substitutes for its native coin.
 
-
+<br>
 
 ## Paying for network usage
 
@@ -58,7 +58,7 @@ The underlying settlement can still occur in the network coin even when the user
 
 The network benefits from keeping transaction fees as low as possible. Higher fees discourage valid activity and make competing networks more attractive. However, fees must remain sufficient to support node operation or prevent excessive resource consumption unless another source of network income performs those functions.
 
-
+<br>
 
 ## Network governance
 
@@ -84,7 +84,7 @@ A community token might use one-person, one-vote governance if it has a reliable
 
 Separating token governance from network governance prevents every token community from becoming directly involved in maintaining the core protocol. Token communities can experiment with different arrangements without changing the rules used by every other application.
 
-
+<br>
 
 ## Monetary policy
 
@@ -100,7 +100,7 @@ A token community can also implement a carrying charge or token tax to simulate 
 
 The possibility of failure remains economically important for token holders, but it does not necessarily compromise transaction processing across the underlying network.
 
-
+<br>
 
 ## Medium of exchange
 
@@ -112,7 +112,7 @@ National fiat currencies achieve acceptance partly through established financial
 
 This raises a central design question: should one globally adopted asset become the primary medium of exchange, or should multiple forms of money coexist?
 
-
+<br>
 
 ## The limitations of one global medium of exchange
 
@@ -132,7 +132,7 @@ A single implementation would struggle to satisfy every requirement while remain
 
 Multiple monetary systems allow these responsibilities to be distributed. If one form of money fails, another can replace it. Communities can choose policies suited to their circumstances rather than depending on a single global decision process.
 
-
+<br>
 
 ## The network coin as a medium of exchange
 
@@ -148,7 +148,7 @@ The network coin is a mission-critical component. Its core policy benefits from 
 
 It can still be used as payment when participants choose to accept it. The distinction is that it does not need to be designed or governed as the sole global medium of exchange.
 
-
+<br>
 
 ## Tokens as mediums of exchange
 
@@ -164,7 +164,7 @@ However, the failure of one token creates an opportunity for another to emerge. 
 
 Tokens therefore create an open and competitive environment for mediums of exchange. Different implementations can coexist, and users can decide which assets they are willing to accept.
 
-
+<br>
 
 ## Store of value
 
@@ -188,7 +188,7 @@ Tokens can adopt different balances according to the needs of their communities.
 
 The network provides the infrastructure within which these different policies compete.
 
-
+<br>
 
 ## Financial liquidity
 
@@ -204,7 +204,7 @@ A common intermediary asset can reduce this fragmentation. Instead of maintainin
 
 A user exchanging one token for another can first move into the common asset and then into the desired token.
 
-
+<br>
 
 ## The network coin as global exchange liquidity
 
@@ -220,7 +220,7 @@ Using the network coin as a common liquidity asset creates additional demand and
 
 If many tokens are paired primarily against the network coin, rapid changes in its value can require markets to rebalance and may produce losses for liquidity providers. The network coin therefore benefits from some degree of price stability even if it is not the principal medium of exchange.
 
-
+<br>
 
 ## Tokens as local financial liquidity
 
@@ -232,7 +232,7 @@ These local markets do not need to depend exclusively on the network coin. Commu
 
 The network coin can facilitate exchange across the wider ecosystem, while tokens support deeper local markets. The two roles are complementary rather than mutually exclusive.
 
-
+<br>
 
 ## Contract collateral
 
@@ -246,7 +246,7 @@ Collateral can also support participation in digital applications. A platform ma
 
 This can be particularly useful in a permissionless environment where the legal identity or history of a participant is not fully known.
 
-
+<br>
 
 ## The network coin as contract collateral
 
@@ -260,7 +260,7 @@ The network must avoid over-incentivising collateral use to the point that large
 
 Collateral incentives should therefore support productive use without encouraging a small number of participants to control an excessive share of the coin.
 
-
+<br>
 
 ## Tokens as contract collateral
 
@@ -274,7 +274,7 @@ Using tokens can also reduce pressure to accumulate the network coin solely for 
 
 However, token collateral introduces additional risks. A token may lose value, its smart contract may fail or its governing community may change its rules. Agreements accepting token collateral must account for those possibilities.
 
-
+<br>
 
 ## Responsibility and the consequences of failure
 

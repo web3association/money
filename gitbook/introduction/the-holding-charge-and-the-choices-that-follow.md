@@ -8,19 +8,19 @@ description: >-
 
 A holding charge, or demurrage, makes it cost something to keep a balance over time. The same mechanism can serve different purposes. A currency issuer might want to encourage exchange, while a network might need income to pay its operators. Each purpose calls for its own design decisions.
 
-
+<br>
 
 ## What changes for someone holding money?
 
 Suppose you set aside 100 units for a future purchase. With a 1% annual charge on that balance, keeping it for a year costs about one unit. You might spend sooner, lend some of it, switch to another asset or pay the charge to keep money available. The charge changes the cost of waiting. Your need for ready money and the alternatives available to you shape what you do next.
 
-
+<br>
 
 ## Who pays to run the network?
 
 A Web3 network can collect a charge on its native coin and use the proceeds to pay node operators and maintain shared infrastructure. This shifts some of the cost from people making transactions to people holding the coin. Sending the proceeds to a treasury, keeping transaction fees low and offering reduced rates for lending or collateral are choices about how to fund the network. Each can be assessed against the cost of running it and the income it needs. See the [recommended network coin design](../web3-network-coins/recommended-demurrage-implementation.md).
 
-
+<br>
 
 ## Who sets the rules for a community or national currency?
 

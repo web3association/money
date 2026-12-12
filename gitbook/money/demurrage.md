@@ -10,7 +10,7 @@ The previous pages have examined the asymmetry between low-cost storable money a
 
 Demurrage is his proposed response to the underlying problem. Instead of attempting to regulate only the consequences of monetary retention, demurrage changes the incentive to retain money itself.
 
-
+<br>
 
 ## Addressing low-cost monetary storability
 
@@ -30,7 +30,7 @@ Gesell did not necessarily mean that the physical monetary instrument had to det
 
 The purpose of demurrage is therefore to reduce the advantage money obtains from its comparatively low-cost storability.
 
-
+<br>
 
 ## Demurrage as a carrying charge
 
@@ -44,7 +44,7 @@ A digital system could apply the same principle without physical stamps. A small
 
 Demurrage should therefore be understood as a cost attached to holding money rather than as a requirement that the monetary unit physically deteriorate or continuously lose purchasing power.
 
-
+<br>
 
 ## Creating a shared incentive to exchange
 
@@ -64,7 +64,7 @@ The charge would alter the calculation facing the holder. If money remains idle,
 
 The incentive created by demurrage is therefore directed against prolonged monetary inactivity rather than against individual choice.
 
-
+<br>
 
 ## Effects on short-term monetary use
 
@@ -78,7 +78,7 @@ The charge becomes more significant as the amount and duration of the balance in
 
 This proportionality is central to the proposed incentive. Small working balances used for ordinary exchange would incur comparatively small charges, while large and prolonged idle balances would become increasingly expensive to maintain.
 
-
+<br>
 
 ## Money as a public resource
 
@@ -96,7 +96,7 @@ The analogy does not mean that individuals should have no private monetary prope
 
 Demurrage seeks to reconcile these interests. Individuals retain control over their money, but prolonged withdrawal of the medium of exchange carries a cost.
 
-
+<br>
 
 ## Store of value and carrying cost
 
@@ -112,7 +112,7 @@ The demurrage rate would therefore need to take account of any expected gain in 
 
 The objective is not necessarily to make money incapable of preserving value. It is to prevent money from being withheld indefinitely without a sufficient cost.
 
-
+<br>
 
 ## Demurrage and inflation
 
@@ -126,7 +126,7 @@ The distinction can be illustrated by comparing two people who each hold £100. 
 
 Both conditions impose a cost on holding money, but the source and predictability of the cost differ.
 
-
+<br>
 
 ## Predictability
 
@@ -142,7 +142,7 @@ Demurrage continues to impose a carrying cost during both inflation and deflatio
 
 Gesell therefore considered demurrage more reliable than inflation as a means of discouraging prolonged monetary retention.
 
-
+<br>
 
 ## Existing balances and future income
 
@@ -156,7 +156,7 @@ This does not mean demurrage has no wider effect on wages, contracts or prices. 
 
 For this reason, demurrage can discourage the prolonged retention of existing balances without necessarily reducing the purchasing power represented by each future payment.
 
-
+<br>
 
 ## Money velocity and supply
 
@@ -172,7 +172,7 @@ Following the financial crisis of 2008, central banks created large amounts of m
 
 From a Gesellian perspective, this demonstrates the limitation of changing the quantity of money without changing the incentive to retain it.
 
-
+<br>
 
 ## Regulating supply versus influencing velocity
 
@@ -194,7 +194,7 @@ Gesell writes:
 
 This does not mean velocity can be increased without limit. People require transactional balances, institutions need reserves and practical constraints affect how quickly exchange can occur. The intended objective is to reduce large and unpredictable changes in monetary retention.
 
-
+<br>
 
 ## Demurrage and price stability
 
@@ -212,7 +212,7 @@ Demurrage would not make inflation impossible. Prices can rise because of supply
 
 Demurrage should therefore not be treated as an automatic substitute for all monetary policy. The money supply would still need to be considered in relation to the availability of goods and services.
 
-
+<br>
 
 ## Money backing and hard money
 
@@ -234,7 +234,7 @@ Commodity backing is therefore not sufficient to address the problem identified 
 
 Demurrage addresses the cost of possession directly, regardless of whether the monetary unit is backed by a commodity, issued as fiat money or represented digitally.
 
-
+<br>
 
 ## Saving under demurrage
 
@@ -254,7 +254,7 @@ Under demurrage, the saver must decide whether to accept the cost of liquidity o
 
 This can make savings available to other participants while preserving the individual's ability to prepare for the future.
 
-
+<br>
 
 ## Productive use and the meaning of investment
 
@@ -270,7 +270,7 @@ Gesell's expectation was that as money became less attractive to hold, owners wo
 
 Risk, expected demand and real resource constraints would continue to determine which investments were viable. Demurrage would remove or reduce the additional advantage available from retaining liquidity.
 
-
+<br>
 
 ## Demurrage as a counterweight
 

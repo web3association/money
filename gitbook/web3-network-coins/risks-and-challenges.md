@@ -12,11 +12,11 @@ The programmable nature of Web3 makes demurrage easier to implement consistently
 
 The rate, exemptions, productive-use reductions and treasury process therefore require careful design. Some risks can be reduced, but not every challenge has a proven solution.
 
-
+<br>
 
 ## Adoption and substitution
 
-
+<br>
 
 **Difficulty attracting initial capital**
 
@@ -34,7 +34,7 @@ The charge can increase gradually as applications, liquidity and productive uses
 
 This approach reduces the initial barrier but allows early ownership concentration to develop. The initial allocation and staking policy must therefore account for the possibility that large early holders retain substantial long-term influence.
 
-
+<br>
 
 **Reduced demand and persistent sell pressure**
 
@@ -50,7 +50,7 @@ If the network has little utility or weak financial markets, incentives may be i
 
 The network must be prepared to reduce the rate when evidence shows that it is undermining the coin's operational role.
 
-
+<br>
 
 **Too much demand can remain possible**
 
@@ -64,7 +64,7 @@ The charge can be increased, but frequent adjustments reduce predictability. Exp
 
 The network must evaluate the net return from holding rather than assuming that any positive demurrage rate is sufficient.
 
-
+<br>
 
 **Competition from lower-charge networks**
 
@@ -82,7 +82,7 @@ However, network effects should not be treated as permanent protection. Interope
 
 The sustainable rate is constrained by the value users receive relative to competing networks.
 
-
+<br>
 
 **Public understanding and acceptance**
 
@@ -98,7 +98,7 @@ They also need to understand the distinction between demurrage and inflation. Th
 
 Education cannot overcome an implementation that provides little value. Acceptance ultimately depends on whether users experience reliable operation, low fees and useful treasury expenditure.
 
-
+<br>
 
 **Business acceptance**
 
@@ -112,11 +112,11 @@ This flexibility also limits long-term demand for the network coin. If every rec
 
 The coin does not need to become the primary business medium of exchange. Tokens can perform that role while the network coin remains focused on infrastructure, liquidity and collateral.
 
-
+<br>
 
 ## Funding and price
 
-
+<br>
 
 **Sustaining a rate above low-risk yields**
 
@@ -132,7 +132,7 @@ A moving average across established activities may provide context, but any auto
 
 The relationship between demurrage and yield might therefore be more suitable as a governance consideration than as a simple mechanical rule.
 
-
+<br>
 
 **Treasury accumulation**
 
@@ -146,7 +146,7 @@ Reducing the rate is preferable to collecting coins that cannot be used effectiv
 
 Treasury balances may still need reserves for emergencies and long-term commitments. The objective is not to spend immediately without planning, but to avoid indefinite accumulation without a defined purpose.
 
-
+<br>
 
 **Price and supply interactions**
 
@@ -160,11 +160,11 @@ Beginning with a fixed supply and conservative carrying charge reduces the numbe
 
 Any later supply change should be introduced separately and evaluated over a sufficiently long period.
 
-
+<br>
 
 ## Technical operation
 
-
+<br>
 
 **Avoidance through wrappers and contracts**
 
@@ -178,7 +178,7 @@ Problems remain when exemptions and reduced rates exist. Participants may design
 
 Every exception creates a potential avoidance route. The implementation should therefore favour reductions based on measurable contribution where possible rather than categorical exemptions.
 
-
+<br>
 
 **Technical complexity**
 
@@ -192,7 +192,7 @@ Rounding becomes significant for very small balances. The protocol must ensure t
 
 Any defect in the native coin's accounting can affect the entire network. The mechanism therefore requires extensive testing and a simple, auditable formula.
 
-
+<br>
 
 **Smart-contract compatibility**
 
@@ -206,7 +206,7 @@ This creates a strong argument for defining the mechanism early, even if the ini
 
 A mature network introducing demurrage retrospectively would need a careful migration process and sufficient notice.
 
-
+<br>
 
 **Liquidity lock-up risk**
 
@@ -220,11 +220,11 @@ Lock-up schedules should be distributed rather than concentrated around a few da
 
 The network should not treat reduced liquidity as an advantage in every circumstance. Availability for transaction use remains one of the principal goals.
 
-
+<br>
 
 ## Governance and access
 
-
+<br>
 
 **Difficulty distinguishing productive use**
 
@@ -240,7 +240,7 @@ Overly broad incentives are easy to exploit. Overly narrow incentives centralise
 
 The safest approach is to support a small number of functions with clearly observable benefits, but even these require continuing evaluation.
 
-
+<br>
 
 **Treasury capture**
 
@@ -256,7 +256,7 @@ Funding can be released gradually against milestones, and payments can be made d
 
 These measures reduce risk but do not eliminate political competition over treasury resources.
 
-
+<br>
 
 **Funding-process effectiveness**
 
@@ -270,7 +270,7 @@ The funding process needs transparent objectives and methods for reviewing compl
 
 The sustainable demurrage rate is partly limited by the treasury's demonstrated capacity to allocate income.
 
-
+<br>
 
 **Governance of the demurrage rate**
 
@@ -284,7 +284,7 @@ Community voting provides legitimacy but may be captured by concentrated coin ow
 
 Rate limits, advance notice and gradual implementation can reduce the consequences of a poor decision. They do not resolve the underlying question of who should control the policy.
 
-
+<br>
 
 **Rate volatility**
 
@@ -298,7 +298,7 @@ The rate should therefore respond to persistent conditions rather than short-ter
 
 A stable range with infrequent adjustments is more compatible with a predictable global asset than a continuously changing rate.
 
-
+<br>
 
 **Unequal practical access to reductions**
 
@@ -310,7 +310,7 @@ If productive positions receive substantial reductions, ordinary users may pay a
 
 Wallets can help by simplifying access, such as by making single-asset lending an easy to use option.
 
-
+<br>
 
 **Regulatory and accounting uncertainty**
 
@@ -324,7 +324,7 @@ The network protocol may remain permissionless, but wallets, exchanges and busin
 
 Regulatory variation creates costs and can influence where liquidity and node operation are located.
 
-
+<br>
 
 **Experimental uncertainty**
 

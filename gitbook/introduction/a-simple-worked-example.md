@@ -8,7 +8,7 @@ description: >-
 
 This example follows one sum of money through three arrangements: ordinary money, money with a holding charge, and a holding charge applied on a Web3 network.
 
-
+<br>
 
 ## Ordinary money
 
@@ -18,7 +18,7 @@ With ordinary money, Alice loses almost nothing by keeping the £1,000 idle. She
 
 Bob cannot wait without cost. Each week without the new oven is lost sales he cannot recover. The difference in their positions, and not only the risk of the loan, shapes the terms Bob has to accept.
 
-
+<br>
 
 ## Money with a holding charge
 
@@ -28,7 +28,7 @@ Alice still decides what to do with her money. But waiting is no longer free, so
 
 Lending still has costs of its own. Her money is tied up until Bob repays, and she could lose some of it if the bakery fails. The charge leaves those risks in place; what it removes is the advantage of simply waiting.
 
-
+<br>
 
 ## On a Web3 network
 
@@ -39,7 +39,7 @@ On a Web3 network, the ledger applies the charge automatically. Suppose a networ
 
 The treasury receives about 50 coins if Alice keeps the reserve idle, or about 30 if she lends. It spends what it collects on node operation, maintenance and development, so the coins return to circulation and transaction fees can stay low. And because a small net cost remains even on productive positions, nobody can keep increasing their share of the coin simply by holding it.
 
-
+<br>
 
 ## What the example shows
 

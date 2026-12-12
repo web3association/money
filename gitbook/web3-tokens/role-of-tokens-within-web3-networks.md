@@ -14,7 +14,7 @@ A token can represent money, ownership, membership, access, participation or a c
 
 This allows monetary and financial systems to be created without establishing a new distributed ledger for each one. Communities can share the security and transaction processing of the underlying network while adopting their own assets and policies.
 
-
+<br>
 
 ## Understanding tokens
 
@@ -26,7 +26,7 @@ These properties can differ from the policies governing the network coin. A fixe
 
 The network therefore provides a shared technical environment rather than one monetary policy that every asset must follow.
 
-
+<br>
 
 ## Fungible tokens
 
@@ -40,7 +40,7 @@ Tokens may also be non-fungible, meaning each one represents a distinct item or 
 
 A fractionally owned asset may be represented through fungible tokens even when the underlying asset is unique. Each token represents a standard share of ownership rather than the entire individual asset.
 
-
+<br>
 
 ## Tokens as representations of value
 
@@ -54,13 +54,13 @@ Externally backed tokens therefore depend on both the security of the network an
 
 A token representing a physical asset inherits some of that asset's properties and risks. A gold-backed token may reflect changes in the market value of gold, while a fiat-backed token reflects the purchasing power of the associated currency.
 
-
+<br>
 
 ## What does the issuer promise?
 
 Before choosing a supply rule or a holding charge, an issuer should decide what promise the token makes to its users. A redeemable trading token needs a published redemption price, assets to meet claims and a rule for suspending redemption if those assets run short. A token with no redemption promise instead depends on people continuing to accept it. A stable target price alone tells a merchant little about whether a promised payment can be collected.
 
-
+<br>
 
 ## Tokens as money
 
@@ -74,7 +74,7 @@ A token created for another purpose can still acquire monetary use. If two parti
 
 Web3 networks therefore create an open environment in which different forms of token money can emerge and compete.
 
-
+<br>
 
 ## Stablecoins
 
@@ -90,7 +90,7 @@ The stability of the token depends on its implementation. A fiat-backed stableco
 
 A stablecoin can fail without causing the underlying network to stop operating. Users may lose value, but nodes can continue processing other coins and tokens.
 
-
+<br>
 
 ## Community-specific money
 
@@ -104,7 +104,7 @@ This reduces global governance complexity. The underlying network can concentrat
 
 A token community can also replace its monetary system without replacing the entire network. If the token fails or no longer meets its needs, participants can create or adopt another token.
 
-
+<br>
 
 ## Tokens and the network coin
 
@@ -118,7 +118,7 @@ The two assets therefore perform complementary functions. The network coin suppo
 
 The token can prioritise stable purchasing power and local acceptance without carrying the full responsibility of securing the global network.
 
-
+<br>
 
 **Example: one merchant, two balances**
 
@@ -126,7 +126,7 @@ A merchant receives a community token on a network whose own coin carries a hold
 
 Suppose the merchant also holds 1,000 local trading tokens. The token issuer decides how units enter circulation, whether they can be redeemed and whether balances incur a charge. At a token rate of zero the merchant keeps all 1,000 tokens, although sending them may cost a network fee. At 1% a year, holding that balance for a year costs about ten tokens, in addition to any network fees. The network coin's charge pays for the shared ledger, while any charge on the token follows the community's own rules.
 
-
+<br>
 
 ## Tokens and financial liquidity
 
@@ -142,7 +142,7 @@ Liquidity incentives can encourage holders to make tokens available in exchanges
 
 The appropriate incentive can be governed by the token community rather than embedded in the underlying network.
 
-
+<br>
 
 ## Tokens and demurrage
 
@@ -156,7 +156,7 @@ However, token money competes with the network coin and other tokens. If its dem
 
 A token therefore needs sufficient acceptance, liquidity and utility to sustain its carrying charge.
 
-
+<br>
 
 ## Separation of failure
 
@@ -172,13 +172,13 @@ Keeping community monetary experimentation at the token level therefore limits t
 
 This separation does not make token failure unimportant. A widely adopted token can become systemically significant within its own community. It means that its failure does not automatically prevent the network from supporting a replacement.
 
-
+<br>
 
 ## Who bears the loss?
 
 If a token issuer cannot honour redemptions, holders and merchants may lose money even while the underlying network continues validating transfers. A failure can also reach lenders or other tokens that accepted the first token as collateral. Record those exposures before assuming each currency can fail in isolation.
 
-
+<br>
 
 ## Competition between token systems
 
@@ -192,7 +192,7 @@ The ability to change systems rapidly can increase resilience. It also creates i
 
 Token money must therefore balance flexibility with predictability.
 
-
+<br>
 
 ## Choose the design for its users
 

@@ -8,7 +8,7 @@ description: >-
 
 Suppose a network needs £10,000 for one year of operator costs. It processes 100,000 transactions, the annual average balance subject to the standard charge is one million coins, and one coin buys £1. Hold those assumptions fixed for the first comparison. The options below all meet the same budget before collection costs.
 
-
+<br>
 
 ## Three ways to raise the same amount
 
@@ -16,7 +16,7 @@ Suppose a network needs £10,000 for one year of operator costs. It processes 10
 * **Holding charge.** A 1% annual charge on one million coins raises 10,000 coins. A holder pays for time and balance even during a quiet month. A network might still need a congestion fee to allocate scarce capacity.
 * **Mixed funding.** A 0.5% annual charge raises 5,000 coins. A fee of 0.05 coin on each of 100,000 transactions supplies the other 5,000. The network takes some risk on both balances and activity.
 
-
+<br>
 
 ## Who pays?
 
@@ -24,7 +24,7 @@ An occasional holder averaging 100 coins and making two transactions pays 0.20 c
 
 A bakery averaging 2,000 coins for wages and ingredients and making 50 transactions pays 5, 20 or 12.50 coins. A balance can look idle on the ledger while it serves as next week's payroll. The operator receives 10,000 coins under each baseline design. Its ability to pay bills depends on what those coins buy when spent.
 
-
+<br>
 
 ## Follow Alice's money through Bob's bakery
 
@@ -34,7 +34,7 @@ The [introductory example](../introduction/a-simple-worked-example.md) uses larg
 * **Lend for the oven.** At 2% interest, Bob owes 1,020 coins at year end. If he repays in full, Alice receives 1,020 and pays the reduced charge of 30 coins on her 1,000-coin lending position. She ends with 990. Bob pays 20 coins for credit, and the treasury receives 30. If only 900 coins are recovered and the same charge is due, Alice ends with 870. This example assumes she bears the loss and no guarantor covers it.
 * **Switch to another asset.** Alice can exchange her coins for an uncharged asset. She bears its price and conversion risks. The buyer now holds the coins. A sale alone leaves the aggregate charge unchanged if the buyer pays the same rate.
 
-
+<br>
 
 ## When assumptions change
 
@@ -42,7 +42,7 @@ If half the one million coins move from the 1% band into positions charged at 0.
 
 If the price instead halves to £0.50 with the original rate bands, 10,000 coins cover only £5,000 of operator costs. With both the reduced-rate shift and the price fall, 6,000 coins buy £3,000. Conversely, if transaction volume halves at the original price, the fee-only design raises £5,000 and the mixed design raises £7,500 with unchanged balances. Predictable transaction volume favours fee funding. A dependable chargeable balance favours a holding charge. Mixed funding can cushion a fall in one source, at the cost of charging users in two ways.
 
-
+<br>
 
 ## Explore other rates and ownership outcomes
 
@@ -52,7 +52,7 @@ The first spreadsheet compares fee arrangements with annual holding charges of 0
 
 Source: [https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn\_1rIwg65Pod3\_\_xs](https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn_1rIwg65Pod3__xs)
 
-
+<br>
 
 **Key takeaways**
 
@@ -60,7 +60,7 @@ Source: [https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn\_1r
 * **Fees can be low under either design, but income is steadier under a holding charge.** If operators are paid a fixed amount for their work, both designs can cut fees once that cost is covered. A fee-funded network has to forecast transaction volume and usually keeps a buffer so operators are always paid, and a fall in volume or price cuts their income. A holding charge does not depend on volume, so it gives operators more reliable income, although it still depends on the coin's price.
 * **A holding charge needs lasting demand to sustain it.** Open-source networks can be copied and run with a lower charge once development costs fall. A network that wants to keep its charge above the bare cost of operation needs incentives for productive use, or network effects strong enough that users stay.
 
-
+<br>
 
 The second spreadsheet varies investment returns and appreciation. Read its outputs in three units: coins held, market value in the pricing currency and percentage of the total supply. Compare the assumed investment yield with the charge and allow for timing differences between earnings and collection. Neither spreadsheet observes how holders would respond in practice.
 
@@ -68,7 +68,7 @@ The second spreadsheet varies investment returns and appreciation. Read its outp
 
 Source: [https://docs.google.com/spreadsheets/d/1M6G4NXRzf\_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1M6G4NXRzf_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing)
 
-
+<br>
 
 **Key takeaways**
 
