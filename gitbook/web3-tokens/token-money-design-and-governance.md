@@ -14,7 +14,7 @@ A token can be designed for a narrower environment. Its policies can reflect the
 
 Greater flexibility also creates greater variation in risk. A token may be governed transparently by its users, controlled by a small group or made immutable. Participants need to understand both its monetary policy and the process through which that policy can change.
 
-
+<br>
 
 ## Environment specific implementations
 
@@ -28,7 +28,7 @@ A local monetary system does not need to copy the policy of the network coin. Th
 
 This separation allows the network to remain simple while tokens provide more adaptable monetary arrangements.
 
-
+<br>
 
 ## Supply policy
 
@@ -44,7 +44,7 @@ The task remains difficult. Economic data can be delayed, disputed or manipulate
 
 The narrower scope reduces complexity without eliminating it.
 
-
+<br>
 
 ## Demurrage policy
 
@@ -58,7 +58,7 @@ As with the network coin, every reduction creates an opportunity for avoidance. 
 
 The token community must decide whether the additional precision justifies the governance and implementation complexity.
 
-
+<br>
 
 ## Balance thresholds
 
@@ -74,7 +74,7 @@ The example illustrates the flexibility of token money and the difficulty of imp
 
 A simple proportional rate may be easier to apply consistently, even if it cannot distinguish between different types of holders.
 
-
+<br>
 
 ## Price stability
 
@@ -88,7 +88,7 @@ However, the token still exists within a wider market. Users can exchange it for
 
 External demand and speculation can affect its value. A token cannot maintain price stability solely by observing activity within its own community if it is freely traded elsewhere.
 
-
+<br>
 
 ## Immutable implementation
 
@@ -104,7 +104,7 @@ A fixed and immutable system is most appropriate when the community values predi
 
 Even then, users can effectively change policy by moving to a replacement token. Immutability applies to the original asset, not to the community's future choices.
 
-
+<br>
 
 ## Governed implementation
 
@@ -120,7 +120,7 @@ A governing council can make decisions efficiently, but it concentrates authorit
 
 No governance model removes every trade-off. The appropriate process depends on the token's scale, purpose and membership.
 
-
+<br>
 
 ## Automated governance
 
@@ -136,7 +136,7 @@ A smaller token system can accept risks that would be inappropriate for the nati
 
 Even so, a token used as money should avoid complexity that its community cannot understand or maintain.
 
-
+<br>
 
 ## Scale and governance complexity
 
@@ -150,7 +150,7 @@ Delegation can improve efficiency but creates representatives with substantial p
 
 Token governance should therefore be designed for the actual community rather than assuming that one model works at every scale.
 
-
+<br>
 
 ## Treasury governance
 
@@ -166,7 +166,7 @@ The treasury should not accumulate increasing balances without a purpose. If the
 
 The legitimacy of demurrage depends partly on whether participants consider the resulting expenditure valuable.
 
-
+<br>
 
 ## Local financial-liquidity incentives
 
@@ -180,7 +180,7 @@ These incentives can be managed locally rather than through the underlying netwo
 
 The token community should avoid subsidising unused markets or fake transaction volume. Incentives should correspond to genuine availability and exchange demand.
 
-
+<br>
 
 ## Relationship with the network-coin policy
 
@@ -194,7 +194,7 @@ A token can compensate through more stable purchasing power, stronger local acce
 
 The token does not need to be more desirable for every global user. It needs to be sufficiently useful to the people for whom it was created.
 
-
+<br>
 
 ## Systemic-failure risks
 

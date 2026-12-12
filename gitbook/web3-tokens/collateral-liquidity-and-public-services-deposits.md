@@ -12,7 +12,7 @@ A balance pledged as collateral still belongs to its holder, but the holder give
 
 For the effects on households and access to services, see [Public services and collateral in the currency](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) in Tax.
 
-
+<br>
 
 ## Money as security collateral
 
@@ -35,7 +35,7 @@ Collateral works in two ways. It deters wrongdoing, because a party who will los
 
 A nation's own token money is well suited to collateral within its economy. Its value is measured in the same unit as local prices, wages and contracts, so the amount secured stays meaningful for the length of the agreement in a way that a volatile asset may not.
 
-
+<br>
 
 ## Collateral that stays productive
 
@@ -50,7 +50,7 @@ The same balance therefore does two jobs at once. It secures the agreement, and 
 
 Productive positions carry their own risks. A lending protocol can fail, and a liquidity position paired with a volatile asset changes in value as prices move. Agreements may therefore require a margin above the amount secured, prefer single-asset lending or accept only audited positions with limits on risk.
 
-
+<br>
 
 ## The holding charge on collateral
 
@@ -64,7 +64,7 @@ The small net cost is deliberate. If the return from a productive position were 
 
 The incentive therefore points in one direction. Idle balances pay the full charge, while money committed to productive uses pays less and earns a return.
 
-
+<br>
 
 ## Public-services deposits
 
@@ -72,7 +72,7 @@ A government could require participants to maintain a minimum balance in qualify
 
 Suppose Alice's tenancy requires 100 currency units of security. An agreed dispute process awards the landlord 100 units for damage. The pledged lending position shows 100 units, but only 80 can be withdrawn today. Under terms that give the approved claim first priority, those 80 go to the landlord and Alice receives no release of collateral. If the remaining 20 arrive next week, they complete the payment. If the provider fails, the contract must say who absorbs the loss. With an explicit holder top-up obligation Alice owes the remaining 20. With recovery limited to collateral and no guarantee, the landlord bears the shortfall. The same agreement must say whether the deposit still qualifies while a claim is pending.
 
-
+<br>
 
 ## Long-term and stable demand
 
@@ -86,7 +86,7 @@ The network coin faces a similar problem. Transaction demand alone can be shallo
 
 Required balances may make part of currency demand easier to estimate. The amount depends on participation, the minimum balance and the share held in each qualifying currency. It does not by itself establish how much the currency will buy.
 
-
+<br>
 
 ## Which money qualifies
 
@@ -96,7 +96,7 @@ Encouraging residents to hold network coins as collateral, in lending or exchang
 
 A nation could still require part of each public-services deposit to be held in its own currency, so that the currency keeps a guaranteed base of demand. If the qualifying network coins carry their own holding charge, as this resource recommends, accepting them does not open a route around the charge. Because deposits and collateral must be held in qualifying forms, an uncharged alternative still cannot meet the requirement.
 
-
+<br>
 
 ## Several functions from one balance
 
@@ -109,7 +109,7 @@ Combining these uses allows the same deposit to achieve several objectives at on
 
 None of these functions requires money to be withdrawn from the economy. This is consistent with the purpose of demurrage described in the Money section: people can still hold money, but they should not be able to withhold it from use without cost.
 
-
+<br>
 
 ## Risks and design questions
 

@@ -2,7 +2,7 @@
 
 Money sits alongside several sister resources that examine related economic, political and treasury institutions. They share a concern with unearned income, self-government and the rewards of contribution, and readers examining demurrage will find directly relevant analysis in the resources below.
 
-
+<br>
 
 ## Economy2
 
@@ -10,19 +10,19 @@ Money sits alongside several sister resources that examine related economic, pol
 * [**Land**](https://land.economy2.org)**:** Sets out the case for land value taxation, which complements demurrage directly. Because a holding charge on money can push savings into land, land value taxation removes much of the advantage of hoarding land instead—which is why Silvio Gesell proposed both reforms together.
 * [**Contributionism**](https://docs.contributionism.io)**:** Examines how organisations are owned and governed, arguing that rights earned by a contribution should expire after an agreed period rather than last indefinitely. Read it for the parallel principle applied to organisational ownership and wider economic reform.
 
-
+<br>
 
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination and how nations govern themselves. Read it alongside [token money adoption contexts](../web3-tokens/token-money-adoption-contexts.md) to understand the political framework within which a nation can issue its own token money and set its own holding charge and deposit rules independently.
 
-
+<br>
 
 ## Web3 Treasuries
 
 * [**Treasuries**](https://docs.web3treasuries.org)**:** Examines how shared treasuries, including Web3 treasuries, should hold, govern and spend collective funds. Read it for how a network's demurrage income can be budgeted and spent transparently on node operation, maintenance and public goods.
 
-
+<br>
 
 ## Each case stands on its own
 

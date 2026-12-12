@@ -10,7 +10,7 @@ Applied to a Web3 network's own coin, demurrage can fund the network through a t
 
 The analysis builds on the [video course](https://silviogesell.com/video-course/) presented by the [Silvio Gesell Foundation](https://silviogesell.com/), but goes further, particularly in separating money's store-of-value function from its low-cost storability.
 
-
+<br>
 
 ## What is covered
 
@@ -24,7 +24,7 @@ The analysis builds on the [video course](https://silviogesell.com/video-course/
 
 To see how the case is tested, read what the evidence establishes and what remains uncertain, compare [who pays for the network](web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) under different funding models and see [how a pilot can be reviewed and stopped if it falls short](web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md).
 
-
+<br>
 
 ## What is not covered
 

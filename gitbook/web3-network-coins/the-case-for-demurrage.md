@@ -10,7 +10,7 @@ The preceding analysis has compared some of the differences between storable and
 
 Demurrage is most compelling when these objectives must be addressed together. It can provide recurring network income without making active transaction usage the principal source of funding, while also discouraging the indefinite, low-cost retention of an asset that is required for network operation. Its value therefore lies not in any single benefit, but in the way it connects network funding with the productive use and broad distribution of the network coin.
 
-
+<br>
 
 ## The competitive case
 
@@ -24,7 +24,7 @@ Demurrage offers a possible response to this pressure by separating infrastructu
 
 This advantage is conditional. A competitor can also copy the demurrage mechanism or offer a lower rate. The charge is sustainable only when the benefits financed by it are greater than the burden imposed on holders.
 
-
+<br>
 
 ## Network effects and established competitors
 
@@ -36,7 +36,7 @@ The relevant advantage is endurance. Recurring income can fund improvements, int
 
 Established networks can respond by changing their own economic models. Competition may therefore cause successful funding mechanisms to spread between networks, just as successful technical features do.
 
-
+<br>
 
 ## The lifecycle case
 
@@ -50,7 +50,7 @@ At maturity, the long-term distribution and availability of the coin become more
 
 This does not justify automatic increases based only on the age of the network. Any transition should depend on observed conditions, including the depletion of genesis funding, the availability of qualifying uses, treasury capacity, ownership concentration and the durability of any demand for the network coin.
 
-
+<br>
 
 ## Is demurrage inevitable?
 
@@ -67,7 +67,7 @@ A periodic balance charge is not the only possible response, but it addresses th
 
 The mechanism may also appear under different names, including a network coin tax, negative holding rate or periodic protocol charge. The relevant characteristic is that continued possession carries a predictable cost and that the resulting value is either returned to productive circulation or otherwise used to support the network.
 
-
+<br>
 
 ## Conditions for success
 
@@ -84,7 +84,7 @@ If these conditions are not met, the charge may weaken demand without producing 
 
 Conversely, if a network demonstrates that demurrage can sustain lower fees, effective funding, reliable coin availability and more dispersed ownership, competing networks will have a reason to adopt similar mechanisms.
 
-
+<br>
 
 ## Conclusion
 

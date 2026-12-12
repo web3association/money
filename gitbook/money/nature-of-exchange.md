@@ -10,7 +10,7 @@ Money can be understood more clearly by first considering why exchange is necess
 
 This progression should not necessarily be understood as a universal historical sequence followed by every society. It is a way of identifying the economic problems that formal systems of exchange help to solve.
 
-
+<br>
 
 ## Self-sufficiency
 
@@ -26,7 +26,7 @@ In this environment, formal exchange may be limited or unnecessary. The members 
 
 However, self-sufficiency restricts the extent to which individuals can specialise. If every person or household must produce nearly everything they consume, a large proportion of their time must be spent performing tasks outside their strongest skills or preferences.
 
-
+<br>
 
 ## The limits of self-sufficient production
 
@@ -38,7 +38,7 @@ A self-sufficient household might spend substantial time making a small number o
 
 Specialisation therefore creates an opportunity to increase total output, but it also creates dependence on exchange.
 
-
+<br>
 
 ## Division of labour
 
@@ -56,7 +56,7 @@ No individual performs all of these tasks. Thousands of people and organisations
 
 Modern wealth therefore depends heavily on specialisation. Many of the goods and services that people now use could not exist through isolated, self-sufficient production.
 
-
+<br>
 
 ## Specialisation and productivity
 
@@ -70,7 +70,7 @@ Specialisation allows production to take place at a larger scale. Instead of eve
 
 However, these gains are only possible when specialists can exchange their output for the many goods and services they no longer produce themselves.
 
-
+<br>
 
 ## The dependence created by the division of labour
 
@@ -86,7 +86,7 @@ The exchange process therefore becomes a vital part of the economic structure. I
 
 In an advanced division-of-labour system, the robustness of exchange is not merely a matter of convenience. The lives and security of the participants depend on it.
 
-
+<br>
 
 ## Coordinating production and distribution
 
@@ -104,7 +104,7 @@ If the objective is to allow individuals to choose their own work and decide vol
 
 A decentralised alternative is to allow individuals to choose their own productive activities and exchange the resulting goods and services with one another.
 
-
+<br>
 
 ## Barter
 
@@ -118,7 +118,7 @@ Barter also connects buying and selling within the same transaction. A participa
 
 This makes barter conceptually simple, but it becomes increasingly difficult to use as the number of participants, goods and specialised activities grows.
 
-
+<br>
 
 ## The coincidence-of-wants problem
 
@@ -136,7 +136,7 @@ The process becomes more difficult when goods differ in divisibility and durabil
 
 The coincidence-of-wants problem becomes increasingly restrictive as the economy grows. A specialist may produce something valuable but still be unable to obtain necessities if the people possessing those necessities do not want the specialist's particular output.
 
-
+<br>
 
 ## Differences in quantity and timing
 
@@ -150,7 +150,7 @@ Participants may attempt to keep informal records of obligations. One person pro
 
 The larger and less personal the economy becomes, the more difficult it is to rely solely on informal obligations and direct exchange.
 
-
+<br>
 
 ## The need for an intermediate asset
 

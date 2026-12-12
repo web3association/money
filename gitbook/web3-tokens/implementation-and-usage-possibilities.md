@@ -14,7 +14,7 @@ An asset does not need to be created as money before it begins functioning as a 
 
 This flexibility creates a broad range of possibilities, but it also makes simplicity important. A token burdened with too many rules may become difficult to understand, govern and accept.
 
-
+<br>
 
 ## New governance structures
 
@@ -32,7 +32,7 @@ A community can also delegate decisions to elected representatives or specialist
 
 Web3 networks make these arrangements technically possible, but they do not determine which one is legitimate or effective.
 
-
+<br>
 
 ## Automated monetary rules
 
@@ -48,7 +48,7 @@ The token community may accept these risks because the consequences remain limit
 
 Automated rules should still remain understandable. A system that participants cannot evaluate may lose confidence even when it operates as designed.
 
-
+<br>
 
 ## Token demurrage
 
@@ -62,7 +62,7 @@ The token can reduce the rate for selected uses, including local exchange liquid
 
 Every reduction increases complexity and creates opportunities for avoidance. A community may prefer one simple rate if the benefits of differentiated treatment are limited.
 
-
+<br>
 
 ## New medium-of-exchange designs
 
@@ -78,7 +78,7 @@ Combining several kinds of claims within one fungible token can make its value d
 
 The programmability of tokens makes experimentation possible, but monetary usefulness still depends on clarity and general acceptance.
 
-
+<br>
 
 ## Commodity-backed token money
 
@@ -96,7 +96,7 @@ The underlying commodity may impose storage and security costs even when the dig
 
 A commodity-backed token may therefore be highly storable for the user while relying on an institution responsible for the physical asset.
 
-
+<br>
 
 ## Commodity tokens not intended as money
 
@@ -112,7 +112,7 @@ This does not mean every tokenised commodity will become money. Price volatility
 
 Web3 networks nevertheless increase the number of assets that can technically participate in monetary exchange.
 
-
+<br>
 
 ## Fractional-ownership money
 
@@ -128,7 +128,7 @@ The token's purchasing power depends on the value and income of the underlying a
 
 A decline in the asset's value affects the token, while disputes over custody or ownership rights can undermine confidence.
 
-
+<br>
 
 ## Asset-backed monetary diversity
 
@@ -144,7 +144,7 @@ This diversity creates flexibility but also makes pricing more complex. Particip
 
 Wallets and applications can automate conversion, but they cannot remove the underlying price and asset risks.
 
-
+<br>
 
 ## Incentive layers
 
@@ -160,7 +160,7 @@ If an incentive fails or becomes unpopular, it can be changed without replacing 
 
 Application-level incentives also allow several organisations to create different benefits around the same money.
 
-
+<br>
 
 ## Contribution-based incentives
 
@@ -176,7 +176,7 @@ The verification process must determine whether the contribution is genuine. If 
 
 Keeping the incentive separate from the core token limits the damage if the verification mechanism fails.
 
-
+<br>
 
 ## Local liquidity incentives
 
@@ -192,7 +192,7 @@ A local marketplace does not need the same depth as a global network-coin market
 
 Incentives should focus on markets that participants actually use. Subsidising a large number of inactive pairings fragments liquidity and wastes treasury resources.
 
-
+<br>
 
 ## Contract collateral
 
@@ -208,7 +208,7 @@ The network coin can remain available as a broader form of collateral when parti
 
 Token collateral is exposed to the monetary system's stability. A rapid decline in token value may leave an agreement under-collateralised.
 
-
+<br>
 
 ## Multiple forms of token money
 
@@ -224,7 +224,7 @@ The use of multiple tokens does not eliminate monetary competition. Participants
 
 A token can retain a specialised role without becoming the dominant currency for every transaction.
 
-
+<br>
 
 ## Simplicity and composability
 
@@ -238,7 +238,7 @@ A simple implementation is easier for applications to integrate and for users to
 
 Additional functionality can often be placed in separate contracts rather than embedded in the token itself. This preserves a stable monetary core while allowing experimentation around it.
 
-
+<br>
 
 ## Failure and continuing experimentation
 

@@ -14,11 +14,11 @@ In Gesell's theory, this initial monetary asymmetry creates a chain of effects i
 
 These effects should not be understood as automatic or as the only forces operating in an economy. Investment, employment, prices and inequality are influenced by many institutional, technological, political and social conditions. Gesell's narrower claim was that the ability to retain money at comparatively little cost creates an additional monetary influence across each of these areas.
 
-
+<br>
 
 ## Effects on investment and productive capital
 
-
+<br>
 
 **Interest establishes an investment threshold**
 
@@ -36,7 +36,7 @@ Money itself should not be confused with an interest-bearing financial asset. Ph
 
 Gesell nevertheless believed that the liquidity of money provides the foundation for basic interest. The owner's ability to retain money establishes the conditions under which a return can be demanded before liquidity is surrendered. That return then becomes part of the benchmark against which productive investments are assessed.
 
-
+<br>
 
 **Reduced capital formation**
 
@@ -54,7 +54,7 @@ If basic interest were absent, the financial threshold might be lower. Some proj
 
 This would not mean investment would continue without limit. Risk, resource scarcity, expected demand, labour availability and depreciation would still constrain capital formation. The narrower claim is that removing basic interest would allow investment to continue beyond the point at which it presently stops.
 
-
+<br>
 
 **The scarcity of productive capital can become self-perpetuating**
 
@@ -75,11 +75,11 @@ This is a theoretical tendency rather than an uncontested economic law. Returns 
 
 Gesell's specific contention was that basic monetary interest creates a floor beneath which expected returns on newly created productive assets cannot ordinarily fall without discouraging further private investment.
 
-
+<br>
 
 ## Effects on labour
 
-
+<br>
 
 **Labour demand**
 
@@ -93,7 +93,7 @@ Productive investment may nevertheless support employment indirectly by expandin
 
 Gesell therefore associated restricted capital formation with lower employment and productivity than might otherwise have existed.
 
-
+<br>
 
 **Labour bargaining power**
 
@@ -109,7 +109,7 @@ In this qualified sense, Gesell associated restricted capital formation and mone
 
 Other factors, including labour law, trade unions, skills, education, technology and market concentration, also influence wages and bargaining power. Gesell's argument concerns the additional effect of a monetary system in which access to purchasing power can be withheld.
 
-
+<br>
 
 **Effects on production, competition and real prices**
 
@@ -125,11 +125,11 @@ Gesell's argument is therefore strongest when stated conditionally: to the exten
 
 The benefit of greater capital formation would not necessarily appear as a fall in the overall nominal price level. If monetary policy kept average prices stable, the benefits might instead appear as higher real wages, increased output, improved products, shorter working hours and lower relative prices in the affected industries.
 
-
+<br>
 
 ## Effects on monetary circulation
 
-
+<br>
 
 **Velocity depends on confidence and expectations**
 
@@ -145,7 +145,7 @@ During prosperous periods, households and businesses may feel secure enough to s
 
 The same nominal quantity of money can consequently support very different levels of economic activity at different times.
 
-
+<br>
 
 **Financial intermediation does not guarantee circulation**
 
@@ -155,7 +155,7 @@ However, financial intermediation does not guarantee that this will happen. Bank
 
 Gesell's criticism was that the circulation of conventional money depends on the changing confidence and preferences of successive holders. The quantity of money can remain unchanged while its contribution to current expenditure varies substantially.
 
-
+<br>
 
 **Effects on aggregate demand**
 
@@ -173,7 +173,7 @@ High and unpredictable inflation can eventually undermine economic activity by d
 
 The broader Gesellian criticism is that conventional money makes current demand unusually sensitive to expectations about future purchasing power.
 
-
+<br>
 
 **Deflation and monetary retention**
 
@@ -200,7 +200,7 @@ The strength of the effect depends on whether the decline is expected to continu
 
 Gesell's argument concerns the additional incentive deflation creates to retain money, not an absolute cessation of exchange.
 
-
+<br>
 
 **Economic crises and cumulative contraction**
 
@@ -233,11 +233,11 @@ Economic crises can also be caused or worsened by supply disruptions, excessive 
 
 The Gesellian claim is not that storable money is the sole cause of every crisis. It is that widespread monetary retention can allow an initial shock to become a broader contraction of circulation, demand and employment.
 
-
+<br>
 
 ## Distributional consequences
 
-
+<br>
 
 **Interest and the transfer of income**
 
@@ -255,7 +255,7 @@ Nevertheless, ownership of net interest-bearing assets is generally concentrated
 
 Gesell's structural claim was that basic interest tends to favour participants who possess more financial assets than debt.
 
-
+<br>
 
 **Cumulative inequality**
 
@@ -279,7 +279,7 @@ In Gesell's account, the monetary system can therefore transform an initial ineq
 
 This tendency is affected by taxation, inheritance rules, public services, labour institutions and patterns of ownership. Basic interest is not the only cause of inequality, but Gesell regarded it as an important reinforcing mechanism.
 
-
+<br>
 
 **Political consequences**
 
@@ -293,7 +293,7 @@ Concentrated economic resources can also be converted into political influence t
 
 These political effects are not caused by monetary storability alone. They can nevertheless reinforce the economic inequalities associated with concentrated financial wealth and basic interest.
 
-
+<br>
 
 **Why legal restrictions on interest are insufficient**
 
@@ -309,7 +309,7 @@ Gesell's narrower point was that regulating the visible interest rate does not c
 
 Interest-rate controls can regulate lending practices without eliminating the incentive to withhold money.
 
-
+<br>
 
 **Why creating more money is insufficient**
 

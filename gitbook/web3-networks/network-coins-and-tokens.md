@@ -14,7 +14,7 @@ A **token** is created and managed on top of the network. Its rules are normally
 
 Both network coins and fungible tokens can be transferred, exchanged, held as assets and potentially adopted as money. However, their relationship with the underlying network gives them different properties and responsibilities.
 
-
+<br>
 
 ## Network coins
 
@@ -30,7 +30,7 @@ The coin may also be involved in governance. Holdings, staking participation, fe
 
 These functions create a direct relationship between demand for the network and demand for its native coin. As more people submit transactions or participate in network activity, the need to obtain and use the coin may increase.
 
-
+<br>
 
 ## Tokens
 
@@ -44,7 +44,7 @@ Unlike the network coin, a token is not normally required for the core network t
 
 A single network can support a large number of tokens, each with different rules, purposes and governing communities. This allows different groups to use the same shared infrastructure without adopting the same asset or monetary policy.
 
-
+<br>
 
 ## Native and application-level assets
 
@@ -60,7 +60,7 @@ The separation also reduces the impact of an individual token's failure. A badly
 
 By contrast, a serious failure involving the network coin can affect node compensation, transaction processing, consensus and every application relying on the network.
 
-
+<br>
 
 ## Fungible and non-fungible tokens
 
@@ -72,7 +72,7 @@ A non-fungible token represents something individually distinguishable. Its iden
 
 The monetary analysis in this documentation is primarily concerned with network coins and fungible tokens. Fungibility allows an asset to be divided, counted and exchanged in standard units, making it more suitable for use as money, financial liquidity or collateral.
 
-
+<br>
 
 ## Tokens as representations of assets
 
@@ -86,7 +86,7 @@ The reliability of an externally backed token depends on more than the security 
 
 The network verifies the transfer of the token, but it cannot independently guarantee that an external custodian is holding the promised asset unless reliable information about that asset is made available.
 
-
+<br>
 
 ## Stablecoins
 
@@ -102,7 +102,7 @@ Stablecoins can adopt different methods for maintaining their value. Some depend
 
 Whatever method is used, the token's stability is distinct from the security of the underlying network. A network can continue operating correctly even if a stablecoin loses its intended value.
 
-
+<br>
 
 ## Network coins and tokens as money
 
@@ -118,7 +118,7 @@ A network coin has some built-in demand because of its connection to network ope
 
 This gives the two assets different starting positions even when their supply and demurrage policies are otherwise similar.
 
-
+<br>
 
 ## Acceptance and awareness
 
@@ -134,7 +134,7 @@ A token can still achieve broad acceptance, particularly when it is connected to
 
 The network coin may therefore have more general awareness than an individual token, while tokens may achieve stronger acceptance within particular communities or use cases.
 
-
+<br>
 
 ## Demand
 
@@ -148,7 +148,7 @@ Demand for a token is not equally guaranteed. Users can choose whether to adopt 
 
 A token may develop strong demand through stable value, asset backing, application use or community acceptance. However, that demand depends on the continued relevance and reliability of the token rather than on a protocol-level requirement.
 
-
+<br>
 
 ## Competition
 
@@ -164,7 +164,7 @@ This lowers the cost of experimentation but increases continuing competition. A 
 
 Competition can also occur for reasons unrelated to technical design. People may choose a token because it reflects their values, belongs to their community or is accepted by the applications and businesses they use.
 
-
+<br>
 
 ## Governance
 
@@ -182,7 +182,7 @@ This flexibility introduces its own risks. A small group may gain control over t
 
 Tokens can also be designed with fixed or immutable rules. This increases predictability but reduces the ability to respond to changing circumstances.
 
-
+<br>
 
 ## Implementation flexibility
 
@@ -198,7 +198,7 @@ A token can be created for a particular country, city, online community or game.
 
 This makes tokens more suitable for context-specific monetary experiments. If an experiment fails, users can move to another token without necessarily abandoning the underlying network.
 
-
+<br>
 
 ## Predictability
 
@@ -212,7 +212,7 @@ Flexibility and predictability can therefore pull in different directions. The a
 
 The appropriate balance depends on the purpose and scale of the token.
 
-
+<br>
 
 ## Price stability
 
@@ -228,7 +228,7 @@ This does not make price stability simple, but it reduces the range of condition
 
 Some tokens, including stablecoins, connect their value to existing fiat currencies or assets. Others can use their own supply policies. The network coin does not need to adopt the same approach because it does not necessarily need to become the primary medium of exchange.
 
-
+<br>
 
 ## Financial collateral and liquidity
 
@@ -244,7 +244,7 @@ Tokens can also become important forms of liquidity and collateral. A widely acc
 
 The reliability of each asset depends on its design and adoption. A network coin is exposed to network-level risks, while tokens may introduce contract, governance, backing or application-level risks.
 
-
+<br>
 
 ## Failure and systemic importance
 
@@ -258,7 +258,7 @@ This separation is valuable because it allows monetary and financial experimenta
 
 However, a token can become systemically important within a particular application or community. If many people depend on it as money or collateral, its failure can still cause substantial economic harm even though the underlying ledger continues operating.
 
-
+<br>
 
 ## Coexistence within one network
 
@@ -274,7 +274,7 @@ A person may use several forms of money without interacting directly with the co
 
 The existence of multiple tokens therefore does not eliminate the need for a network coin, and the existence of a network coin does not prevent communities from creating other forms of money.
 
-
+<br>
 
 ## Demurrage and relative desirability
 

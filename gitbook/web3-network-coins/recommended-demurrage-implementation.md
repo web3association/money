@@ -12,7 +12,7 @@ The recommended initial design is a fixed-supply network coin with a periodic pe
 
 This should be treated as an initial monetary design rather than a permanent configuration. Rates and incentives should begin conservatively and change only in response to sustained evidence.
 
-
+<br>
 
 ## Core mechanism
 
@@ -28,7 +28,7 @@ The charge should:
 
 No organisation or address category should receive an automatic exemption. Any reduced rate should result from a verifiable network function rather than the identity of the holder or the type of account used.
 
-
+<br>
 
 ## Treasury collection and initial supply
 
@@ -45,7 +45,7 @@ Node compensation should reflect measurable work and resources, such as availabi
 
 Funding should normally be released against milestones or observable contributions. If the treasury persistently collects more than it can allocate productively, the demurrage rate should be reconsidered rather than allowing a large inactive treasury balance to accumulate.
 
-
+<br>
 
 ## Base and reduced rates
 
@@ -65,7 +65,7 @@ Reduced rates should not normally be zero. Qualifying positions may also generat
 
 The difference between the base and reduced rates should be meaningful but not so large that users are effectively compelled to enter financial protocols. A participant should remain able to retain a directly accessible balance and pay the base rate.
 
-
+<br>
 
 ## Qualification rules
 
@@ -88,7 +88,7 @@ Where one position performs several functions, reductions should not be added to
 
 Multi-asset lending, stablecoin issuance, collateralised debt positions, derivatives and synthetic assets may use the network coin, but should not initially receive protocol-level reductions. Additional categories should be introduced only when they demonstrate a direct, broadly shared and verifiable network benefit.
 
-
+<br>
 
 ## Transaction fees
 
@@ -96,7 +96,7 @@ Demurrage income should provide the base funding for network operation. Transact
 
 Fees should be set near the minimum required to prevent excessive resource consumption. They should not be expected to fund the entire operating budget. If another reliable and inclusive anti-spam mechanism becomes available, fees may be reduced further.
 
-
+<br>
 
 ## Initial rate and rollout
 
@@ -114,7 +114,7 @@ As the network matures, the rate may be adjusted in relation to low-risk staking
 
 Transitions should depend on network conditions rather than fixed dates. Relevant conditions include application use, liquidity, staking participation, node decentralisation, ownership distribution and the treasury's ability to use collected income effectively.
 
-
+<br>
 
 ## Governance and adjustment
 
@@ -133,7 +133,7 @@ Founding entities may have limited authority during the earliest phase, but that
 
 Published indicators should inform decisions rather than change rates automatically. Automatic adjustment should not be introduced until the network has reliable, manipulation-resistant data and sufficient operational evidence.
 
-
+<br>
 
 ## Monitoring
 
@@ -152,7 +152,7 @@ The network should assess the implementation using longer-term trends in:
 
 No single measure should trigger a policy change. Adjustments should reflect sustained conditions across several indicators.
 
-
+<br>
 
 ## Supply-policy review
 
@@ -160,7 +160,7 @@ The total supply should remain fixed initially. Persistent appreciation should f
 
 A modest and predictable expansionary policy should be considered only if appreciation persistently disrupts network-coin access, lending, liquidity or collateral use. Elastic supply should not be introduced unless its inputs and adjustment mechanisms are sufficiently reliable for a mission-critical protocol.
 
-
+<br>
 
 ## Initial configuration
 

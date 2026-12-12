@@ -12,13 +12,13 @@ Before looking at how exchange works on these networks, it helps to be clear abo
 
 Web3 describes a stage in the development of the internet. It is easiest to understand alongside the stages that came before it, which are often summarised as read, read and write, and read, write and own.
 
-
+<br>
 
 ## Web 1.0: read
 
 Web 1.0 was the first version of the World Wide Web, prominent from around 1991 to 2004. Most websites were static pages, such as personal homepages and small business sites made up of text and images. People mainly used the web to find and read information, and most users consumed content rather than producing it.
 
-
+<br>
 
 ## Web 2.0: read and write
 
@@ -26,7 +26,7 @@ Web 2.0 was the second stage of the web. It was characterised by user-generated 
 
 Web 2.0 made it easy for anyone to publish and take part online. However, the platforms hosting this activity also held the content, the data and the records of transactions. Control consolidated in a small number of large technology companies, giving them growing influence over what people could publish, how their data was used and who could access particular services.
 
-
+<br>
 
 ## Web3: read, write and own
 
@@ -38,7 +38,7 @@ This allows people to hold and transfer digital assets directly, rather than hol
 
 The term Web3 was coined in 2014 by Gavin Wood, a co-founder of Ethereum. It is sometimes written as Web 3.0, although that name has also been used for other ideas, such as the semantic web. This resource uses Web3 only in the sense described here.
 
-
+<br>
 
 ## Common characteristics
 
@@ -52,7 +52,7 @@ Web3 networks and the services built on them usually share several characteristi
 
 These are aims rather than guarantees. Networks differ in how decentralised and open they are, and many people still reach them through exchanges, wallet providers and other companies. Direct ownership also brings responsibility: a lost credential or a mistaken transaction may not be recoverable. Later pages look at these trade-offs in more detail.
 
-
+<br>
 
 ## What is a Web3 network?
 
@@ -60,7 +60,7 @@ A Web3 network is a digital system in which many independent computers keep a sh
 
 Bitcoin, launched in 2009, was the first widely used network of this kind and was designed mainly to transfer its own coin. Ethereum, launched in 2015, added general-purpose programs known as smart contracts, which made it possible to create tokens and applications on top of the network. Much of this resource assumes a programmable network of this kind, since tokens and smart contracts depend on it.
 
-
+<br>
 
 ## Building blocks
 
@@ -77,7 +77,7 @@ The diagram below shows how these parts fit together. The infrastructure and the
 
 <figure><img src="../.gitbook/assets/web3-network-layers.svg" alt="Diagram of the layers of a Web3 network. Network infrastructure and the network coin form the protocol level, which is simple, predictable and mission critical. Tokens and applications form the application level, which is flexible, community governed and keeps failures contained."><figcaption></figcaption></figure>
 
-
+<br>
 
 ## A simple example
 
@@ -87,7 +87,7 @@ Nodes check that Alice controls the coins and has not already spent them. The ne
 
 No bank or payment company keeps the definitive record of the transfer. The record is kept and checked by the network as a whole.
 
-
+<br>
 
 ## Why Web3 networks matter for money
 

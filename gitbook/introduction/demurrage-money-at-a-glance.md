@@ -12,7 +12,7 @@ The charge is presented as necessary, not optional. Without it, money and networ
 
 This page sets out the argument in brief and the main proposals that follow from it. For how each claim can be tested, see what the evidence establishes and what remains uncertain; for how a network could introduce the charge safely, see [how to pilot, review and stop a holding charge](../web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md).
 
-
+<br>
 
 ## The argument
 
@@ -26,7 +26,7 @@ This page sets out the argument in brief and the main proposals that follow from
 
 One distinction runs through the whole resource: money being a [store of value](../money/store-of-value-storability-saving-and-hoarding.md) is not the same as money having low-cost storability. Money can keep its purchasing power over time while still costing something to hold idle.
 
-
+<br>
 
 ## The main proposals
 

@@ -8,7 +8,7 @@ description: >-
 
 A pilot should answer whether a holding charge can pay for a useful service at an acceptable cost to its users. Begin with one network function, a published budget and a fixed review date. The following is an illustrative trial design.
 
-
+<br>
 
 ## Set the baseline and announce the terms
 
@@ -16,13 +16,13 @@ For one quarter under the existing fee system, record transaction count, average
 
 Before launch, publish the pilot rate, maximum increase, reduced-rate eligibility, start and end dates, and how accrued charges will settle. Tell holders how to exit, what happens to locked balances and who can pause collection. Retain a reserve sufficient to pay operators through the review and wind-down period.
 
-
+<br>
 
 ## Watch costs and participation together
 
 Each month publish actual charges, fees, treasury spending, the value of remaining reserves, operator retention, failed withdrawals and complaints. Check whether merchants holding working balances or users without access to qualifying lending positions bear more of the cost. Compare with the baseline and record unrelated changes in prices or network activity.
 
-
+<br>
 
 ## Respond to a funding or access failure
 
@@ -30,7 +30,7 @@ Suppose operators cost £10,000 per year. Receipts remain at 10,000 coins per ye
 
 A trial charter could require the treasury to call a public review after two consecutive monthly shortfalls, and allow an independent oversight group to pause collection immediately if balances are charged incorrectly. Publish the evidence and record the authorising vote. Resumption or a rate increase requires a scheduled governance decision after notice to holders.
 
-
+<br>
 
 ## Decide whether to continue
 

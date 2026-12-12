@@ -14,7 +14,7 @@ The network must consider these effects alongside demurrage. Demurrage changes t
 
 A network can impose demurrage while maintaining a fixed, expansionary, contractionary or elastic supply.
 
-
+<br>
 
 ## Supply and circulation
 
@@ -28,7 +28,7 @@ Demurrage addresses this distinction by applying a cost to possession. It encour
 
 A network can therefore use supply policy to influence the number of units and demurrage to influence the incentive to retain those units.
 
-
+<br>
 
 ## Price and purchasing power
 
@@ -42,7 +42,7 @@ External conditions can also influence the price. Changes in national economies,
 
 Supply policy is therefore only one influence on purchasing power.
 
-
+<br>
 
 ## Why price stability matters
 
@@ -56,7 +56,7 @@ Volatility can also discourage use. If participants expect rapid appreciation, t
 
 Stable prices therefore support the medium-of-exchange and store-of-value functions examined in the money section.
 
-
+<br>
 
 ## The network coin does not need to be the primary medium of exchange
 
@@ -72,7 +72,7 @@ Rapid price changes make these functions less predictable. Operators may not kno
 
 The appropriate goal is therefore not necessarily perfect price stability. It is to avoid changes severe enough to weaken the coin's operational and financial usefulness.
 
-
+<br>
 
 ## Demurrage and supply policy
 
@@ -90,7 +90,7 @@ Combining both effects into one mechanism can make policy harder to interpret. I
 
 Transferring collected coins to a treasury preserves a clearer distinction. Demurrage influences retention, while a separate policy governs the total supply.
 
-
+<br>
 
 ## Contractionary supply
 
@@ -106,7 +106,7 @@ However, contraction directly conflicts with the objective of keeping the coin a
 
 High divisibility prevents the network from literally running out of usable denominations, but divisibility does not solve every economic problem. Users must still acquire the coin from existing holders, and expectations of appreciation may cause those holders to wait.
 
-
+<br>
 
 **Contraction and storage incentives**
 
@@ -122,7 +122,7 @@ The network could increase the demurrage rate to restore balance, but this creat
 
 A contractionary supply is therefore not the simplest way to support circulation.
 
-
+<br>
 
 **Contraction and debt**
 
@@ -136,7 +136,7 @@ Interest rates can adjust to some expected price change, but accurately predicti
 
 A contractionary network coin may therefore be less suitable for lending and long-term contractual obligations.
 
-
+<br>
 
 **Governing contraction**
 
@@ -150,7 +150,7 @@ This adds complexity to a global and mission-critical system. The network alread
 
 For these reasons, contraction offers few advantages that cannot also be pursued through a fixed supply combined with demurrage.
 
-
+<br>
 
 ## Fixed supply
 
@@ -164,7 +164,7 @@ This predictability reduces governance and implementation risk. Participants can
 
 For a global network, simplicity is particularly valuable. A failure in the native coin's monetary policy could affect every application.
 
-
+<br>
 
 **Fixed supply and purchasing power**
 
@@ -182,7 +182,7 @@ Demurrage can counteract this incentive. If the coin appreciates by less than th
 
 If appreciation exceeds the charge, holding may remain profitable. The network would then need to accept some retention, increase the demurrage rate or consider a limited supply expansion.
 
-
+<br>
 
 **Fixed supply and financial use**
 
@@ -196,7 +196,7 @@ Gradual appreciation may be manageable, but rapid changes increase volatility an
 
 The network coin does not need perfect stability, but excessive appreciation can weaken the secondary functions intended to create long-term demand.
 
-
+<br>
 
 **Fixed supply as a starting point**
 
@@ -208,7 +208,7 @@ A fixed policy allows the network to observe how demand develops while concentra
 
 If appreciation later becomes persistently disruptive, the community can consider an expansionary or elastic policy. Such a change should require strong evidence that the benefits exceed the additional risks.
 
-
+<br>
 
 ## Expansionary supply
 
@@ -224,7 +224,7 @@ For example, if network demand grows persistently while supply remains fixed, pr
 
 This can improve its suitability for lending, liquidity and collateral.
 
-
+<br>
 
 **Expansion and network growth**
 
@@ -238,7 +238,7 @@ This may provide a compromise between fixed supply and full price targeting. The
 
 The appropriate rate would depend on network growth, which cannot be known with certainty in advance.
 
-
+<br>
 
 **Expansion and treasury income**
 
@@ -254,7 +254,7 @@ If funded work increases the usefulness of the network faster than supply expand
 
 The quality of the funding process is therefore central to the potential effectiveness of expansionary issuance.
 
-
+<br>
 
 **Expansion and demurrage**
 
@@ -268,7 +268,7 @@ If expansion is used primarily to moderate appreciation rather than deliberately
 
 Demurrage can then address low-cost storability directly, while expansion limits persistent scarcity-driven price increases.
 
-
+<br>
 
 **Risks of expansion**
 
@@ -282,7 +282,7 @@ Expansion can also reward politically influential groups if the distribution of 
 
 A fixed expansion rate avoids some discretion but cannot respond to periods of contraction. A variable rate is more responsive but introduces greater governance complexity.
 
-
+<br>
 
 **Fixed-rate expansion**
 
@@ -296,7 +296,7 @@ A conservative rate that remains below expected long-term demand growth can redu
 
 Fixed-rate expansion therefore offers moderate flexibility without attempting precise price stability.
 
-
+<br>
 
 ## Elastic supply
 
@@ -310,7 +310,7 @@ This could improve the coin's use in transaction fees, lending, exchange liquidi
 
 The difficulty is determining how much demand has changed and how supply should respond.
 
-
+<br>
 
 **Global economic complexity**
 
@@ -324,7 +324,7 @@ At best, an elastic policy can respond to an aggregated or average measure of de
 
 This is one reason tokens are more suitable for community-specific monetary systems. They can respond to narrower economic conditions without requiring the native coin to manage the entire global economy.
 
-
+<br>
 
 **Measuring economic demand**
 
@@ -338,7 +338,7 @@ A mechanism depending on one data source is particularly vulnerable. Participant
 
 Using several measures can reduce dependence on one signal, but it also makes the mechanism more complex and difficult to verify.
 
-
+<br>
 
 **Transaction data**
 
@@ -356,7 +356,7 @@ The network could make manipulation more expensive by ensuring that the possible
 
 This would reduce the attack incentive but also make the policy respond slowly to genuine growth.
 
-
+<br>
 
 **Network-coin price**
 
@@ -374,7 +374,7 @@ Oracle failure or manipulation could then influence the coin supply. Because the
 
 Price data can contribute to analysis, but relying on it as the sole automatic input is dangerous.
 
-
+<br>
 
 **Financial metrics**
 
@@ -388,7 +388,7 @@ A supply adjustment may also be the wrong response. A decline in liquidity might
 
 Financial metrics can support governance and analysis, but using them to control supply automatically requires careful protection against manipulation.
 
-
+<br>
 
 **Active users**
 
@@ -398,7 +398,7 @@ An increase in active users also does not necessarily produce a proportional inc
 
 Active-user estimates can provide context but should not independently determine monetary expansion or contraction.
 
-
+<br>
 
 **Wider economic data**
 
@@ -412,7 +412,7 @@ The institutions selecting and maintaining the data could gain substantial influ
 
 Using external economic data therefore introduces governance and security dependencies that conflict with the goal of a simple, independently verifiable protocol.
 
-
+<br>
 
 **Governance complexity**
 
@@ -428,7 +428,7 @@ Global participation makes decisions slow and difficult, while delegation to a s
 
 A governance-based elastic policy can avoid some automatic manipulation but introduces discretion and conflicts of interest.
 
-
+<br>
 
 **Implementation risk**
 
@@ -442,7 +442,7 @@ Complexity increases the number of assumptions and possible failure points. A po
 
 An elastic policy should therefore be adopted only when its inputs and rules can operate with the reliability required of a mission-critical system.
 
-
+<br>
 
 ## Price stability versus protocol stability
 
@@ -456,7 +456,7 @@ Protocol stability should therefore take priority over precise price targeting. 
 
 This supports beginning with a simpler supply policy and accepting a degree of appreciation or depreciation.
 
-
+<br>
 
 ## Reducing short-term volatility
 
@@ -472,7 +472,7 @@ However, lock-up can reduce the number of coins holders can sell in response to 
 
 Liquidity incentives can reduce some forms of volatility, but they do not replace an appropriate supply and demand policy.
 
-
+<br>
 
 ## Demurrage and appreciation
 
@@ -488,7 +488,7 @@ The relationship is difficult to manage precisely because future appreciation ca
 
 The network should examine longer-term trends rather than attempt to offset every short-term price change through the carrying charge.
 
-
+<br>
 
 ## Demurrage and inflation
 
@@ -502,7 +502,7 @@ A network using demurrage does not need to target continuing inflation merely to
 
 Expansion is more appropriately used to accommodate persistent demand growth or fund justified network expenditure rather than as a substitute for demurrage.
 
-
+<br>
 
 ## Selecting a starting policy
 
@@ -516,7 +516,7 @@ If the coin appreciates gradually, the carrying charge can capture part of the r
 
 If appreciation becomes rapid enough to disrupt lending, liquidity and network access, a modest expansionary policy may become appropriate.
 
-
+<br>
 
 ## Moving towards expansion
 
@@ -530,7 +530,7 @@ The network would then govern two economic parameters: the supply-expansion rate
 
 Expansion should be introduced only when the problem created by fixed-supply appreciation is more significant than the additional complexity that the supply mechanism will introduce.
 
-
+<br>
 
 ## Moving towards elasticity
 
@@ -544,7 +544,7 @@ However, an elastic policy should not be adopted merely because it appears econo
 
 Until that threshold is met, accepting moderate price changes is safer than introducing a fragile stabilisation mechanism.
 
-
+<br>
 
 ## A staged approach
 

@@ -19,7 +19,7 @@ Money placed in an interest-bearing arrangement can behave in the opposite way. 
 
 Before evaluating different theories of interest, it is necessary to define the term more precisely.
 
-
+<br>
 
 ## The components of an interest rate
 
@@ -34,7 +34,7 @@ For the purposes of this analysis, an observed lending rate can be divided into 
 
 Gesell's objection concerned the first component. He did not argue that lenders should receive no compensation for the risk of loss, changes in purchasing power, administration or genuine financial services.
 
-
+<br>
 
 ## Basic or risk-free interest
 
@@ -46,7 +46,7 @@ A government that borrows in a currency it issues is generally less exposed to i
 
 For Gesell, this underlying return reflects the ability of money to command payment when its owner gives up liquidity. He referred to the monetary advantage from which it arises as basic or primeval interest.
 
-
+<br>
 
 ## Risk premium
 
@@ -58,7 +58,7 @@ The risk premium does not arise merely from the nature of money. It reflects the
 
 Even if basic interest disappeared, lenders could still require compensation for genuine credit risk. A loan to a less creditworthy borrower would still justify a higher payment than a loan with little or no risk of default.
 
-
+<br>
 
 ## Expected inflation or deflation
 
@@ -74,7 +74,7 @@ If a loan has a nominal rate of 8 per cent and inflation over the same period is
 
 This inflation or deflation component does not represent basic interest in Gesell's narrow definition. It compensates for an expected change in the value of the monetary unit during the loan.
 
-
+<br>
 
 ## Administrative costs
 
@@ -84,7 +84,7 @@ The people and systems performing these activities must be funded. Part of the r
 
 These costs do not arise from the ability of money itself to generate a return. They are payments for labour, infrastructure and services.
 
-
+<br>
 
 ## Interest in the narrow sense
 
@@ -96,7 +96,7 @@ This distinction is important. The statement that basic interest might disappear
 
 The question addressed by Gesell's theory is narrower: why can an owner of comparatively secure and liquid money expect a return simply for surrendering control of it for a period?
 
-
+<br>
 
 ## Theories of interest
 
@@ -104,7 +104,7 @@ Interest has existed in different forms for thousands of years. Economists, phil
 
 There is no single theory that has been accepted in every period or school of economic thought. The principal explanations considered here are abstinence theory, fructification theory, productivity theory, time-preference theory, the real theory of interest and Gesell's monetary theory of interest.
 
-
+<br>
 
 ## Abstinence theory
 
@@ -120,7 +120,7 @@ Even gold, which is resistant to physical decay, may require security, storage a
 
 From Gesell's perspective, postponing consumption does not by itself explain why the owner of money should receive a positive return. It explains why resources might become available for future use, but it does not establish why the act of waiting must necessarily be rewarded.
 
-
+<br>
 
 ## Fructification theory
 
@@ -136,7 +136,7 @@ He also argued that fructification could not be the sole cause of interest becau
 
 The productive forces of nature may influence the returns available in an economy, but Gesell did not consider them the foundational cause of monetary interest.
 
-
+<br>
 
 ## Productivity theory
 
@@ -154,7 +154,7 @@ Which participant benefits more depends on the circumstances. Productivity may j
 
 Productive business arrangements could also take the form of shared ownership or profit-sharing rather than a predetermined monetary payment. The productivity of capital therefore does not, by itself, explain the existence of basic interest on money.
 
-
+<br>
 
 ## Time-preference theory
 
@@ -172,7 +172,7 @@ This would represent negative rather than positive time preference. The person v
 
 Gesell therefore argued that human preferences vary and cannot provide a complete explanation for a persistent, economy-wide rate of basic interest.
 
-
+<br>
 
 ## The real theory of interest
 
@@ -186,7 +186,7 @@ Gesell rejected this approach because he did not accept either productivity or t
 
 His alternative was to locate the cause of basic interest in the characteristics of money itself.
 
-
+<br>
 
 ## Gesell's monetary theory of interest
 
@@ -210,7 +210,7 @@ Gesell referred to the resulting return as a tribute that money can demand from 
 
 Under this theory, basic interest measures the bargaining advantage that the monetary system gives to the holder of low-cost storable money.
 
-
+<br>
 
 ## Compound interest
 
@@ -237,7 +237,7 @@ Financial claims can continue compounding mathematically even when the underlyin
 
 Gesell regarded this tendency as artificial rather than natural because it arises from monetary and contractual arrangements created by society.
 
-
+<br>
 
 ## Money creation through bank lending
 
@@ -256,7 +256,7 @@ Banks do not create money without limits. Their lending is constrained by factor
 
 Nevertheless, bank lending remains a principal mechanism through which the quantity of deposit money expands and contracts.
 
-
+<br>
 
 ## Interest and the demand for continued income
 
@@ -270,7 +270,7 @@ Gesellian analysis places particular emphasis on this relationship. If money hol
 
 When debt and interest-bearing financial claims grow more quickly than the income available to service them, defaults, restructuring, inflation or further credit expansion may follow.
 
-
+<br>
 
 ## Growth of debt
 
@@ -288,7 +288,7 @@ Gesellian scholars argue that the structure of debt-based money creation and com
 
 Under this interpretation, rising debt is not simply the consequence of personal irresponsibility. It also reflects the institutional relationship between money creation, lending and interest-bearing obligations.
 
-
+<br>
 
 ## Interest and the growth imperative
 

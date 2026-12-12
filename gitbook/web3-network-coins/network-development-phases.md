@@ -18,7 +18,7 @@ These stages can be described as the genesis phase, the growth phase and the dis
 
 The framework illustrates how the balance between investment, storage, circulation and demurrage can change over time.
 
-
+<br>
 
 ## Genesis phase
 
@@ -30,7 +30,7 @@ The network needs enough funding to operate while its internal economy is being 
 
 A genesis allocation can provide the initial resources required to begin this process.
 
-
+<br>
 
 **Genesis allocation**
 
@@ -46,7 +46,7 @@ The effectiveness of this arrangement depends on the coin having enough demand a
 
 Attracting initial investment therefore increases the practical purchasing power of the genesis treasury.
 
-
+<br>
 
 **Founding entities**
 
@@ -60,7 +60,7 @@ Founding entities benefit from a coin with sufficient demand because a higher ma
 
 However, they also need to avoid excessive control. If a small number of founding organisations control most of the supply, node operation, development and governance, the network may be decentralised in name but not in practice.
 
-
+<br>
 
 **Contributors**
 
@@ -76,7 +76,7 @@ The early funding process also establishes expectations for later treasury gover
 
 Founding entities and contributors therefore need to demonstrate that ecosystem funding can produce useful and observable outcomes.
 
-
+<br>
 
 **Community members and investors**
 
@@ -92,7 +92,7 @@ Potential appreciation compensates participants for taking this risk. A network 
 
 This creates a case for delaying demurrage or beginning with a low rate during the genesis phase.
 
-
+<br>
 
 **Coin storage during the genesis phase**
 
@@ -108,7 +108,7 @@ However, early storage creates a risk of persistent ownership concentration. Par
 
 The initial allocation and any staking rewards should be designed with this long-term effect in mind. A later demurrage charge can counteract concentration, but it cannot guarantee that every initial imbalance will disappear.
 
-
+<br>
 
 **Coin usage during the genesis phase**
 
@@ -122,7 +122,7 @@ Usage should nevertheless begin expanding beyond speculative trading. The networ
 
 If practical use does not emerge, the market value may remain dependent on expectations of future appreciation rather than current utility.
 
-
+<br>
 
 **Funding during the genesis phase**
 
@@ -136,7 +136,7 @@ Genesis funding can support open-source and public infrastructure that private i
 
 The network should use this period to test how initiatives are evaluated, monitored and funded. These processes will become more important if demurrage later produces continuing treasury income.
 
-
+<br>
 
 **Conditions for leaving the genesis phase**
 
@@ -150,7 +150,7 @@ Recurring network costs become more visible as the initial allocation is spent. 
 
 The network can then consider introducing or increasing demurrage to generate continuing income and encourage more productive coin use.
 
-
+<br>
 
 ## Growth phase
 
@@ -162,7 +162,7 @@ The network still needs investment, but its focus begins shifting from proving t
 
 This is the phase in which introducing a network-coin carrying charge becomes more practical.
 
-
+<br>
 
 **Introducing demurrage**
 
@@ -176,7 +176,7 @@ The appropriate timing depends on the availability of alternatives to idle stora
 
 The carrying charge can then redirect behaviour towards existing productive uses rather than merely pushing holders out of the asset.
 
-
+<br>
 
 **Growth-phase treasury income**
 
@@ -192,7 +192,7 @@ A recurring income stream creates pressure to maintain a funding process capable
 
 The sustainable charge depends partly on the return generated through treasury expenditure.
 
-
+<br>
 
 **Founding entities during growth**
 
@@ -206,7 +206,7 @@ Founding organisations may initially retain authority to moderate funding and pr
 
 However, permanent dependence on the founding entities would create a central point of control. Their stewardship should gradually become accountable to and replaceable by the wider community.
 
-
+<br>
 
 **Contributors during growth**
 
@@ -222,7 +222,7 @@ The funding process should allow contributors to move between initiatives rather
 
 The quality of contributor selection and evaluation becomes a major determinant of network growth.
 
-
+<br>
 
 **Community members during growth**
 
@@ -236,7 +236,7 @@ This is not necessarily undesirable while the network is still attracting capita
 
 However, the network should monitor whether ownership concentration is becoming more severe. The carrying charge may need to rise gradually as growth stabilises and the coin becomes more widely required.
 
-
+<br>
 
 **Coin storage during growth**
 
@@ -250,7 +250,7 @@ Differentiated demurrage rates can encourage productive commitment. Idle balance
 
 The network must ensure that reduced rates do not allow holders to avoid demurrage through nominal or artificial activity. A position should provide genuine availability, security or financial utility.
 
-
+<br>
 
 **Coin usage during growth**
 
@@ -264,7 +264,7 @@ The carrying charge is most effective when the ecosystem already offers producti
 
 Growth-phase treasury expenditure and demurrage therefore support one another. Treasury funding creates new uses, and the carrying charge encourages holders to participate in those uses.
 
-
+<br>
 
 **Balancing growth and dispersion**
 
@@ -278,7 +278,7 @@ The balance may change over time. During rapid growth, some net return for holde
 
 The network should not assume that the same rate is appropriate throughout its lifecycle.
 
-
+<br>
 
 **Network effects during growth**
 
@@ -294,7 +294,7 @@ However, the network should not rely on deliberate lock-in. Open-source applicat
 
 The strongest long-term effect comes from genuine efficiency and utility, particularly deep financial liquidity that cannot be reproduced immediately by a new network.
 
-
+<br>
 
 **Conditions for leaving the growth phase**
 
@@ -308,7 +308,7 @@ At this point, the network's priorities shift further from attracting initial ca
 
 The relationship between demurrage and low-risk yield becomes especially important.
 
-
+<br>
 
 ## Dispersion phase
 
@@ -322,7 +322,7 @@ When this occurs, a participant cannot maintain a large balance through low-risk
 
 The result is a gradual tendency for inactive and low-risk balances to decline.
 
-
+<br>
 
 **Nominal balances and purchasing power**
 
@@ -338,7 +338,7 @@ If appreciation consistently exceeds the carrying charge, however, the incentive
 
 The objective is to prevent passive ownership from producing both increasing purchasing power and an increasing share of the total coin supply without corresponding contribution.
 
-
+<br>
 
 **Founding entities at maturity**
 
@@ -352,7 +352,7 @@ The governance structure must be effective enough to manage the demurrage rate, 
 
 This transition is important because a mature network may hold substantial economic and social importance. Its operation cannot remain dependent on the preferences or survival of its original founders.
 
-
+<br>
 
 **Contributors at maturity**
 
@@ -368,7 +368,7 @@ As the network's value grows, even a modest carrying charge may generate signifi
 
 Transparent evaluation and decentralised oversight become increasingly important.
 
-
+<br>
 
 **Community members at maturity**
 
@@ -382,7 +382,7 @@ They may still hold network coins for fees, consensus, collateral and exposure t
 
 The network can use tax reductions to direct coins towards liquidity, lending and security. Community members choose between paying the full cost of inactivity and accepting the opportunities and risks associated with productive use.
 
-
+<br>
 
 **Coin storage at maturity**
 
@@ -398,7 +398,7 @@ This supports circulation and makes more coins available to participants providi
 
 The network should continue allowing working balances. Ordinary users need enough coin for transactions and short-term obligations. A proportional charge ensures that the nominal cost remains small for small balances.
 
-
+<br>
 
 **Productive coin use at maturity**
 
@@ -412,7 +412,7 @@ The network should periodically evaluate whether its incentives still direct coi
 
 Changes should remain infrequent and predictable. Mature users and applications depend on stable rules.
 
-
+<br>
 
 **Treasury expenditure at maturity**
 
@@ -426,7 +426,7 @@ The treasury should not accumulate an ever-growing balance. Collected coins must
 
 The effectiveness and legitimacy of expenditure place a practical limit on the rate the network can sustain.
 
-
+<br>
 
 **The network as a public utility**
 
@@ -440,7 +440,7 @@ Demurrage becomes more important as dependence on the network grows. A coin requ
 
 Broad availability and decentralised ownership support the network's public function. The coin remains valuable, but it does not become the final objective of activity within the ecosystem.
 
-
+<br>
 
 ## Changing priorities over time
 

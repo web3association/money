@@ -16,7 +16,7 @@ Many decentralised financial protocols can use the network coin. However, the ex
 
 Each reduction forgoes demurrage income and directs part of the coin supply towards a particular activity. Incentives should therefore be concentrated on functions that provide clear ecosystem-wide benefits.
 
-
+<br>
 
 ## Financial liquidity objectives
 
@@ -30,7 +30,7 @@ Financial liquidity incentives should satisfy several objectives:
 * **Resist manipulation:** Eligibility should depend on the function provided rather than the technical appearance of a position. If any smart contract qualifies, participants can create contracts that merely store coins. If every token pairing qualifies, participants can create tokens and inactive markets they control. Raw volume and wallet counts do not solve the problem because trades and addresses can be generated artificially. The protocol must distinguish genuine availability and economic activity from nominal deposits designed only to obtain the lower charge.
 * **Avoid excessive fragmentation:** Spreading incentives across many financial protocols divides the available coin supply. If every exchange, lending market, stablecoin, derivative and synthetic-asset protocol receives an incentive, each market may remain shallow. Governance and implementation also become more complex. A focused incentive structure is easier to understand, evaluate and maintain.
 
-
+<br>
 
 ## Network coin charge reductions
 
@@ -51,7 +51,7 @@ This approach does not require the protocol to create additional coins. Instead,
 
 The full rate represents the cost of leaving the coin inactive, while reduced rates recognise productive uses.
 
-
+<br>
 
 ## Token exchange liquidity
 
@@ -76,7 +76,7 @@ A demurrage reduction can encourage holders to supply coins to these markets. Lo
 
 Token exchange liquidity is closely aligned with the purpose of a digital asset network because it improves the creation, access and exchange of assets hosted by that network.
 
-
+<br>
 
 **Token exchange network effects**
 
@@ -88,7 +88,7 @@ A competing network can reproduce the exchange protocol but cannot immediately r
 
 The network coin strengthens this effect when it becomes a common pairing. Its liquidity makes token markets more efficient, while the presence of more token markets increases the usefulness of acquiring and supplying the coin.
 
-
+<br>
 
 **Risks of token exchange incentives**
 
@@ -108,7 +108,7 @@ Protocol fees provide a natural reason to favour genuine markets, but the value 
 
 The network should therefore avoid relying exclusively on token exchange liquidity. Holders should have another way to make their coins available without taking direct exposure to a second asset.
 
-
+<br>
 
 ## Single-asset lending and borrowing
 
@@ -122,7 +122,7 @@ Because the deposited and borrowed asset is the same, the protocol does not need
 
 This avoids the cross-asset liquidation risk found in multi-asset lending. Interest accrual and loan conditions can be measured directly in the network coin. This can provide a simpler way to make the network coin available than lending arrangements that depend on external asset prices.
 
-
+<br>
 
 **Complementing token exchange liquidity**
 
@@ -139,7 +139,7 @@ The two functions are complementary:
 * Both create optional, longer-term demand
 * Both provide a service to other network users
 
-
+<br>
 
 **Balancing exchange and lending incentives**
 
@@ -155,7 +155,7 @@ The network may still want especially deep token exchange liquidity because of i
 
 The objective is not to force all network coins into one protocol. It is to maintain sufficient liquidity across the most useful functions without unnecessarily fragmenting the supply.
 
-
+<br>
 
 **Liquidity positions as collateral**
 
@@ -177,7 +177,7 @@ A borrower therefore cannot safely use the full nominal value of the liquidity p
 
 If a network can incentivise a more productive usage of the network coin it is incentivised to implement that solution. This might involve using the network coin in multiple use cases such as collateral for general contract use and within multiple financial protocols like token exchange and single-asset lending and borrowing.
 
-
+<br>
 
 ## Multi-asset lending and borrowing
 
@@ -201,7 +201,7 @@ These risks may be acceptable for participants who voluntarily use an applicatio
 
 The network coin can still be used by multi-asset lending applications without receiving special treatment. Because of its complexity and reliance on external information, multi-asset lending is less compelling as a target for network-level charge reductions than single-asset lending.
 
-
+<br>
 
 ## Stablecoin collateral
 
@@ -226,7 +226,7 @@ Stablecoin collateral also locks network coins that might otherwise be available
 
 Collateralised stablecoins can be valuable applications, but they do not need privileged treatment at the network level. Their relationship to network access is less direct than token exchange or single-asset lending.
 
-
+<br>
 
 ## Collateralised debt positions
 
@@ -240,7 +240,7 @@ The network coins may also become unavailable for fees, token exchange or lendin
 
 These protocols can operate voluntarily without receiving a network-level incentive. Their usefulness should be demonstrated through user demand rather than assumed by the core protocol.
 
-
+<br>
 
 ## Derivatives
 
@@ -262,7 +262,7 @@ These risks are more appropriately managed at the application level
 
 Participants remain free to use the network coin in derivative protocols, but derivatives are less compelling as a target for protocol-level charge reductions.
 
-
+<br>
 
 ## Synthetic assets
 
@@ -274,7 +274,7 @@ Synthetic assets depend on external price information and liquidation systems. O
 
 As with derivatives, these applications can use the network coin without receiving special incentives. Their role is less directly connected to the core objective of creating efficient markets for assets already hosted on the network.
 
-
+<br>
 
 ## Concentrating financial incentives
 
@@ -295,13 +295,13 @@ A focused incentive structure is:
 * Less dependent on approved application lists and external oracles
 * More likely to create a strong network effect around a small number of important markets
 
-
+<br>
 
 ## Implementation considerations
 
 Even the most compelling options require careful implementation.
 
-
+<br>
 
 **Qualification rules**
 
@@ -318,7 +318,7 @@ Possible considerations include:
 
 No individual measure is manipulation-proof. Qualification may need several conditions and periodic review.
 
-
+<br>
 
 **Lock-up periods**
 
@@ -328,7 +328,7 @@ However, rigid lock-ups increase participant risk and may make the coin less ava
 
 Any difference must remain small enough to avoid encouraging artificial lock-ups that provide little practical availability.
 
-
+<br>
 
 **Protocol neutrality**
 
@@ -338,7 +338,7 @@ For example, eligibility could depend on providing accessible single-asset lendi
 
 Functional rules make competition possible while reducing dependence on an approved provider. However, they are more difficult to verify and may expand the network's technical responsibilities.
 
-
+<br>
 
 **Predictability**
 
@@ -348,7 +348,7 @@ Frequent changes can destabilise liquidity and cause participants to move betwee
 
 A relatively stable incentive structure with infrequent, well-signalled changes is more predictable than a continuously changing system.
 
-
+<br>
 
 **Monitoring results**
 
@@ -367,7 +367,7 @@ Relevant indicators may include:
 
 Raw transaction counts and volume should remain supporting information because both can be manipulated.
 
-
+<br>
 
 ## Most compelling liquidity incentive mechanisms
 

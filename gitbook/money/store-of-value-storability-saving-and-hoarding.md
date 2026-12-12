@@ -16,7 +16,7 @@ To function as a medium of exchange, money must move between participants in the
 
 However, the store-of-value function should not be treated as identical to the ability to store money at little or no cost. Preserving purchasing power and retaining a monetary balance are related but conceptually distinct characteristics.
 
-
+<br>
 
 ## Medium of exchange and store of value
 
@@ -28,7 +28,7 @@ The ability to transfer purchasing power across time is useful. People do not ne
 
 The tension identified by Gesell does not arise merely because people retain money for future use. It arises when the qualities of money allow it to be withheld from exchange for prolonged periods at comparatively little cost.
 
-
+<br>
 
 ## Store of value
 
@@ -42,7 +42,7 @@ Money acts as a store of value when it can be retained and later exchanged for g
 
 For example, someone might retain £100 for a year and still possess £100 at the end of that period. The nominal quantity has remained unchanged, but its purchasing power may have increased or decreased as prices changed. The effectiveness of the money as a store of value depends on the amount of goods and services the £100 can purchase, rather than on the nominal balance alone.
 
-
+<br>
 
 ## Storability
 
@@ -59,7 +59,7 @@ The distinction can therefore be stated simply:
 
 These two characteristics often occur together, but one does not necessarily imply the other.
 
-
+<br>
 
 ## Store of value and storability are not identical
 
@@ -74,7 +74,7 @@ It is therefore useful to consider two separate questions:
 
 The first concerns the store-of-value function. The second concerns storability and carrying costs.
 
-
+<br>
 
 ## Gold as an example
 
@@ -88,7 +88,7 @@ Gold is not entirely costless to store. Large holdings may require secure facili
 
 Gold therefore combines relatively strong physical storability with the ability to preserve purchasing power over extended periods. From Gesell's perspective, this combination becomes important when gold is used as money because it allows purchasing power to be withdrawn from circulation and retained with comparatively little loss.
 
-
+<br>
 
 ## Fiat money as an example
 
@@ -102,7 +102,7 @@ Fiat money can therefore be easy to store without being a perfect store of value
 
 Inflation may create a cost for holding fiat money, but this cost is not necessarily stable or predictable. During periods of deflation, the purchasing power of money may increase, making monetary retention more attractive. Storability and purchasing-power changes must therefore be considered independently.
 
-
+<br>
 
 ## Money subject to a carrying cost
 
@@ -118,7 +118,7 @@ The same conceptual distinction could be applied to a durable asset such as gold
 
 Such a system would be difficult to administer if people could conceal their gold. Nevertheless, it illustrates that an asset can remain durable and usable as a store of value while also becoming costly to hold.
 
-
+<br>
 
 ## Saving
 
@@ -132,7 +132,7 @@ Money can be used as a vehicle for saving, particularly over short periods. Some
 
 The ability to save should therefore be distinguished from the decision to maintain large or prolonged idle monetary balances.
 
-
+<br>
 
 ## Hoarding money
 
@@ -151,7 +151,7 @@ Saving and hoarding should not therefore be treated as synonyms:
 
 Not every retained monetary balance should be considered hoarding. People and businesses require working balances to manage the period between receiving income and making payments. The distinction concerns the scale, duration and purpose of the balance.
 
-
+<br>
 
 ## Financial intermediation
 
@@ -163,7 +163,7 @@ However, financial intermediation does not guarantee that retained income will b
 
 The distinction between saving and hoarding is consequently based on what happens to purchasing power after it is retained. Saving could make purchasing power available to others, while hoarding can mean leaving it idle and under the control of its existing holder.
 
-
+<br>
 
 ## Gesell's distinction
 
@@ -175,7 +175,7 @@ Gesell believed that this difference gave holders of money a special advantage. 
 
 His proposal was not intended to eliminate saving. People could continue to preserve wealth through deposits, loans, buildings, equipment and other real or financial assets. His aim was to reduce the incentive to use idle balances of the medium of exchange as the preferred means of preserving and accumulating wealth.
 
-
+<br>
 
 ## The expected return from holding money
 

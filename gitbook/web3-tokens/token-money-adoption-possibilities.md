@@ -14,7 +14,7 @@ Several broad outcomes are theoretically possible. Users might rely primarily on
 
 The structure of Web3 networks makes the final possibility the most consistent with the diversity of communities and monetary preferences.
 
-
+<br>
 
 ## No token money
 
@@ -32,7 +32,7 @@ The coin would also become a greater systemic dependency. A failure in its monet
 
 For these reasons, an outcome with no token money is possible but unlikely for a programmable network supporting diverse communities.
 
-
+<br>
 
 ## One global token
 
@@ -50,7 +50,7 @@ A global token may emerge for particular forms of exchange without becoming the 
 
 Stablecoins already demonstrate how a token linked to a major currency can achieve use across several networks and communities. Their adoption does not prevent other currencies from continuing to exist.
 
-
+<br>
 
 ## Several global tokens
 
@@ -66,7 +66,7 @@ It also fragments liquidity and pricing. Businesses may need to select a unit of
 
 Widely adopted tokens may therefore coexist while one or a small number become common pricing references.
 
-
+<br>
 
 ## Community-specific token money
 
@@ -80,7 +80,7 @@ This lowers the threshold for useful adoption. A token can succeed within one ec
 
 Users interacting across communities can exchange between token systems through the network's financial markets.
 
-
+<br>
 
 ## Many coexisting forms of money
 
@@ -96,7 +96,7 @@ It also creates continuing competition. Communities can compare supply policies,
 
 Successful ideas may spread to other token systems, while poorly governed tokens lose users.
 
-
+<br>
 
 ## Competition and experimentation
 
@@ -110,7 +110,7 @@ A token that initially gains adoption may later be replaced. Its governance may 
 
 Competition therefore operates continuously rather than only when a national monetary system experiences a major institutional change.
 
-
+<br>
 
 ## Rapid migration
 
@@ -126,7 +126,7 @@ Token communities must therefore consider how governance announcements, supply c
 
 Rapid exit provides discipline but can also intensify a monetary crisis.
 
-
+<br>
 
 ## Systemic failure and replacement
 
@@ -140,7 +140,7 @@ A rapid replacement can prevent the complete breakdown of exchange, but it may d
 
 The possibility of replacement should not be used to justify careless design. It provides resilience after failure rather than eliminating the consequences.
 
-
+<br>
 
 ## Acceptance and network effects
 
@@ -154,7 +154,7 @@ Community institutions can also create demand by accepting the token for taxes, 
 
 However, acceptance can decline if holders expect depreciation, governance failure or loss of liquidity. Network effects make a token more resilient but do not make adoption permanent.
 
-
+<br>
 
 ## Monetary diversity and conversion
 
@@ -168,7 +168,7 @@ The cost and reliability of these conversions depend on market liquidity. Small 
 
 Community-specific money therefore benefits from connections to deeper global markets even when most of its use remains local.
 
-
+<br>
 
 ## Governance diversity
 
@@ -182,7 +182,7 @@ It also makes comparison difficult. Participants must understand who controls ea
 
 Governance becomes part of the asset's value proposition. A token with reliable and legitimate decision-making may retain demand even when another token offers lower costs.
 
-
+<br>
 
 ## The likely relationship between coins and tokens
 

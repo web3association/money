@@ -12,7 +12,7 @@ The network receives transactions from users, verifies whether those transaction
 
 The reliability of the system depends on the network's ability to keep these different participants in agreement, reject invalid activity and provide sufficient incentives for people to continue operating the required infrastructure.
 
-
+<br>
 
 ## The distributed ledger
 
@@ -26,7 +26,7 @@ The ledger provides a shared reference that allows participants to determine whi
 
 Because multiple nodes maintain the ledger, no single copy should be treated independently as authoritative. The network's consensus process determines which version of the ledger is accepted as the current state.
 
-
+<br>
 
 ## Transactions
 
@@ -42,7 +42,7 @@ If the transaction is valid, it can be included in the ledger. If it violates th
 
 The network does not need to understand why Alice is making the transaction or whether she considers it economically beneficial. Its responsibility is to determine whether the instruction is technically valid under the protocol.
 
-
+<br>
 
 ## Wallets and authorisation
 
@@ -56,7 +56,7 @@ The underlying protocol may not know the legal identity of the person operating 
 
 Direct wallet control gives users greater independence from account providers. It also transfers more responsibility to them. If credentials are lost or exposed, there may be no central institution capable of restoring access or reversing an unauthorised transaction.
 
-
+<br>
 
 ## Node operators
 
@@ -70,7 +70,7 @@ If only one organisation operated all the nodes, the system would retain a centr
 
 The number of nodes alone does not determine the extent of decentralisation. It also matters who controls them, how influence is distributed and whether ordinary participants can independently verify the ledger.
 
-
+<br>
 
 ## Full nodes and verification
 
@@ -82,7 +82,7 @@ A user does not necessarily need to operate a full node to interact with the net
 
 The network remains most verifiable when users and organisations have a practical ability to run their own nodes. If node operation becomes excessively expensive or technically difficult, verification may become concentrated among a smaller number of organisations.
 
-
+<br>
 
 ## Consensus
 
@@ -96,7 +96,7 @@ A functioning consensus mechanism must make it difficult for an individual parti
 
 The consensus process does not imply that every node communicates directly with every other node about each transaction. The exact method varies between networks. The common objective is to establish a shared state that independent participants can verify.
 
-
+<br>
 
 ## Preventing conflicting transactions
 
@@ -108,7 +108,7 @@ The ordering of transactions is therefore important. The consensus mechanism est
 
 This ability to maintain scarcity and consistent ownership records is one of the principal functions of a distributed ledger.
 
-
+<br>
 
 ## Malicious and unreliable participants
 
@@ -122,7 +122,7 @@ The amount of influence required depends on the consensus mechanism. If control 
 
 Decentralisation is therefore not simply an organisational preference. It is part of the network's security model.
 
-
+<br>
 
 ## Incentivising node operation
 
@@ -136,7 +136,7 @@ This creates a circular economic relationship. Users demand network resources wh
 
 The reward mechanism must provide enough compensation to sustain reliable operation without imposing unnecessary costs on users. If rewards are insufficient, node operators may stop participating. If they are excessive, users may pay more than is necessary and use an alternative network.
 
-
+<br>
 
 ## Paying for network usage
 
@@ -152,7 +152,7 @@ However, a network benefits from keeping transaction costs low. High fees can di
 
 Later pages will examine whether other forms of income, including a periodic charge on network-coin balances, could subsidise node operation and reduce dependence on transaction fees.
 
-
+<br>
 
 ## The network coin
 
@@ -166,7 +166,7 @@ In a proof-of-work system, operators compete by contributing computational resou
 
 The network coin is therefore more than an application-specific digital asset. It can be part of the economic infrastructure that keeps the ledger operational and secure.
 
-
+<br>
 
 ## Smart contracts
 
@@ -182,7 +182,7 @@ The network's nodes execute the same contract rules and agree on the resulting s
 
 Automation can reduce the need for an intermediary to administer the agreement. However, it transfers importance to the program's design. If the code contains an error or fails to account for a particular situation, the network may still execute it as written.
 
-
+<br>
 
 ## Deterministic execution
 
@@ -196,7 +196,7 @@ These mechanisms are commonly known as oracles. They can make external data avai
 
 For this reason, network-level systems benefit from minimising unnecessary reliance on external information, particularly when a failure could affect the operation or security of the entire network.
 
-
+<br>
 
 ## Tokens
 
@@ -210,7 +210,7 @@ Tokens inherit the transaction processing and security environment of the underl
 
 A token can fail or lose demand without causing the underlying network to stop operating. This separation allows communities to experiment with different assets while the network continues maintaining the shared ledger.
 
-
+<br>
 
 ## Network operation and application activity
 
@@ -226,7 +226,7 @@ The network therefore benefits from keeping its core responsibilities as simple 
 
 This separation reduces the number of mechanisms that must be treated as mission-critical components of the network.
 
-
+<br>
 
 ## Governance and protocol changes
 
@@ -244,7 +244,7 @@ A globally adopted network faces particular governance challenges. Large populat
 
 For this reason, the protocol benefits from predictable rules and from limiting the number of parameters that require continuing human intervention.
 
-
+<br>
 
 ## Open-source software
 
@@ -256,7 +256,7 @@ Open-source software also makes it easier for another community to copy and modi
 
 This reduces the extent to which technology alone can create a permanent competitive advantage. Economic incentives, governance, security, application adoption and network effects become important in determining which networks retain users over time.
 
-
+<br>
 
 ## Permissionlessness and decentralisation
 

@@ -16,7 +16,7 @@ The resulting sell pressure can weaken the coin's market value. This can reduce 
 
 The network therefore needs to maintain long-term demand while discouraging excessive idle storage. Demurrage cannot be designed independently of the useful functions and incentives that give the coin value.
 
-
+<br>
 
 ## Why network coin demand matters
 
@@ -36,7 +36,7 @@ Demand also affects treasury funding. A treasury can hold a large nominal number
 
 The coin therefore needs enough sustained demand to support consensus, operation, governance and funding.
 
-
+<br>
 
 ## Physical and digital monetary demand
 
@@ -52,7 +52,7 @@ This flexibility strengthens competition between assets. A user can compare the 
 
 A carrying charge that would produce gradual behavioural change in a physical system may produce rapid digital conversion. The network must therefore provide compelling reasons for users to maintain longer-term exposure to its coin.
 
-
+<br>
 
 ## Transaction demand is short-term demand
 
@@ -68,7 +68,7 @@ Transaction fees therefore provide continuing but potentially shallow demand. Th
 
 The network benefits from secondary uses that create durable demand without encouraging passive storage.
 
-
+<br>
 
 ## Too little demand
 
@@ -84,7 +84,7 @@ The network cannot solve the problem merely by requiring the coin for fees. If e
 
 Creating artificial scarcity or increasing transaction fees would conflict with the goal of accessible network use. The network instead needs productive functions for which participants voluntarily choose the coin over alternative assets.
 
-
+<br>
 
 ## Too much demand
 
@@ -100,7 +100,7 @@ The network therefore does not want demand at any cost. It wants demand connecte
 
 Balanced demand means the coin retains enough value to support operation and security while remaining available and costly to store without productive use.
 
-
+<br>
 
 ## Idle coins
 
@@ -112,7 +112,7 @@ The challenge is to create alternatives that remain attractive after accounting 
 
 A holder should be able to reduce the cost of possession by making coins available. However, the resulting incentives should not enable low-risk returns to compound ownership indefinitely.
 
-
+<br>
 
 ## Assessing demand
 
@@ -128,7 +128,7 @@ Metrics based on optional uses may provide more useful information. The amount o
 
 No single metric is sufficient. The network benefits from examining several measures across longer periods rather than responding to short-term spikes.
 
-
+<br>
 
 **Financial liquidity and collateral**
 
@@ -144,7 +144,7 @@ The network could monitor the proportion of supply made available through recogn
 
 However, these metrics can also be manipulated. Participants may deposit coins into inactive protocols or contracts they control. The network must distinguish between nominal deposits and positions that provide genuine availability or economic activity.
 
-
+<br>
 
 **Token exchange volume**
 
@@ -156,7 +156,7 @@ Adding higher fees to make manipulation expensive would reduce market efficiency
 
 Volume is therefore better treated as supporting information than as the sole trigger for changing the demurrage rate or coin supply. Measures of liquidity depth, duration and distribution may be more informative than raw transaction counts, although each remains open to some form of manipulation.
 
-
+<br>
 
 **Transaction activity and optional use**
 
@@ -168,7 +168,7 @@ Short-term transaction changes should not automatically produce monetary-policy 
 
 A network should avoid rapidly altering the demurrage rate in response to noisy or manipulable data. A moving average across several measures is more consistent with predictable policy than reacting to each daily change.
 
-
+<br>
 
 **Adjusting the carrying charge**
 
@@ -184,7 +184,7 @@ Community governance can make the decision instead, but global governance is slo
 
 A relatively stable rate with infrequent, well-signalled adjustments may offer more predictability than a highly responsive mechanism.
 
-
+<br>
 
 ## Creating demand through useful functions
 
@@ -198,7 +198,7 @@ For example, an idle balance might pay a higher rate than coins supplied as usab
 
 The incentive must be large enough to affect behaviour but not large enough to create an automatic positive return that concentrates ownership.
 
-
+<br>
 
 **Network coin charge reductions**
 
@@ -216,7 +216,7 @@ The network must define qualifying positions carefully. If any smart contract re
 
 Eligibility should depend on the function provided rather than the technical appearance of activity.
 
-
+<br>
 
 **Transaction fee reductions**
 
@@ -230,7 +230,7 @@ The amount the user is willing to commit to receive the discount will therefore 
 
 Fee reductions may improve the experience of active users, but they are unlikely to generate substantial new demand for the coin. A demurrage-rate reduction can have a larger effect because it applies to the value of the balance rather than to the comparatively small cost of transactions.
 
-
+<br>
 
 **Charges on tokens**
 
@@ -244,7 +244,7 @@ Tokens do not remove the protocol-level need for the network coin. The coin can 
 
 Network-wide token charges are therefore less aligned with an open and permissionless environment than incentives that improve the usefulness of the native coin.
 
-
+<br>
 
 **Transaction priority**
 
@@ -256,7 +256,7 @@ Such discrimination conflicts with the goal of broad access. Competing networks 
 
 Transaction priority should reflect resource conditions and transparent fee mechanisms rather than a requirement to maintain large long-term holdings solely for preferential treatment.
 
-
+<br>
 
 **Subscription and restricted access**
 
@@ -270,7 +270,7 @@ These mechanisms generate demand by limiting service rather than improving the c
 
 For that reason, subscription and restricted-feature incentives are less compelling than voluntary financial uses.
 
-
+<br>
 
 **Governance incentives**
 
@@ -284,7 +284,7 @@ Providing liquidity may contribute to the network, but it should not necessarily
 
 Governance mechanisms should be evaluated according to the legitimacy and security of the decision process rather than used primarily as tools for creating coin demand.
 
-
+<br>
 
 **External policies and incentives**
 
@@ -296,7 +296,7 @@ External policies could significantly affect adoption and demand, but they are n
 
 A global network should not depend entirely on external legislation for its economic security. Policy support can supplement demand, but the most reliable sources should arise from functions performed by the network itself.
 
-
+<br>
 
 ## Financial liquidity incentives
 
@@ -319,7 +319,7 @@ A detailed comparison is provided on the financial liquidity incentive options p
 [financial-liquidity-incentive-options.md](financial-liquidity-incentive-options.md)
 {% endcontent-ref %}
 
-
+<br>
 
 ## Network effects
 
@@ -331,7 +331,7 @@ Strong network effects can help sustain a demurrage charge because users receive
 
 However, Web3 networks are open and increasingly interoperable. Assets, applications and data may be copied or moved. Not every form of adoption creates a durable network effect.
 
-
+<br>
 
 **Token and user adoption**
 
@@ -345,7 +345,7 @@ Wallets and automated agents may nevertheless make it easy to interact with seve
 
 Token and user adoption contribute to network effects, but their strength may weaken as cross-network tools improve.
 
-
+<br>
 
 **Application data**
 
@@ -359,7 +359,7 @@ Group applications may create a stronger effect. A collaboration or communicatio
 
 Even group data may be copied when the application and records are open. The effect is meaningful but not necessarily permanent.
 
-
+<br>
 
 **Commerce and identity**
 
@@ -373,7 +373,7 @@ Self-sovereign credentials should remain portable, but some identifiers and conn
 
 These effects can increase the cost of moving but are not necessarily strong enough individually to prevent it.
 
-
+<br>
 
 **Mediation services**
 
@@ -385,7 +385,7 @@ A large community of trusted mediators can make one network more useful. Their h
 
 Mediators can still participate across several networks, and mediation protocols may be interoperable. The effect contributes to adoption but does not create an absolute barrier to competition.
 
-
+<br>
 
 **Financial-liquidity network effects**
 
@@ -401,7 +401,7 @@ The network coin can connect these markets as a common pairing. Its liquidity ma
 
 This produces a reinforcing relationship between coin demand, token adoption and financial efficiency.
 
-
+<br>
 
 ## Combining network effects
 
@@ -417,7 +417,7 @@ These network effects should arise from genuine utility rather than deliberate i
 
 Financial liquidity is especially compelling because its efficiency results naturally from scale.
 
-
+<br>
 
 ## Demand and the sustainable demurrage rate
 
@@ -433,7 +433,7 @@ Demand management is therefore not a matter of making the coin as expensive or d
 
 The supply policy and price behaviour of the coin also affect this balance. A fixed supply may produce appreciation that offsets demurrage, while expansion can weaken demand and increase the incentive to move into other assets.
 
-
+<br>
 
 ## Most compelling solution for long-term demand
 

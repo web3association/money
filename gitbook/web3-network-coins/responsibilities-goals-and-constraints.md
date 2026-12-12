@@ -12,7 +12,7 @@ Because these functions are connected, improving one property of the coin can we
 
 The network coin therefore needs a clearly defined set of responsibilities and design goals. It should perform the functions required for the network to operate while avoiding responsibilities that can be handled more safely and flexibly by tokens or applications.
 
-
+<br>
 
 ## Core responsibility: supporting network operation
 
@@ -28,7 +28,7 @@ The compensation mechanism must be reliable across changing levels of network ac
 
 The network coin must therefore retain enough value and demand to support continuing node operation.
 
-
+<br>
 
 ## Paying for network resources
 
@@ -44,7 +44,7 @@ The coin's fee role therefore needs to balance access with protection against sp
 
 Transaction fees do not necessarily need to provide all of the income required for node operation. Other network-level charges may supplement them. However, the coin remains the common asset through which the protocol accounts for resource use and distributes compensation.
 
-
+<br>
 
 ## Potential responsibility: supporting consensus
 
@@ -60,7 +60,7 @@ The coin's economic design must therefore consider more than its market price. S
 
 The network coin does not have to determine consensus influence in every design. A proof-of-work network uses computational resources as the direct basis of participation. Even then, the coin may remain important because it compensates operators and gives the rewards economic value.
 
-
+<br>
 
 ## Potential responsibility: supporting governance
 
@@ -78,7 +78,7 @@ Whatever governance mechanism is adopted, it should remain as simple and predict
 
 The coin's role in governance should therefore be limited to responsibilities that genuinely require network-level coordination.
 
-
+<br>
 
 ## Secondary responsibility: financial liquidity
 
@@ -96,7 +96,7 @@ Financial liquidity is not as essential as node compensation, but it is strongly
 
 The coin should not be spread across unnecessary financial incentives merely to create artificial demand. Its use should be encouraged where it directly improves the operation and usefulness of the network.
 
-
+<br>
 
 ## Secondary responsibility: contract collateral
 
@@ -112,7 +112,7 @@ However, excessive collateral lock-up could reduce availability. The network sti
 
 Tokens can complement the network coin as collateral, particularly when an agreement requires stable purchasing power or an asset connected to a specific community. The network coin does not need to satisfy every collateral requirement.
 
-
+<br>
 
 ## Goal: maintain high availability
 
@@ -130,7 +130,7 @@ Availability must be balanced against security. Some coins will be committed to 
 
 The objective is not to keep every coin moving continuously. It is to prevent excessive idle retention from restricting access to a resource required by all network users.
 
-
+<br>
 
 ## Goal: achieve balanced demand
 
@@ -148,7 +148,7 @@ Balanced demand means that participants want the coin because it performs useful
 
 The coin should maintain enough long-term demand to support security, node operation and financial liquidity while preserving an incentive to use or make it available.
 
-
+<br>
 
 ## Goal: avoid excessive idle storage
 
@@ -162,7 +162,7 @@ The design should therefore distinguish between holding that supports a network'
 
 A coin should be capable of preserving meaningful value without becoming an ideal instrument for indefinite idle storage. This is the central problem that demurrage is intended to address.
 
-
+<br>
 
 ## Goal: encourage productive use
 
@@ -176,7 +176,7 @@ The network should therefore prioritise use cases that provide clear and measura
 
 Incentives should not distribute the coin across many financial protocols simply to create the appearance of activity. Doing so can fragment liquidity and introduce additional technical risks.
 
-
+<br>
 
 ## Goal: preserve decentralised ownership
 
@@ -194,7 +194,7 @@ The objective is to avoid a structural mechanism through which existing ownershi
 
 Coin dispersion can improve security by distributing economic influence across more participants. It can also increase access by making more of the supply available to people providing goods, services and labour.
 
-
+<br>
 
 ## Goal: sustain the network economy
 
@@ -212,7 +212,7 @@ The resulting income must also be used effectively. A large treasury does not gu
 
 The sustainability of the network therefore depends on both revenue collection and responsible expenditure.
 
-
+<br>
 
 ## Goal: maintain a predictable and reliable coin
 
@@ -228,7 +228,7 @@ Automation does not automatically make a system safe. A rule depending on unreli
 
 Simplicity is therefore an important security property. A simpler policy can be easier to inspect, maintain and explain to a global population.
 
-
+<br>
 
 ## Goal: protect network security
 
@@ -244,7 +244,7 @@ The network must distinguish between productive commitment and idle storage. Coi
 
 Security therefore requires balanced incentives. The coin must remain valuable enough to protect the network while avoiding a structure that steadily concentrates control.
 
-
+<br>
 
 ## Goal: maintain moderate price stability
 
@@ -264,7 +264,7 @@ A highly responsive supply system might require external data and complex govern
 
 Price stability is therefore a goal that must be balanced against simplicity and security. Gradual changes may be acceptable if avoiding them would require a fragile or manipulable mechanism.
 
-
+<br>
 
 ## Goal: create useful network effects
 
@@ -282,7 +282,7 @@ Other network effects may arise from applications, users and stored data, but op
 
 The network should encourage network effects that improve real usefulness rather than relying on artificial barriers to exit. Users should remain because the network provides efficient and reliable services, not because their assets or data are deliberately trapped.
 
-
+<br>
 
 ## Constraint: global scale
 
@@ -296,7 +296,7 @@ The coin therefore benefits from assigning community-specific responsibilities e
 
 The network coin can remain focused on the shared infrastructure used by all of them.
 
-
+<br>
 
 ## Constraint: open competition
 
@@ -310,7 +310,7 @@ Network effects may reduce the speed of migration, but they do not eliminate com
 
 The network-coin policy must therefore remain economically competitive. Charges should be justified by improvements in security, availability, infrastructure or ecosystem funding.
 
-
+<br>
 
 ## Constraint: coexistence with tokens and external assets
 
@@ -324,7 +324,7 @@ At the same time, the network should not make tokens artificially unattractive m
 
 The network coin must succeed through its own usefulness and economic design.
 
-
+<br>
 
 ## Constraint: the coin should not become the sole global medium of exchange
 
@@ -340,7 +340,7 @@ This division reduces the burden on the network coin. It can focus on operating 
 
 The concession is not that the network coin cannot function as money. It can be exchanged, held and accepted as payment. The point is that becoming the sole or principal global medium of exchange should not be treated as one of its necessary responsibilities.
 
-
+<br>
 
 ## Balancing the design goals
 

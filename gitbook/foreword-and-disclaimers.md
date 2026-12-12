@@ -8,7 +8,7 @@ An important distinction throughout is that money being a store of value is not 
 
 _George Lovegrove_
 
-
+<br>
 
 ## Disclaimers
 

@@ -12,7 +12,7 @@ Digital fiat payments rely predominantly on banks and payment providers to maint
 
 This changes how transactions are recorded, who is responsible for facilitating them and what kinds of assets can be exchanged. It also creates a distinction between the infrastructure that processes an exchange and the asset that the participants choose to exchange.
 
-
+<br>
 
 ## Physical exchange
 
@@ -28,7 +28,7 @@ The participants must normally meet physically or arrange for the money to be tr
 
 However, once the participants are in the same place and agree to the exchange, the monetary transfer itself can be immediate and direct.
 
-
+<br>
 
 ## Physical money and final settlement
 
@@ -40,7 +40,7 @@ This directness is one of the distinctive characteristics of physical cash. The 
 
 This does not mean that every physical monetary system operates without institutions. Commodity-backed money may depend on authorities that standardise coins or maintain reserves, while banknotes depend on the institutions that issue them. The individual cash transaction can nevertheless occur directly between the participants without those institutions processing each transfer.
 
-
+<br>
 
 ## Digital fiat exchange
 
@@ -54,7 +54,7 @@ The exchange therefore depends on one or more intermediaries. These may include 
 
 The exact number of institutions involved depends on the payment method. A transfer between accounts at the same bank may be handled internally, while a card payment between different banks may pass through several systems.
 
-
+<br>
 
 ## Account-based ownership
 
@@ -68,7 +68,7 @@ This account-based structure makes digital exchange possible across long distanc
 
 However, it also means that users depend on institutions responsible for maintaining and updating the records.
 
-
+<br>
 
 ## Authorisation and access
 
@@ -82,7 +82,7 @@ A person may possess sufficient funds and still be unable to complete a transact
 
 The practical ability to use the money depends on continued access to the account and payment infrastructure.
 
-
+<br>
 
 ## Transaction fees
 
@@ -98,7 +98,7 @@ The same currency is used both for the economic exchange and for paying the cost
 
 This arrangement is simple for users, but it connects access to the payment system with the institutions that operate it.
 
-
+<br>
 
 ## Centralised ledgers
 
@@ -112,7 +112,7 @@ The institutions are responsible for correcting errors, managing disputes and pr
 
 Centralisation can provide clear responsibility and efficient administration, but it can also produce problems involving access, transparency, fees and delays, particularly when payments cross institutional or national boundaries.
 
-
+<br>
 
 ## International digital payments
 
@@ -124,7 +124,7 @@ The sender and recipient may have limited visibility into where a payment is bei
 
 These limitations have created interest in digital systems that can transfer value across national and institutional boundaries using a shared ledger.
 
-
+<br>
 
 ## Web3 exchange
 
@@ -138,7 +138,7 @@ Bob does not need to use the same bank as Alice. Both participants interact with
 
 The network replaces the central ledger operator with a protocol and a distributed set of operators. This does not remove every intermediary from the wider exchange process. Users may still rely on wallets, exchanges, internet providers and other services. However, the underlying transfer does not require a bank or payment provider to maintain the definitive record of ownership.
 
-
+<br>
 
 ## The asset and the exchange infrastructure
 

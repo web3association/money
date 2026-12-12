@@ -12,7 +12,7 @@ Instead of exchanging apples directly for milk, Alice can sell her apples for mo
 
 By separating individual exchanges in this way, money greatly expands the scale and scope of mutually beneficial economic activity.
 
-
+<br>
 
 ## The separation of buying and selling
 
@@ -24,13 +24,13 @@ The introduction of money changes this relationship. Because money acts as an in
 
 This separation is one of money's most useful characteristics. It allows exchange to take place between people who do not have directly corresponding wants, and it allows purchasing power to be transferred across time. However, it also makes it possible for money received from a sale not to return immediately to circulation. Someone can sell without subsequently buying, lending or investing. The implications of retaining money in this way will become important later in this analysis.
 
-
+<br>
 
 ## Functions of money
 
 Money is commonly associated with three functions which include being a medium of exchange, unit of account and store of value. These functions are closely related, but each describes a different way in which money can be used.
 
-
+<br>
 
 **Medium of exchange**
 
@@ -40,7 +40,7 @@ General acceptance is therefore central to this function. An asset cannot operat
 
 A widely accepted medium of exchange reduces the time and effort required to trade. It allows people to specialise in particular forms of production while using the income they receive to acquire the many other things they need.
 
-
+<br>
 
 **Unit of account**
 
@@ -52,7 +52,7 @@ The unit-of-account function is closely connected to the medium-of-exchange func
 
 It is therefore difficult to imagine a widely used medium of exchange that does not also provide, or become associated with, a unit of account. For this reason, the two functions can sometimes be treated as parts of the same broader exchange function.
 
-
+<br>
 
 **Store of value**
 
@@ -64,7 +64,7 @@ The ability to transfer value through time is useful for individuals and busines
 
 However, money's store-of-value function must be distinguished from its storability. Store of value describes how effectively money preserves purchasing power. Storability describes how easily and inexpensively a monetary balance can be retained. These ideas are related but are not identical.
 
-
+<br>
 
 ## What defines money?
 
@@ -78,13 +78,13 @@ New forms of money are currently being explored in contexts including Web3 netwo
 
 Money should therefore not be defined solely by its physical form, its commodity backing or the institution that issues it. Its ability to perform monetary functions, especially its acceptance as a medium of exchange, is fundamental.
 
-
+<br>
 
 ## Forms of money
 
 Money has taken several forms throughout history. Three important categories are commodity money, representative money and fiat money.
 
-
+<br>
 
 ## Commodity money
 
@@ -94,7 +94,7 @@ Producing commodity money may involve extracting, mining, processing, transporti
 
 The value of commodity money is linked to the material from which it is made. This can support confidence in the money, but it also introduces several limitations.
 
-
+<br>
 
 **Problems with commodity money**
 
@@ -105,7 +105,7 @@ The value of commodity money is linked to the material from which it is made. Th
 * **Storage and transport costs:** Physical commodities can be heavy, bulky or expensive to secure. Large transfers may be difficult to conduct efficiently.
 * **Market fluctuations:** The monetary value of commodity money can change with supply and demand for the underlying commodity. Its purchasing power may therefore fluctuate even when its physical quantity remains unchanged.
 
-
+<br>
 
 ## Representative money
 
@@ -115,7 +115,7 @@ Gold and silver certificates are common historical examples. Instead of transfer
 
 This makes exchange more convenient because paper or ledger-based claims can be easier to divide, store and transport than the underlying commodity. However, representative money depends on the institutions responsible for holding the reserves and honouring redemption.
 
-
+<br>
 
 **Problems with representative money**
 
@@ -126,7 +126,7 @@ This makes exchange more convenient because paper or ledger-based claims can be 
 * **Management complexity:** Maintaining, protecting, auditing and redeeming reserves can be administratively complex and expensive.
 * **Limited control over supply:** The quantity of representative money that can be issued is constrained by the availability of its backing asset. This may limit the system's ability to adjust the money supply in response to changing economic conditions.
 
-
+<br>
 
 ## Fiat money
 
@@ -138,7 +138,7 @@ In modern fiat systems, money is created through the activities of central banks
 
 This allows the money supply to respond more flexibly to economic activity than under a strictly commodity-backed system. However, it also gives monetary authorities and the banking system substantial influence over the quantity, allocation and conditions of money creation.
 
-
+<br>
 
 **Problems with fiat money**
 
