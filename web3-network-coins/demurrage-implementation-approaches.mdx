@@ -11,8 +11,6 @@ A suitable implementation should be predictable, difficult to avoid and simple e
 
 The implementation must also determine what happens to any coins collected. They could be removed from supply or transferred to a network treasury and returned to circulation through node compensation, development funding and other expenditure.
 
-
-
 ## Coin expiry
 
 A coin-expiry system would make network coins unusable after a specified date or period. Holders would therefore need to spend or exchange them before they expired.
@@ -26,8 +24,6 @@ Expiry could also concentrate activity around fixed deadlines. Holders would att
 Allowing holders to renew expiring coins for a charge would reduce these problems, but would effectively recreate periodic demurrage through a more complicated process. Automatic renewal would resemble a direct balance charge, while manual renewal would impose unnecessary administrative work.
 
 Coin expiry therefore adds substantial complexity while weakening the coin's usefulness as a common unit of exchange, liquidity and collateral. A gradual charge on balances can impose a carrying cost without creating multiple time-dependent classes of coin.
-
-
 
 ## Incentivised activity
 
@@ -43,8 +39,6 @@ More targeted incentives, such as benefits for consensus participation or supply
 
 Incentivised activity is therefore better used as a supporting mechanism than as the primary implementation of demurrage. In particular, productive positions could receive a reduced demurrage rate rather than newly issued rewards. This encourages useful activity while preserving a direct and consistent cost for retaining the network coin.
 
-
-
 ## Periodic network coin tax
 
 A direct approach is to apply a recurring percentage charge to network coin balances. This can be described as a network coin tax or balance-based demurrage.
@@ -57,8 +51,6 @@ The monetary unit would not expire. Every coin would remain interchangeable with
 
 Holding the balance would incur a cost, but the individual units would continue to function consistently.
 
-
-
 **Proportional treatment**
 
 A percentage based charge treats balances proportionately. Every holder is subject to the same rate, while the nominal amount collected increases with the size of the balance.
@@ -70,8 +62,6 @@ The proportional approach avoids setting an arbitrary nominal fee. A fixed charg
 A percentage charge scales automatically with the amount held.
 
 The system could still introduce different rates for different forms of use, but the underlying calculation would remain proportional to the balance or position.
-
-
 
 **Applying the charge to wallets and smart contracts**
 
@@ -86,8 +76,6 @@ The network may decide that particular productive positions qualify for a reduce
 For example, coins committed to consensus or made available through recognised liquidity protocols might incur a lower rate than coins held in an inactive wallet.
 
 The difference would reflect the function being performed. It would not mean that smart contracts generally escape the charge.
-
-
 
 **Frequency of collection**
 
@@ -105,8 +93,6 @@ The implementation could calculate accumulated demurrage when a wallet or contra
 
 Whatever mechanism is used, users should be able to predict the charge from the published annual rate.
 
-
-
 **Transferring collected coins to the treasury**
 
 Coins collected through demurrage can be transferred to a network treasury.
@@ -120,8 +106,6 @@ Because the charge applies to the existing supply, the amount of coin income is 
 The treasury must avoid becoming a permanent store of inactive coins. If collected balances accumulate without being spent, the network has merely moved inactivity from private wallets into a public account.
 
 Demurrage income should therefore be connected to a funding process capable of returning coins to circulation through useful expenditure.
-
-
 
 **Removing collected coins from supply**
 
@@ -137,8 +121,6 @@ The choice between treasury transfer and burning therefore has significant conse
 
 For a system intended to combine demurrage with sustainable network funding, treasury transfer is the more directly aligned approach.
 
-
-
 **Predictability**
 
 A network coin charge can be defined through a published annual rate and a clear collection schedule.
@@ -152,8 +134,6 @@ Predictability does not require the rate to remain unchanged forever. The networ
 However, frequent or unexpected changes would weaken confidence. Participants need time to respond, and long-term agreements require some certainty about future costs.
 
 A simple and stable rate is easier to understand, while a variable rate can respond more closely to changing demand and economic growth. This trade-off is considered in later pages.
-
-
 
 ## Comparing the approaches
 
