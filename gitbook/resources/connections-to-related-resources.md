@@ -15,6 +15,9 @@ Money sits alongside several sister resources that examine related economic, pol
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io)**:** Examines self-determination and how nations govern themselves. Read it alongside [token money adoption contexts](../web3-tokens/token-money-adoption-contexts.md) to understand the political framework within which a nation can issue its own token money and set its own holding charge and deposit rules independently.
+* [**Law**](https://law.politics2.org)**:** Examines fair notice, due process and rule transitions, relevant to introducing holding charges on existing balances and governing automated Web3 token rules.
+* [**Governance**](https://governance.politics2.org)**:** Examines independent bodies, clear mandates and accountability for public revenue decisions, directly relevant to who sets and oversees a national currency holding charge.
+* [**Identity**](https://identity.politics2.org)**:** Examines verifiable reputation and reduced-collateral lending, which complements collateral and public-services deposits in token money systems.
 
 <br>
 
