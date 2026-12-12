@@ -9,8 +9,6 @@ The network receives transactions from users, verifies whether those transaction
 
 The reliability of the system depends on the network's ability to keep these different participants in agreement, reject invalid activity and provide sufficient incentives for people to continue operating the required infrastructure.
 
-
-
 ## The distributed ledger
 
 A ledger is a record of ownership, balances and transactions. Banks maintain ledgers recording the balances and obligations associated with their customers' accounts. A Web3 network also maintains a ledger, but copies of that ledger are stored and updated by multiple network participants.
@@ -22,8 +20,6 @@ When a valid transaction is accepted, the state changes. A transfer from Alice t
 The ledger provides a shared reference that allows participants to determine which transactions have occurred and which assets are controlled by each address.
 
 Because multiple nodes maintain the ledger, no single copy should be treated independently as authoritative. The network's consensus process determines which version of the ledger is accepted as the current state.
-
-
 
 ## Transactions
 
@@ -39,8 +35,6 @@ If the transaction is valid, it can be included in the ledger. If it violates th
 
 The network does not need to understand why Alice is making the transaction or whether she considers it economically beneficial. Its responsibility is to determine whether the instruction is technically valid under the protocol.
 
-
-
 ## Wallets and authorisation
 
 A wallet is the software through which a user interacts with a Web3 network. It allows the user to inspect assets, prepare transactions and provide the cryptographic authorisation required to control an address.
@@ -52,8 +46,6 @@ This differs from a conventional bank account. A bank maintains an account conne
 The underlying protocol may not know the legal identity of the person operating the wallet. Applications built on the network can still introduce identity requirements, but these are distinct from the basic mechanism used to authorise a transaction.
 
 Direct wallet control gives users greater independence from account providers. It also transfers more responsibility to them. If credentials are lost or exposed, there may be no central institution capable of restoring access or reversing an unauthorised transaction.
-
-
 
 ## Node operators
 
@@ -67,8 +59,6 @@ If only one organisation operated all the nodes, the system would retain a centr
 
 The number of nodes alone does not determine the extent of decentralisation. It also matters who controls them, how influence is distributed and whether ordinary participants can independently verify the ledger.
 
-
-
 ## Full nodes and verification
 
 Some nodes independently verify transactions and the state of the ledger. They apply the network's rules rather than simply trusting information supplied by another participant.
@@ -78,8 +68,6 @@ Independent verification makes it more difficult for an operator to introduce in
 A user does not necessarily need to operate a full node to interact with the network. Wallets may obtain information through nodes operated by other people or through service providers. This is more convenient but introduces some dependence on the provider supplying the information.
 
 The network remains most verifiable when users and organisations have a practical ability to run their own nodes. If node operation becomes excessively expensive or technically difficult, verification may become concentrated among a smaller number of organisations.
-
-
 
 ## Consensus
 
@@ -93,8 +81,6 @@ A functioning consensus mechanism must make it difficult for an individual parti
 
 The consensus process does not imply that every node communicates directly with every other node about each transaction. The exact method varies between networks. The common objective is to establish a shared state that independent participants can verify.
 
-
-
 ## Preventing conflicting transactions
 
 Digital information can ordinarily be copied. Without a shared ledger, Alice could attempt to send the same digital asset to both Bob and Charlie.
@@ -104,8 +90,6 @@ The network prevents this by evaluating each transaction against the accepted le
 The ordering of transactions is therefore important. The consensus mechanism establishes which valid transaction occurred first and ensures that nodes apply later transactions to the resulting state.
 
 This ability to maintain scarcity and consistent ownership records is one of the principal functions of a distributed ledger.
-
-
 
 ## Malicious and unreliable participants
 
@@ -119,8 +103,6 @@ The amount of influence required depends on the consensus mechanism. If control 
 
 Decentralisation is therefore not simply an organisational preference. It is part of the network's security model.
 
-
-
 ## Incentivising node operation
 
 Operating a node requires resources. Participants may need to purchase hardware, maintain servers, provide storage and bandwidth, monitor software and respond to technical problems.
@@ -132,8 +114,6 @@ Web3 networks commonly use a native network coin for this purpose. The network c
 This creates a circular economic relationship. Users demand network resources when they submit transactions, while node operators provide the infrastructure required to process and store those transactions. The network coin transfers value between the users and operators.
 
 The reward mechanism must provide enough compensation to sustain reliable operation without imposing unnecessary costs on users. If rewards are insufficient, node operators may stop participating. If they are excessive, users may pay more than is necessary and use an alternative network.
-
-
 
 ## Paying for network usage
 
@@ -149,8 +129,6 @@ However, a network benefits from keeping transaction costs low. High fees can di
 
 Later pages will examine whether other forms of income, including a periodic charge on network-coin balances, could subsidise node operation and reduce dependence on transaction fees.
 
-
-
 ## The network coin
 
 The network coin is the native fungible asset associated with the network protocol. Unlike a token created through a smart contract, it is normally integrated directly into the network's operation.
@@ -162,8 +140,6 @@ In a proof-of-stake system, participants may commit or stake network coins as pa
 In a proof-of-work system, operators compete by contributing computational resources. The network coin is used to reward successful participation and may also transfer transaction fees to the operators processing activity.
 
 The network coin is therefore more than an application-specific digital asset. It can be part of the economic infrastructure that keeps the ledger operational and secure.
-
-
 
 ## Smart contracts
 
@@ -179,8 +155,6 @@ The network's nodes execute the same contract rules and agree on the resulting s
 
 Automation can reduce the need for an intermediary to administer the agreement. However, it transfers importance to the program's design. If the code contains an error or fails to account for a particular situation, the network may still execute it as written.
 
-
-
 ## Deterministic execution
 
 Nodes need to reach the same result when executing a smart contract. If identical instructions produced different outcomes on different nodes, the participants could not agree on the ledger state.
@@ -193,8 +167,6 @@ These mechanisms are commonly known as oracles. They can make external data avai
 
 For this reason, network-level systems benefit from minimising unnecessary reliance on external information, particularly when a failure could affect the operation or security of the entire network.
 
-
-
 ## Tokens
 
 Programmable Web3 networks often allow for the creation of tokens. A token is an asset represented through rules and records maintained on the network.
@@ -206,8 +178,6 @@ A fungible token can represent money, a commodity claim, ownership, membership o
 Tokens inherit the transaction processing and security environment of the underlying network, but they do not necessarily inherit the network coin's monetary policy or governance. Each token can have its own rules and controlling community.
 
 A token can fail or lose demand without causing the underlying network to stop operating. This separation allows communities to experiment with different assets while the network continues maintaining the shared ledger.
-
-
 
 ## Network operation and application activity
 
@@ -222,8 +192,6 @@ A failure in an application can harm its users without necessarily compromising 
 The network therefore benefits from keeping its core responsibilities as simple and reliable as possible. Functionality that does not need to be implemented at the network level can be handled by applications and smart contracts.
 
 This separation reduces the number of mechanisms that must be treated as mission-critical components of the network.
-
-
 
 ## Governance and protocol changes
 
@@ -241,8 +209,6 @@ A globally adopted network faces particular governance challenges. Large populat
 
 For this reason, the protocol benefits from predictable rules and from limiting the number of parameters that require continuing human intervention.
 
-
-
 ## Open-source software
 
 Many Web3 networks make their software publicly available. Open-source code allows participants to inspect the protocol, run their own nodes and verify the rules being applied.
@@ -252,8 +218,6 @@ Public code can improve transparency, but it does not guarantee that every user 
 Open-source software also makes it easier for another community to copy and modify a network. Competing networks can adopt successful technical improvements without developing every component from the beginning.
 
 This reduces the extent to which technology alone can create a permanent competitive advantage. Economic incentives, governance, security, application adoption and network effects become important in determining which networks retain users over time.
-
-
 
 ## Permissionlessness and decentralisation
 
